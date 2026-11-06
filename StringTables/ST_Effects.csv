@@ -1,17 +1,22 @@
 Key,Namespace,Translation
 Action_CannotPerform,,Can't perform {action}
 Action_Immunity,,Imunnity to {action}
+AndOthers,,and others…
 AP_Instant,,{value} AP received instantly
 AP_PerTurn,,{CHAR_AP} at the start of the turn
+ApplyForOffice_Office,,Apply for the office of {office}
 Attractiveness_perProductivity,,{B_PARAM_ATT_C}Customer Appeal{##} per {CHAR_PRO_C}Productivity{##}
 BanditContract_AttackCart,,Unlocks {A_ATKCAR_C}Attack Cart{##}
+BuyBuilding_Outcome_TransferToBuyer,,Ownership of the building transfers to you.
 CanConstructBeeHives,,Needed to construct {B_PER_BEEHIV_C}Bee Hives{##}
 CanConstructExtraRoom_Count,,"Can construct {NumRoom} {NumRoom}|plural(one=extra room,other=extra rooms)"
 CanConstructShrine,,Needed to construct a {B_PER_SHR_C}Shrine{##}
+CanTrainKillerBee,,Required to {A_TRAKILBEE_C}Train a Killer Bee{##}
 Cart_Breakdown_Chance_High,,High risk of Cart breakdown
 Courting_Success_Increased,,Increased success in courting advances
 Crime_Erased,,"Erases {NumCrime} {CO_COM_C}{NumCrime}|plural(one=crime,other=crimes){##} from record"
 Duration_DisplayName,,Duration
+DynastyExclusiveActions,,Exclusive Actions
 Effect_DisplayName,,Effect
 Effects_Applied,,Status Effect applied
 Effects_DisplayName_plural,,Effects
@@ -29,6 +34,7 @@ Evidence_Fabricated_Two,,Fabricates {CR_EVI_C}evidence{##} of two random crimes
 Evidence_LettingOut_Chance,,{value} chance of letting out {CR_EVI_C}evidence{##} 
 General_RandomCitizens_v0,,with onlooking citizens
 General_RandomCitizens_v1,,with high-class citizens
+GuaranteedEffects_Header,,Guaranteed Effects
 Harvesting_Increase_Moderate,,Moderate increase in harvesting
 Health_Decrease_Considerable,,Severely reduces {CHAR_HP_C}Health{##}
 Health_Decrease_Moderate,,Moderately worsens {CHAR_HP_C}Health{##}
@@ -46,9 +52,15 @@ IntegrityLoss_Stopped,,Stops {B_HP_DEC_C}Integrity Decay{##}
 MoneyFromCityTreasury,,{CHAR_MON} from the {O_CITTRE_C}city treasury{##}
 MoneyFromStorefrontSales_Effect,,{CHAR_MON} from {B_STOFRO_C}Storefront{##} Sales
 MoneyRange,,{CV_({min})} to {CV_({max})}{CHAR_MON}
-Range,,{min} to {max}
+MysteriousDisappearance,,Mysteriously Disappears
 NewBaby,,A bundle of joy
+NextSeasonHoney_Contaminated,,Next season's harvest will be {I_CONHON_C}tainted{##}.
+NextSeasonHoney_Empty,,Next season's harvest will yield no {I_HON_C}honey{##}.
+NextSeasonHoney_Full,,Next season's harvest will be {I_HON_C}plentiful{##}.
+NextSeasonHoney_Half,,Next season's harvest will be {I_HON_C}modest{##}.
 NobilityRights,,Grants the right to claim a {T_NOB_C}noble{##} title
+NoEffects,,No effects
+OneOfTheseEffects_Header,,One of the Following Effects
 PactWithDead_InstantRevival,,Instant revival after death
 Parameter_Generic,,{value} {parameter}
 QuarterCrimeRate_perTurn,,{QUA_CRI_C}Crime Rate{##} every {C_TRN_C}turn{##}
@@ -58,8 +70,13 @@ QuarterReputation_perTurn,,{QUA_REP_C}Reputation{##} every {C_TRN_C}turn{##}
 QuarterUnrest_perTurn,,{QUA_UNR_C}Unrest{##} every {C_TRN_C}turn{##}
 QuarterZeal_perTurn,,{QUA_ZEA_C}Zeal{##} every {C_TRN_C}turn{##}
 Random_PositiveEffects,,Random positive effects
+Range,,{min} to {max}
+RemoveFromOffice_Office,,Leave the office of {office}
 Renown_perTurn,,{CHAR_REN_C}Renown{##} every {C_TRN_C}turn{##}
+RevokeOfficeApplication,,"Withdraw any existing application for office, if any."
+RevokeOfficeApplication_Office,,Withdraw candidacy for {office}
 Schedule_Event,,Schedule for later: 
+SellBuilding_Outcome_TransferToCity,,Ownership of the building transfers to the city.
 SkillPoints_All,,{CV_({Value})} points in all {S_C}skills{##}
 SkillPoints_All_Halved,,All {S_C}skills{##} halved
 SkillPoints_Child,,{value} points in the selected child's {skill} skill
@@ -82,20 +99,20 @@ Standing_PerTurn,,{CHAR_STA_C}opinion{##} per {C_TRN_C}turn{##}
 Standing_RandomCitizens,,"{CV_({Value})} {CHAR_STA_C}opinion{##} with {NumCitizens} {NumCitizens}|plural(one= random {CHAR_CITVSWOR_C}citizen{##},other=random {CHAR_CITVSWOR_C}citizens{##})"
 Standing_SelectedCharacter,,{value} {CHAR_STA_C}opinion{##} with a selected character
 Standing_Socialize,,"Up to {NumCitizens} {NumCitizens}|plural(one= random {CHAR_CITVSWOR_C}citizen{##},other=random {CHAR_CITVSWOR_C}citizens{##}) {ARROW} {YOU}: {VALUE}{CHAR_STA}"
-Target_UpToRandomCitizen,,"Up to {NumCitizens} {NumCitizens}|plural(one= random {CHAR_CITVSWOR_C}citizen{##},other=random {CHAR_CITVSWOR_C}citizens{##})"
-Target_UpToCitizen,,"Up to {NumCitizens} {NumCitizens}|plural(one= {CHAR_CITVSWOR_C}citizen{##},other={CHAR_CITVSWOR_C}citizens{##})"
 Standing_ThreeCharacters,,"{value} {CHAR_STA_C}opinion{##} with {character1}, {character2}, and {character3}"
 Standing_ThreeRandomOfficialsOppositeGender,,{value} {CHAR_STA_C}opinion{##} with three random officials of the opposite gender
 Standing_TwoCharacters,,{value} {CHAR_STA_C}opinion{##} with {character1} and {character2}
 Surrender_Goods,,goods lost
+Taget_AllMembersOfYourChamber,,All members of your chamber
+Taget_AllOfficeHolders,,All office holders
 Target_AllCitizens,,All citizens
 Target_AllCitizensAndWorkers_01,,All townspeople
 Target_AllCitizensAndWorkers_02,,Everyone
+Target_AllDynastyBuildings,,All buildings of the dynasty
+Target_AllDynastyMembers,,All members of the dynasty
 Target_AllWorkers,,All workers
 Target_AllYourWeapons,,Weapons
 Target_AllYourWorkers,,All your workers
-Taget_AllOfficeHolders,,All office holders
-Taget_AllMembersOfYourChamber,,All members of your chamber
 Target_BetweenTargets,,Inter-target
 Target_BuildingsWorkers,,Target building's workers
 Target_CharacterOfSameProfession,,All citizens of the same {P_C}profession{##}
@@ -114,18 +131,17 @@ Target_Self_03,,Target (self)
 Target_Spouse,,Spouse
 Target_Target,,Target
 Target_ThievesAndRobbers,,{P_THI_C}Thieves{##} and {P_ROB_C}Robbers{##}
+Target_UpToCitizen,,"Up to {NumCitizens} {NumCitizens}|plural(one= {CHAR_CITVSWOR_C}citizen{##},other={CHAR_CITVSWOR_C}citizens{##})"
+Target_UpToRandomCitizen,,"Up to {NumCitizens} {NumCitizens}|plural(one= random {CHAR_CITVSWOR_C}citizen{##},other=random {CHAR_CITVSWOR_C}citizens{##})"
 Target_Workers,,with workers
+ThisSeasonHoney_Contaminated,,This season's harvest is {I_CONHON_C}tainted{##}.
+ThisSeasonHoney_Empty,,This season's harvest yielded no {I_HON_C}honey{##}.
+ThisSeasonHoney_Full,,This season's harvest is {I_HON_C}plentiful{##}.
+ThisSeasonHoney_Half,,This season's harvest is {I_HON_C}modest{##}.
+TrainingFatigue_Cure,,Cures {ST_CHR_TRAFAT_C}Training Fatigue{##}
+TrainingFatigue_Effect,,Cannot be trained
 Trait_ExceptionalBlood,,Children are born with significantly more {S_C}skill{##} points
 Trait_StrongBlood,,Children are born with additional {S_C}skill{##} points
-VigilantDriver_ImmuneToCartAttack,,Immune to {A_ATKCAR_C}cart attacks{##}
-Worker_Quit_Chance_High,,High chance of a worker from the selected building quitting
-Target_AllDynastyMembers,,All members of the dynasty
-Target_AllDynastyBuildings,,All buildings of the dynasty
-DynastyExclusiveActions,,Exclusive Actions
-XPperturn,,{CHAR_XP} per turn
-NoEffects,,No effects
-GuaranteedEffects_Header,,Guaranteed Effects
-OneOfTheseEffects_Header,,One of the Following Effects
 V2_CartWithTag,,Cart With Tag
 V2_EspionageSlot,,Espionage
 V2_EvidenceDynamic,,"Receives Evidence, if available"
@@ -136,27 +152,11 @@ V2_MoneyInterval,,Money
 V2_OfficeWithTag,,Office Position
 V2_ProfessionActive,,Sets Active Profession
 V2_ProfessionRanks,,Sets Profession Rank
-V2_ProfessionXPList,,Profession XP List
 V2_ProfessionXP,,Profession XP
+V2_ProfessionXPList,,Profession XP List
 V2_StatusEffects,,Status Effects
 V2_Storage,,Storage
-AndOthers,,and others…
-TrainingFatigue_Effect,,Cannot be trained
-TrainingFatigue_Cure,,Cures {ST_CHR_TRAFAT_C}Training Fatigue{##}
-CanTrainKillerBee,,Required to {A_TRAKILBEE_C}Train a Killer Bee{##}
-NextSeasonHoney_Full,,Next season's harvest will be {I_HON_C}plentiful{##}.
-NextSeasonHoney_Contaminated,,Next season's harvest will be {I_CONHON_C}tainted{##}.
-NextSeasonHoney_Half,,Next season's harvest will be {I_HON_C}modest{##}.
-NextSeasonHoney_Empty,,Next season's harvest will yield no {I_HON_C}honey{##}.
-ThisSeasonHoney_Full,,This season's harvest is {I_HON_C}plentiful{##}.
-ThisSeasonHoney_Contaminated,,This season's harvest is {I_CONHON_C}tainted{##}.
-ThisSeasonHoney_Half,,This season's harvest is {I_HON_C}modest{##}.
-ThisSeasonHoney_Empty,,This season's harvest yielded no {I_HON_C}honey{##}.
-BuyBuilding_Outcome_TransferToBuyer,,Ownership of the building transfers to you.
-SellBuilding_Outcome_TransferToCity,,Ownership of the building transfers to the city.
-MysteriousDisappearance,,Mysteriously Disappears
+VigilantDriver_ImmuneToCartAttack,,Immune to {A_ATKCAR_C}cart attacks{##}
 VowsExchanged,,The vows were exchanged.
-RevokeOfficeApplication,,"Withdraw any existing application for office, if any."
-ApplyForOffice_Office,,Apply for the office of {office}
-RemoveFromOffice_Office,,Leave the office of {office}
-RevokeOfficeApplication_Office,,Withdraw candidacy for {office}
+Worker_Quit_Chance_High,,High chance of a worker from the selected building quitting
+XPperturn,,{CHAR_XP} per turn

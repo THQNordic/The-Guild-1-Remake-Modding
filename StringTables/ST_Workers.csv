@@ -147,3 +147,6 @@ TaskContextMenu_Storage_Tooltip_OpenContextMenu,,Right-click to configure
 WorkersAtYourBusiness,,At your business
 Employer_DisplayName,,Employer
 Employer_DisplayName_plural,,Employers
+WorkerStatus_AssignedToTask,,Assigned to task
+WorkerStatus_FreeGainingEnergy,,"Resting to gain energy, but can be assigned to task"
+WorkerStatus_FreeFullEnergy,,"Fully rested, can be assigned to task"

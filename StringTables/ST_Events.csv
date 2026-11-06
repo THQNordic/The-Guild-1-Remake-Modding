@@ -616,3 +616,15 @@ WreckedCaravan_Description_1,,"Rumor has it that the caravan is filled to the br
 WreckedCaravan_Description_2,,Go search in and around the city for the wrecked caravan and try to salvage what you can. It may be more than you expect.
 WreckedCaravan_Name,,One Man's Misery Could Be Your Fortune
 UnderWaylayingAttackNoEscort_Option_Denounce_Outcome_Targets,,"Unfortunately, they did not take the evidence with them, and now your misdeeds shall be known by all."
+RomeoAndJuliet_Name,,A Love to Die For
+RomeoAndJuliet_Description_0,,"Your relative and their beloved have been found dead, two empty vials of poison beside them. It seems your decision to end their courtship was more than their tender hearts could bear."
+RomeoAndJuliet_Description_1,,"A letter lies between their bodies, begging that they be buried together."
+RomeoAndJuliet_Description_2,,"Together! Even in death, they insist on defying you. Did they spare a thought for the family? Its good name? The scandal? Now the whole town will think you a monster!"
+RomeoAndJuliet_Description_3,,"And perhaps you are. Perhaps you've been treating your family like dolls, arranging their lives to suit your whims. Perhaps their happiness should have mattered more than your plans. Perhaps, just this once, you should have let them choose."
+RomeoAndJuliet_Description_4,,"But how could you have known they would do something so foolish? You only wanted what was best for them. You did it out of love! Surely, if anyone should understand that, it's those two."
+RomeoAndJuliet_Description_5,,"You denied them each other in life, and now they ask you to unite them in death. It would seem that, even from the grave, these two insist on testing your authority."
+RomeoAndJuliet_Description_6,,"Will you admit your mistake before the townsfolk and pay for a shared burial, even at the cost of your reputation? Or will you bury the whole affair along with the lovers?"
+RomeoAndJuliet_Option_BuryThemTogether,,Bury Them Together
+RomeoAndJuliet_Option_BuryThemSeparate,,Bury Them Separately
+RomeoAndJuliet_Option_BuryThemTogether_Result,,"Their love has finally met with your approval. A little late, perhaps."
+RomeoAndJuliet_Option_BuryThemSeparate_Result,,"Separate graves, as you ordered. A dreadful loss, certainly. But there are other relatives whose futures still require your guidance."

@@ -1,6 +1,8 @@
 Key,Namespace,Translation
 AccidentProtectionIncreased_Description,,Work is carried out with unusual care. The physician finds little to do.
 AccidentProtectionIncreased_DisplayName,,All Fingers Present
+AccProtIncreasedItem_Description,,"Accidents are the Devil's work, and the Devil is not welcome here."
+AccProtIncreasedItem_DisplayName,,Beneath the Holy Cross
 ArtisanalGoods_Description,,Charm is the house specialty. It pairs well with everything on the menu.
 ArtisanalGoods_DisplayName,,Persuasion on Tap
 BackstoryBloodFeud_Description,,Quick with a retort and quicker to reach for a weapon. This dynasty is remarkably good at handling disagreements — and remarkably good at having them.
@@ -70,6 +72,8 @@ Blessed_DisplayName,,Blessed
 Broken_Description,,The cart cannot move until it is {B_HP_C}repaired{##}.
 Broken_DisplayName,,Broken Beyond Use
 Broken_Improves,,"If {B_HP_C}Integrity{##} rises above {value}%, the cart becomes {ST_CAR_WRE_C}Wrecked{##}."
+BrokenHearted_Description,,"Resentment and sorrow weigh heavily upon the soul that aches for love it was denied, leaving it withdrawn, bitter, and unwilling to search for new love."
+BrokenHearted_DisplayName,,Heartbroken
 BustDisplayed_Description,,A symbol of stature that inspires workers and impresses customers.
 BustDisplayed_DisplayName,,Patron's Image
 Captured_Description,,Combat didn't kill them — it just locked them away somewhere unfriendly.
@@ -302,6 +306,8 @@ TerriblyMaintainedCart_Description,,"Barely rolling, mostly rattling."
 TerriblyMaintainedCart_DisplayName,,Run-Down
 TerriblyMaintainedCart_Improves,,"If {B_HP_C}Integrity{##} rises above {value}%, the cart becomes {ST_CAR_BADMAI_C}Neglected{##}."
 TerriblyMaintainedCart_Worsens,,"If {B_HP_C}Integrity{##} falls below {value}%, the cart becomes {ST_CAR_WRE_C}Wrecked{##}."
+TrainingFatigue_Description,,A demanding lesson leaves plenty to think about. The new knowledge needs time to sink in before more can come.
+TrainingFatigue_DisplayName,,Mentally Drained
 TrainLivePerformace_Description,,"Once the show starts, the crowd won't notice the hour — or the bill."
 TrainLivePerformace_DisplayName,,Stage-Ready
 Unemployment_Catastrophic_Description,,"Work has vanished. Resentment grows, and the city feels stuck in place."
@@ -332,7 +338,5 @@ Wrecked_Description,,"Broken, bent, and better as firewood."
 Wrecked_DisplayName,,Wrecked
 Wrecked_Improves,,"If {B_HP_C}Integrity{##} rises above {value}%, the cart becomes {ST_CAR_TERMAI_C}Run-Down{##}."
 Wrecked_Worsens,,"If {B_HP_C}Integrity{##} falls below {value}%, the cart becomes {ST_CAR_BRO_C}Broken Beyond Use{##}."
-TrainingFatigue_DisplayName,,Mentally Drained
-TrainingFatigue_Description,,A demanding lesson leaves plenty to think about. The new knowledge needs time to sink in before more can come.
-AccProtIncreasedItem_DisplayName,,Beneath the Holy Cross
-AccProtIncreasedItem_Description,,"Accidents are the Devil's work, and the Devil is not welcome here."
+DynastyHead_DisplayName,,Dynasty Head
+DynastyHead_Description,,They appear to have inherited all the family's finest qualities.

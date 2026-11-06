@@ -460,25 +460,27 @@ OpeningHours_Range,,Opening Hours: {OpenTime}–{CloseTime}
 CashStash_DisplayName,,Business Fund
 CashStash_Description,,"Money held by this business, separate from your personal funds. The {B_OCC_MGR_C}Master{##} needs this fund to cover business expenses. You can deposit or withdraw money at any time."
 CashStash_Description_extra1,,Which expenses are paid and which earnings are deposited into the fund depend on the Master's assigned {B_MANPRI_C}responsibilities{##}.
-TradeIncomeLimit_DisplayName,,Operating Fund Limit
-TradeIncomeLimit_Description,,The maximum amount of money the business can accumulate from its own operations. Money deposited directly into the Business Fund is not subject to this limit.
+TradeIncomeLimit_DisplayName,,Revenue Distribution Threshold
+TradeIncomeLimit_Description,,"Whenever the Business Fund falls below this limit, earnings from the business are used to replenish it. Once the limit is reached, any additional earnings go directly to your purse. This allows the fund to recover from expenses on its own, without requiring you to constantly deposit more money if it goes below the limit.\nThe limit does not restrict the total amount the fund can hold. You can deposit additional money at any time, even above the limit, or withdraw money whenever you wish."
 CashStash_Deposit_DisplayName,,Deposit
 CashStash_Deposit_Description,,"Take money from your purse and add it to the Business Fund. The {B_OCC_MGR_C}Master{##} will surely put it to good use. After all, you have to spend money to make money!"
 CashStash_Withdraw_DisplayName,,Withdraw
 CashStash_Withdraw_Description,,A little short on coin? Take some money from the business's fund and put it back where it rightfully belongs: your purse.
-TradeIncomeLimit_SetLimit_DisplayName,,Set limit
-TradeIncomeLimit_SetLimit_Description,,"Set the maximum amount of money the business can accumulate from its own operations. Money deposited directly into the Business Fund is not subject to this limit. Once the limit is reached, any income is automatically transferred to your purse. If set to 0, all earnings go directly to your purse."
+TradeIncomeLimit_SetLimit_DisplayName,,Set Threshold
+TradeIncomeLimit_SetLimit_Description,,"Whenever the Business Fund falls below this limit, earnings from the business are used to replenish it. Once the limit is reached, any additional earnings go directly to your purse.  If set to 0, all earnings go directly to your purse."
 TradeIncomeLimit_SetLimit_Button,,Set
 DepositOrWithdrawAmount_Label,,Amount
-TradeIncomeLimit_Limit_Label,,Limit
+TradeIncomeLimit_Limit_Label,,Threshold
 NotEnoughCashStash_Warning,,Insufficient business funds.
 NoAssignedCarts_Warning,,No carts are assigned to this building.
 TradeIncomeLimit_AllToPocket_DisplayName,,All to purse
-TradeIncomeLimit_AllToPocket_Description,,All money earned by the business is automatically transferred to the owner's purse. Money deposited directly into the Business Fund is not subject to this limit.
+TradeIncomeLimit_AllToPocket_Description,,All revenue earned by the business goes directly to your purse instead of being deposited into the Business Fund.
 TradeIncomeLimit_SpillAbove_DisplayName,,above {limit}
-TradeIncomeLimit_SpillAbove_Description,,The business keeps its fund up to the set limit. Any income is automatically transferred to the owner's purse. Money deposited directly into the Business Fund is not subject to this limit.
+TradeIncomeLimit_SpillAbove_Description,,"Business revenue automatically replenishes the Business Fund whenever its balance falls below this threshold. Once the threshold is reached, any additional revenue goes directly to your purse."
 Manager_Privileges_DisplayName,,Responsibilities
 Manager_Privileges_Description,,"You don't have to do everything yourself, but you don't have to give up control either. That's the beauty of being the boss! Keep the parts of the job you enjoy and leave the less appealing responsibilities to someone else."
+Manager_Privileges_AssignAllToManager_Button,,Assign All to Master
+Manager_Privileges_AssignAllToYou_Button,,Handle All Yourself
 Business_Workforce_DisplayName,,Workforce
 Business_Management_DisplayName,,Management
 Business_Ledger_DisplayName,,Ledger
@@ -497,6 +499,7 @@ Manager_Privileges_SellAtMarketplace_DisplayName,,Sell at Marketplace
 Manager_Privileges_SetSalary_DisplayName,,Set Worker Salaries
 Manager_Privileges_SetTreatment_DisplayName,,Set Worker Treatment
 Manager_Privileges_SupplyItems_DisplayName,,Supply Items
+Manager_Privileges_TakeFromOwnedStorefront_DisplayName,,Supply from Your Storefronts
 Manager_Privileges_UpgradeBuilding_DisplayName,,Upgrade Building
 Manager_Privileges_AssignWorkers_Description,,Assign workers to different tasks within the building.
 Manager_Privileges_BuildImprovements_Description,,Construct improvements that enhance the building's capabilities.
@@ -509,6 +512,7 @@ Manager_Privileges_SellAtMarketplace_Description,,Sell goods at the marketplace.
 Manager_Privileges_SetSalary_Description,,Determine how much the building's workers are paid.
 Manager_Privileges_SetTreatment_Description,,Decide how the building's workers are treated.
 Manager_Privileges_SupplyItems_Description,,Purchase crafting materials for the building.
+Manager_Privileges_TakeFromOwnedStorefront_Description,,"Allow the Master to collect items needed for production from your other storefronts and bring them here, instead of purchasing them from the marketplace."
 Manager_Privileges_UpgradeBuilding_Description,,Upgrade the building to a higher level.
 Ledger_BuildingActions_DisplayName,,Other Operations
 Ledger_BuildingActions_Description,,"Money earned or spent through actions performed at this building, separate from its regular trade and business tasks."
@@ -520,3 +524,4 @@ Manager_Privileges_PaidFromCashStash,,The costs of these activities are paid fro
 Manager_Privileges_PaidFromPocket,,The costs of these activities are paid from your purse.
 Manager_Privileges_EarningsToCashStash,,The earnings from these activities are deposited into the Business Fund.
 Manager_Privileges_EarningsToPocket,,The earnings from these activities go directly into your purse.
+Manager_Privileges_NoPrivilegeAssignedToMaster,,No responsibilities have been assigned to the Master yet.

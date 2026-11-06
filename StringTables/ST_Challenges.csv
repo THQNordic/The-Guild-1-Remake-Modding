@@ -1,40 +1,40 @@
 Key,Namespace,Translation
+General_Action_Do,,Do {action}
+General_Action_Do_Success,,Succeed in {action}
 General_Building_Enter,,Enter {building}
 General_Building_Enter_LongDescription,,"Left-click a building in the map view, then click the door handle {doorhandleicon} to step inside."
 General_Building_Enter_LongDescription_extra1,,"Some buildings have opening hours or are not accessible to everyone. In those cases, the door handle will not be available."
-General_WorkerActivity_Start,,Assign a worker to {task}
-General_WorkerActivity_Finish,,Have a worker do {task}
-General_Item_Craft,,Craft {item}
-General_Item_Craft_LongDescription,,"At your business, left-click a worker portrait. Once attached to the cursor, left-click the activity you want to assign them to."
-General_Item_Craft_LongDescription_extra1,,Make sure you have the materials they need in the storeroom.
+General_Building_Improvement_Build,,Build {improvement}
+General_Building_Own,,Own {building_lvl}
+General_Cart_SendTo,,Send cart to {building}
+General_Child_Number,,"Have {number} {number}|plural(one=child,other=children)"
 General_Item_Buy,,Buy {item}
 General_Item_Buy_LongDescription,,"Visit the Marketplace, you can do so by using the red buttons {marketplaceicon} on the left. To buy an item for personal use, left-click it, then left-click an empty slot in your {inventoryicon} personal inventory."
 General_Item_Buy_LongDescription_extra1,,"To buy crafting materials for your business, send your cart to the Marketplace and place the purchased materials in one of the cart's slots instead."
 General_Item_Buy_LongDescription_extra2,,You can also visit other workshops. Any items they have for sale in their storefront can be loaded directly into your cart.
-General_Item_Sell,,Sell {item}
-General_Item_Sell_LongDescription_extra1,,"At your business, load the cart by left-clicking an item, then left-clicking a cart slot. You can then send the cart to the {marketplaceicon} Marketplace. Once it arrives, left-click an item in the cart, then left-click the highlighted area to immediatly sell it."
-General_Item_Sell_LongDescription_extra2,,You can also sell items directly from your business by moving them from the storeroom to the storefront and waiting for a customer to purchase them.
-General_Item_Use,,Use {item}
-General_Item_Use_LongDescription,,"To use an item, it must be in your {inventoryicon}personal inventory. Right-click the item to open its context menu, then select Use. Finally, confirm who or what you want to use the item on."
+General_Item_Craft,,Craft {item}
+General_Item_Craft_LongDescription,,"At your business, left-click a worker portrait. Once attached to the cursor, left-click the activity you want to assign them to."
+General_Item_Craft_LongDescription_extra1,,Make sure you have the materials they need in the storeroom.
 General_Item_Have_Inventory,,Have {number} {item} in inventory
 General_Item_Have_Inventory_LongDescription,,"You can load {I_TYP_INVITE_C}inventory items{##} into your personal inventory, either from the Marketplace or from your own business."
 General_Item_Have_Inventory_LongDescription_extra1,,Your personal inventory is the coin purse {inventoryicon} beside your character portrait in the bottom-left corner.
-General_Cart_SendTo,,Send cart to {building}
-General_Action_Do,,Do {action}
-General_Action_Do_Success,,Succeed in {action}
-General_Item_Sell_Value_Marketplace,,Sell {value} worth of items at the marketplace
-General_Item_Sell_Value_Storefront,,Sell {value} worth of items from the storefront
+General_Item_Sell,,Sell {item}
+General_Item_Sell_LongDescription_extra1,,"At your business, load the cart by left-clicking an item, then left-clicking a cart slot. You can then send the cart to the {marketplaceicon} Marketplace. Once it arrives, left-click an item in the cart, then left-click the highlighted area to immediatly sell it."
+General_Item_Sell_LongDescription_extra2,,You can also sell items directly from your business by moving them from the storeroom to the storefront and waiting for a customer to purchase them.
 General_Item_Sell_Value,,Sell {value} worth of items
+General_Item_Sell_Value_Marketplace,,Sell {value} worth of items at the marketplace
 General_Item_Sell_Value_Specific,,Sell {value} worth of {item}
-General_Building_Improvement_Build,,Build {improvement}
-General_Building_Own,,Own {building_lvl}
-General_Wealth,,Achieve {value} wealth
-General_Renown,,Achieve {value} renown
-General_Profession_level,,Achieve {profession_lvl}
-General_Child_Number,,"Have {number} {number}|plural(one=child,other=children)"
+General_Item_Sell_Value_Storefront,,Sell {value} worth of items from the storefront
+General_Item_Use,,Use {item}
+General_Item_Use_LongDescription,,"To use an item, it must be in your {inventoryicon}personal inventory. Right-click the item to open its context menu, then select Use. Finally, confirm who or what you want to use the item on."
 General_Office,,Get {office}
 General_Office_level,,Get {office_lvl}
+General_Profession_level,,Achieve {profession_lvl}
+General_Renown,,Achieve {value} renown
 General_Title,,Achieve {title}
+General_Wealth,,Achieve {value} wealth
+General_WorkerActivity_Finish,,Have a worker do {task}
+General_WorkerActivity_Start,,Assign a worker to {task}
 Onboarding_AdjustWorkerSalary_Description,,Change your workers' salary
 Onboarding_AdjustWorkerSalary_DisplayName,,Pay Day
 Onboarding_AdjustWorkerSalary_LongDescription,,Open your business and select the Business tab. Use the {WOR_SAL_C}Salary{##} and {WOR_TRE_C}Treatment{##} sliders to decide how much your workers earn and how well they are treated.
@@ -74,6 +74,7 @@ Onboarding_BuyMaterials_DisplayName,,Stock Up
 Onboarding_BuyMaterials_DisplayName_alt,,A Market Spree
 Onboarding_BuyMaterials_LongDescription,,"Nothing comes from nothing, so make sure your workers have what they need.\n\nPrices rise and fall with supply and demand, so keep an eye on the marketplace and have a cart ready whenever a good deal appears.\n\nTo buy {I_TYP_RAWMAT_C}crafting materials{##}, send your {CAR_C}cart{##} to the {B_PUB_MKT_C}Marketplace{##}, place the purchased items in its slots, then send the cart back to your smithy. Make sure to keep your carts in good {B_HP_C}repair{##} so they don't break down."
 Onboarding_BuyMaterials_LongDescription_alt,,tbd
+Onboarding_ChallengeCompleted_Notification,,Well done! You've achieved a goal:\n • {description}
 Onboarding_ClaimTitle_Description,,Claim your next title
 Onboarding_ClaimTitle_DisplayName,,Climb The Social Ladder
 Onboarding_ClaimTitle_LongDescription,,"Humans have invented many ways to order society and rank one another's worth. In this society, {T_C}titles{##} come before names and define your rights.\n\nAs soon as you have acquired enough {CHAR_WEA_C}wealth{##} to be considered a {T_FULCIT_C}burgher{##}, make it official by claiming the title at the town hall.\n\nIn the left sidebar, click {HB_TOWHAL} {B_PUB_TOWHAL_C}Town Hall{##}, or open {HB_PERACT} Personal Actions, and select {T_C}Claim Next Title{##}."
@@ -129,9 +130,9 @@ Onboarding_OverseeWork_Description,,Go to your smithy and oversee work
 Onboarding_OverseeWork_DisplayName,,Raise Productivity
 Onboarding_OverseeWork_LongDescription,,"At your smithy, open the Actions tab and select {A_OVEPRO_C}Oversee Work{##}."
 Onboarding_PressCharges_Description,,Obtain evidence and press charges
+Onboarding_PressCharges_Description_alt,,Press Charges
 Onboarding_PressCharges_DisplayName,,Law and Order
 Onboarding_PressCharges_LongDescription,,"You can obtain {CR_EVI_C}evidence{##} by {A_SPY_C}spying{##} on others, though you will need a {B_IMP_SPY_C}spyglass{##} to do so. Alternatively, you can {A_SNI_C}report rumors{##} to {O_CHA_INF_C}informants{##}. While closely observing the people around you and earning some money in the process, you may uncover evidence of crimes!\n\nOnce you have obtained evidence, open {HB_CRIEVI} Crime and Evidence on the left and select {A_PRECHA_C}Press Charges{##}."
-Onboarding_PressCharges_Description_alt,,Press Charges
 Onboarding_PressCharges_LongDescription_alt,,"Once you have obtained {CR_EVI_C}evidence{##}, use it to gain advantage over your opponents. Open {HB_CRIEVI} Crime and Evidence in the left sidebar, select {A_PRECHA_C}Press Charges{##}, and wait for the accused to go to trial."
 Onboarding_PrivateTime_Description,,Spend private time with your spouse
 Onboarding_PrivateTime_DisplayName,,Behind Closed Doors
@@ -175,4 +176,3 @@ Onboarding_VisitTownHall_LongDescription,,"You can obtain {CR_EVI_C}evidence{##}
 Onboarding_WinElection_Description,,Win an election
 Onboarding_WinElection_DisplayName,,Claim the Seat
 Onboarding_WinElection_LongDescription,,"After applying for {O_TYP_CIVOFF_C}office{##}, check {HB_UPCOMEVE} Upcoming Events to see when the {O_ELE_C}election{##} will take place. Improve your {S_RHE_C}Rhetoric{##} or raise the appointers' {CHAR_STA_C}opinion{##} of you to increase your chances against the other candidates."
-Onboarding_ChallengeCompleted_Notification,,Well done! You've achieved a goal:\n • {description}

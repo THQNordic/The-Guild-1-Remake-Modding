@@ -1,5 +1,6 @@
 Key,Namespace,Translation
 AllSaves_MultiplayerSingleplayer,,All
+BaseValue_DisplayName,,Base Value
 Benefits_DisplayName,,Benefits
 Benefits_DisplayName_My,,My Benefits
 Benefits_Office,,Office Benefits ({office})
@@ -44,6 +45,8 @@ ContextMenu_Open,,Open Context Menu
 Cost_Label,,Cost
 Costs_Label,,Costs
 CostsAndRequirements_Label,,Costs and Requirements
+DeleteSave_Confirmation,,Are you sure you want to delete this save?
+DeleteSave_DisplayName,,Delete Save
 Demo_DisplayName,,Demo Edition
 Demo_FullGameRequirement_Description,,"Oh, you want that too? Yeah… not in the demo, sadly. You'll find it in the full game."
 Demo_FullGameRequirement_DisplayName,,Full Game
@@ -61,7 +64,7 @@ Demo_Victory_DisplayName,,Grow your business
 Diorama_Enter,,Visit: {place}
 Diorama_Interaction_Instruction,,Click a character to learn more about them and see the actions available.
 Diorama_Leave,,Return to the City
-EarlyAccess_GameLobby_Message,,"This game is still being developed by a small, dedicated team, and you will most certainly encounter unfinished features and bugs. Your feedback is extremely valuable for the future development of the game. Please join our Discord to share your thoughts, report issues, or just chat with us about The Guild!"
+EarlyAccess_GameLobby_Message,,"This game is still being developed by a small, dedicated team, and you will most certainly encounter unfinished features and bugs, including limited localization. We will translate the game into many languages, but this will take a while because features are still being fleshed out according to your feedback. In the meantime, check the Steam Workshop for fan translations so you can enjoy the game in your language. \nYour feedback is extremely valuable for the future development of the game. Please join our Discord to share your thoughts, report issues, or just chat with us about The Guild!"
 EarlyAccess_GameLobby_Title,,Early Access
 EarlyAccess_Steam_Prompt,,Get Early Access
 EveryTurn_Label,,Every turn
@@ -97,8 +100,8 @@ General_Button_Close,,Close
 General_Button_Confirm,,Confirm
 General_Button_Continue,,Continue
 General_Button_ContinuePlaying,,Continue Playing
-General_Button_DoNothing,,Do nothing
 General_Button_Delete,,Delete
+General_Button_DoNothing,,Do nothing
 General_Button_Edit,,Edit
 General_Button_Exit,,Exit
 General_Button_HostGame,,Host Game
@@ -116,6 +119,7 @@ General_Button_Resume,,Resume
 General_Button_Select,,Select
 General_Button_Start,,Start
 General_Button_StartGame,,Start Game
+General_Button_StartGame_v2,,Create Game
 General_Button_Yes,,Yes
 General_ColonSeparatedTerms,,{term1}: {term2}
 General_Connector_Or,, or 
@@ -147,6 +151,8 @@ HUD_Timeline_DisplayName,,Timeline
 InProgress,,In progress…
 JoinDiscord_Prompt,,Join us on Discord
 LedgerScreen_DisplayName,,Ledger
+LeftClickToDrop_Instruction,,Left-click to drop
+LeftClickToPick_Instruction,,Left-click to pick
 Level_LevelUp_Prompt,,Level up
 Level_Number_Label,,Level {number}
 LocalizationIncomplete_Warning_Message,,Some parts of the game are not yet translated and will appear in English.
@@ -219,6 +225,8 @@ MoneyPerTurn,,{CV_({Value})} {icon} every {C_TRN_C}turn{##}
 MoneyPerTurn_alt,,{CV_({Value})} {icon}/{C_TRN_C}turn{##}
 MoneyPerYear,,{CV_({Value})} {icon}/yr
 MoveCameraTo_Button,,Go to Location
+NetworkFailure_ErrorMessage,,Network connection lost. Please check your connection and try again.
+OpenSelectionDropdown_Button,,Select from the list
 OutcomePresentation_Header,,The following changes occurred:
 Parameter_Integrity_Description,,"Buildings and carts wear down over time. Lost integrity means lost {B_PARAM_VAL_C}value{##}. Since your {CHAR_WEA_C}wealth{##} is measured by what you own, every crack and splinter lowers it."
 Parameter_Integrity_DisplayName,,Integrity
@@ -296,9 +304,34 @@ PriceModifier_TimeOfDay_DisplayName,,Time of Day
 PriceModifier_TouristTax_Description,,"The accent gives them away every time. Visitors may not know the streets, the customs or the right price for an onion, but they will quickly learn about the city's hospitality fee."
 PriceModifier_TouristTax_DisplayName,,Hospitality Fee
 Randomize_Button,,Randomize
-OpenSelectionDropdown_Button,,Select from the list
 ReportBug_Prompt,,Report a bug
 Requirements_Label,,Requirements
+RequirementSimple_AdultAge_DisplayName,,"At least {heir_min_age} {heir_min_age}|plural(one=year,other=years) old"
+RequirementSimple_ChildAge_DisplayName,,"Under {heir_min_age} {heir_min_age}|plural(one=year,other=years) old"
+RequirementSimple_DoesNotOwnContextEntity_DisplayName,,Does not own this building
+RequirementSimple_DynastyHeir_DisplayName,,Dynasty heir
+RequirementSimple_HasAnyEvidence_DisplayName,,Has evidence
+RequirementSimple_HasChildren_DisplayName,,Has children
+RequirementSimple_HasCourtedCandidate_DisplayName,,Is courting someone
+RequirementSimple_HasEvidenceAgainstContextEntity_DisplayName,,Has evidence against the target
+RequirementSimple_HasEvidenceNotAgainstContextEntity_DisplayName,,Has evidence against someone else
+RequirementSimple_HasHeir_DisplayName,,Has an heir
+RequirementSimple_HasNoChildren_DisplayName,,No children
+RequirementSimple_HasNoCourtedCandidate_DisplayName,,Is not courting anyone
+RequirementSimple_HasNoEvidence_DisplayName,,No evidence
+RequirementSimple_HasNoHeir_DisplayName,,No heir
+RequirementSimple_HasNoOffice_DisplayName,,Holds no office position
+RequirementSimple_HasNoSpouse_DisplayName,,Unmarried
+RequirementSimple_HasOffice_DisplayName,,Holds an office position
+RequirementSimple_HasSpouse_DisplayName,,Married
+RequirementSimple_IsMainResidence_DisplayName,,Is main residence
+RequirementSimple_IsNotFullCitizen_DisplayName,,Not a burgher
+RequirementSimple_IsNotImprisoned_DisplayName,,Not imprisoned
+RequirementSimple_IsNotMainResidence_DisplayName,,Is not main residence
+RequirementSimple_IsNotNoble_DisplayName,,Not a noble
+RequirementSimple_NotDynastyHead_DisplayName,,Not the dynasty head
+RequirementSimple_NotDynastyHeir_DisplayName,,Not the dynasty heir
+RequirementSimple_OwnsContextEntity_DisplayName,,Owns this building
 RoadMap_Button,,Check our Roadmap!
 RoadMap_Button_alt,,Roadmap
 RomanNumeral_01,,I
@@ -324,6 +357,7 @@ SelectAVictim_Prompt,,Select a victim
 SelectAWorker_Prompt,,Select a worker
 SelectChild_Prompt,,Select a child
 SelectCitizen_Prompt,,"Select {NumCitizens} {NumCitizens}|plural(one=citizen,other=citizens)"
+Selected_Generic,,Selected:
 SelectEvidence_Prompt,,Select evidence
 SelectTarget_Prompt,,Select a target
 SelectTarget_Prompt_alt,,Select Target
@@ -358,6 +392,24 @@ TooltipClose_All,,Dismiss All Locked Tooltips
 TooltipClose_Instruction,,Left-click to dismiss
 TooltipLock,,Lock Tooltip
 TooltipLock_Instruction,,Middle-click to lock
+Transaction_Income_Actions_CityReceivesActionCostMoney_Description,,"Requests, permits, titles, and other official services that keep city officials busy often come with a fee. Whether handled at the town hall or elsewhere, the money is meant to find its way into the city treasury — assuming, of course, the good principles of everyone involved."
+Transaction_Income_Actions_CityReceivesActionCostMoney_DisplayName,,Civic Service Fees
+Transaction_Income_CashStash_OwnerTransferredFromOwnedStash_Description,,Money withdrawn from a business's fund and added to your purse.
+Transaction_Income_CashStash_OwnerTransferredFromOwnedStash_DisplayName,,Withdrawal from Business Fund
+Transaction_Income_CashStash_OwnerTransferredToOwnedStash_Description,,Money transferred from your purse into the business's fund.
+Transaction_Income_CashStash_OwnerTransferredToOwnedStash_DisplayName,,Deposit from Purse
+Transaction_Income_CityStockReplenishment_SellToForeignRegions_Description,,"When the city has more goods than it needs, the excess can be sold beyond its borders instead of left gathering dust. The proceeds are added to the city treasury."
+Transaction_Income_CityStockReplenishment_SellToForeignRegions_DisplayName,,Surplus Exports
+Transaction_Payment_Actions_CitySpendsActionCostMoney_Description,,"City officials use funds from the treasury to build, repair, and improve the city. At least, that is what the money is supposed to be for."
+Transaction_Payment_Actions_CitySpendsActionCostMoney_DisplayName,,Public Works Expenses
+Transaction_Payment_Actions_CitySpendsActionOutcomeMoney_Description,,"This is money the city pays because of the result of an official action, not the cost of carrying it out. Once the matter is resolved, rewards, compensation, reimbursements, and similar payouts may be taken from the city treasury."
+Transaction_Payment_Actions_CitySpendsActionOutcomeMoney_DisplayName,,Civic Payouts
+Transaction_Payment_CashStash_OwnerTransferredFromOwnedStash_Description,,Money withdrawn from a business's fund and added to your purse.
+Transaction_Payment_CashStash_OwnerTransferredFromOwnedStash_DisplayName,,Withdrawal to Purse
+Transaction_Payment_CashStash_OwnerTransferredToOwnedStash_Description,,Money transferred from your purse into the business's fund.
+Transaction_Payment_CashStash_OwnerTransferredToOwnedStash_DisplayName,,Deposit to Business Fund
+Transaction_Payment_CityStockReplenishment_BuyFromForeignRegions_Description,,"When the city runs short of goods needed by its markets and storehouses, more are purchased from beyond the region to replenish local stocks. The cost is paid from the city treasury."
+Transaction_Payment_CityStockReplenishment_BuyFromForeignRegions_DisplayName,,Stock Imports
 TributeToFirstGuild_GameLobby_Message,,"The Guild 1 Remake: Europa 1410 is a deliberate return to the origins of the series and an homage to its first game, Europa 1400: The Guild.\n\nTrue to the original concept, you manage your business and guide your dynasty from a strategist's perspective rather than controlling characters directly. Set your plans and schemes in motion and watch how they unfold!"
 TributeToFirstGuild_GameLobby_Title,,A Tribute to the First Guild
 Turn_Description,,"Time advances in turns.\nEach turn represents a full cycle of daily activity, from morning to night.\nWith every turn, the season and year progress."
@@ -379,6 +431,18 @@ UpcomingEventsScreen_ThisTurn,,This turn
 UpcomingEventsScreen_Trial,,Accused: {1}\nAccuser: {2}\nCrime: {3}\nJury: {4}
 UpcomingEventsScreen_Wedding,,{bride} and {groom}
 UpcomingEventsScreen_Wedding_alt,,Bride and Groom:
+V2_UI_All_Description,,All of the following must be true.
+V2_UI_All_DisplayName,,All of the following
+V2_UI_Any_Description,,At least one of the following must be true.
+V2_UI_Any_DisplayName,,TBD
+V2_UI_HasOne_Description,,Exactly one of the following must be true.
+V2_UI_HasOne_DisplayName,,TBD
+V2_UI_NotAll_Description,,At least one of the following must be false.
+V2_UI_NotAll_DisplayName,,TBD
+V2_UI_NotAny_Description,,All of the following must be false.
+V2_UI_NotAny_DisplayName,,TBD
+V2_UI_NotOne_Description,,Anything exactly one of the following must be true.
+V2_UI_NotOne_DisplayName,,TBD
 VictoryCondition_Challenge_General_CongratulationText,,Well done! You've completed a challenge.
 VictoryCondition_Challenge_Office_CongratulationText,,A foothold in the halls of power. The real game is just beginning.
 VictoryCondition_Challenge_Title_CongratulationText,,"You've risen above where you started. This is your first title, but there are greater ones still to claim."
@@ -397,68 +461,9 @@ VictoryCondition_Title_CongratulationText,,"Congratulations! You proved that har
 VictoryCondition_Title_Description,,Attain the {T_C}title{##} of {title}
 VictoryCondition_Wealth_CongratulationText,,"Impressive! You knew what others pretend not to — that money moves the world. While they chased prestige, you took the prize that matters."
 VictoryCondition_Wealth_Description,,Amass {value} {CHAR_WEA_C}wealth{##}
+Warning_SaveIncompatible_1,,This save was created using an older version of the game and is incompatible with the current version.
+Warning_SaveIncompatible_2,,Please consider deleting incompatible saves.
 Warning_SaveLimit_Header,,Caution!
 Warning_SaveLimit_Message,,"You can keep up to {NumManual} {NumManual}|plural(one=manual save,other=manual saves) and {NumAuto} {NumAuto}|plural(one=autosave,other=autosaves) — tracked separately for singleplayer and multiplayer. Once you hit the limit, saving again will overwrite the oldest slot."
 Wishlist_Steam_Prompt,,Wishlist the game on Steam
 Wishlist_Steam_Prompt_alt,,Wishlist on Steam
-NetworkFailure_ErrorMessage,,Network connection lost. Please check your connection and try again.
-BaseValue_DisplayName,,Base Value
-Selected_Generic,,Selected:
-LeftClickToPick_Instruction,,Left-click to pick
-LeftClickToDrop_Instruction,,Left-click to drop
-DeleteSave_DisplayName,,Delete Save
-DeleteSave_Confirmation,,Are you sure you want to delete this save?
-V2_UI_All_DisplayName,,All of the following
-V2_UI_Any_DisplayName,,TBD
-V2_UI_NotAny_DisplayName,,TBD
-V2_UI_NotAll_DisplayName,,TBD
-V2_UI_HasOne_DisplayName,,TBD
-V2_UI_NotOne_DisplayName,,TBD
-V2_UI_All_Description,,All of the following must be true.
-V2_UI_Any_Description,,At least one of the following must be true.
-V2_UI_NotAny_Description,,All of the following must be false.
-V2_UI_NotAll_Description,,At least one of the following must be false.
-V2_UI_HasOne_Description,,Exactly one of the following must be true.
-V2_UI_NotOne_Description,,Anything exactly one of the following must be true.
-Transaction_Income_Actions_CityReceivesActionCostMoney_DisplayName,,Civic Service Fees
-Transaction_Income_Actions_CityReceivesActionCostMoney_Description,,"Requests, permits, titles, and other official services that keep city officials busy often come with a fee. Whether handled at the town hall or elsewhere, the money is meant to find its way into the city treasury — assuming, of course, the good principles of everyone involved."
-Transaction_Income_CityStockReplenishment_SellToForeignRegions_DisplayName,,Surplus Exports
-Transaction_Income_CityStockReplenishment_SellToForeignRegions_Description,,"When the city has more goods than it needs, the excess can be sold beyond its borders instead of left gathering dust. The proceeds are added to the city treasury."
-Transaction_Payment_Actions_CitySpendsActionCostMoney_DisplayName,,Public Works Expenses
-Transaction_Payment_Actions_CitySpendsActionCostMoney_Description,,"City officials use funds from the treasury to build, repair, and improve the city. At least, that is what the money is supposed to be for."
-Transaction_Payment_Actions_CitySpendsActionOutcomeMoney_DisplayName,,Civic Payouts
-Transaction_Payment_Actions_CitySpendsActionOutcomeMoney_Description,,"This is money the city pays because of the result of an official action, not the cost of carrying it out. Once the matter is resolved, rewards, compensation, reimbursements, and similar payouts may be taken from the city treasury."
-Transaction_Payment_CityStockReplenishment_BuyFromForeignRegions_DisplayName,,Stock Imports
-Transaction_Payment_CityStockReplenishment_BuyFromForeignRegions_Description,,"When the city runs short of goods needed by its markets and storehouses, more are purchased from beyond the region to replenish local stocks. The cost is paid from the city treasury."
-RequirementSimple_AdultAge_DisplayName,,"At least {heir_min_age} {heir_min_age}|plural(one=year,other=years) old"
-RequirementSimple_ChildAge_DisplayName,,"Under {heir_min_age} {heir_min_age}|plural(one=year,other=years) old"
-RequirementSimple_DoesNotOwnContextEntity_DisplayName,,Does not own this building
-RequirementSimple_DynastyHeir_DisplayName,,Dynasty heir
-RequirementSimple_HasAnyEvidence_DisplayName,,Has evidence
-RequirementSimple_HasChildren_DisplayName,,Has children
-RequirementSimple_HasCourtedCandidate_DisplayName,,Is courting someone
-RequirementSimple_HasEvidenceAgainstContextEntity_DisplayName,,Has evidence against the target
-RequirementSimple_HasEvidenceNotAgainstContextEntity_DisplayName,,Has evidence against someone else
-RequirementSimple_HasHeir_DisplayName,,Has an heir
-RequirementSimple_HasNoChildren_DisplayName,,No children
-RequirementSimple_HasNoCourtedCandidate_DisplayName,,Is not courting anyone
-RequirementSimple_HasNoEvidence_DisplayName,,No evidence
-RequirementSimple_HasNoHeir_DisplayName,,No heir
-RequirementSimple_HasNoOffice_DisplayName,,Holds no office position
-RequirementSimple_HasNoSpouse_DisplayName,,Unmarried
-RequirementSimple_HasOffice_DisplayName,,Holds an office position
-RequirementSimple_HasSpouse_DisplayName,,Married
-RequirementSimple_IsNotFullCitizen_DisplayName,,Not a burgher
-RequirementSimple_IsNotImprisoned_DisplayName,,Not imprisoned
-RequirementSimple_IsNotNoble_DisplayName,,Not a noble
-RequirementSimple_NotDynastyHead_DisplayName,,Not the dynasty head
-RequirementSimple_NotDynastyHeir_DisplayName,,Not the dynasty heir
-RequirementSimple_OwnsContextEntity_DisplayName,,Owns this building
-Transaction_Income_CashStash_OwnerTransferredFromOwnedStash_DisplayName,,Withdrawal from Business Fund
-Transaction_Income_CashStash_OwnerTransferredToOwnedStash_DisplayName,,Deposit from Purse
-Transaction_Payment_CashStash_OwnerTransferredFromOwnedStash_DisplayName,,Withdrawal to Purse
-Transaction_Payment_CashStash_OwnerTransferredToOwnedStash_DisplayName,,Deposit to Business Fund
-Transaction_Income_CashStash_OwnerTransferredFromOwnedStash_Description,,Money withdrawn from a business's fund and added to your purse.
-Transaction_Income_CashStash_OwnerTransferredToOwnedStash_Description,,Money transferred from your purse into the business's fund.
-Transaction_Payment_CashStash_OwnerTransferredFromOwnedStash_Description,,Money withdrawn from a business's fund and added to your purse.
-Transaction_Payment_CashStash_OwnerTransferredToOwnedStash_Description,,Money transferred from your purse into the business's fund.

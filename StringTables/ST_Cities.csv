@@ -1,13 +1,21 @@
 Key,Namespace,Translation
 AccidentChance_DisplayName_alt,,Quarter Accident Risk
+City_Difficulty_DisplayName,,Difficulty
+City_Difficulty_Easy,,Easy
+City_Difficulty_Hard,,Hard
+City_Difficulty_Normal,,Normal
+City_Difficulty_VeryEasy,,Very Easy
+City_Difficulty_VeryHard,,Extreme
 City_DisplayName,,City
 City_DisplayName_plural,,Cities
+City_Freiburg_Description,,"A busy city beside the Black Forest, known for its markets, craftsmen, and great church."
+City_Freiburg_DisplayName,,Freiburg
 City_Graz_Description,,"The Habsburg bastion on the Empire's restless frontier, fortified by stone, trade, and stubborn ambition."
 City_Graz_DisplayName,,Graz
 City_Heerlen_Description,,"A fortified settlement in the Duchy of Brabant, perfect for learning the various mechanics of Europa 1410 before jumping into a city of your choosing."
 City_Heerlen_DisplayName,,Heerlen
-City_Heerlen_ProfessionWarning,,"In Herle, you can only play as a Smith. Choose another city for more profession options."
 City_Heerlen_DisplayName_alt,,Herle
+City_Heerlen_ProfessionWarning,,"In Herle, you can only play as a Smith. Choose another city for more profession options."
 City_Kuttenberg_Description,,"Bohemia's silver vein, a mining town that carves coin from earth and fills the treasuries of kings."
 City_Kuttenberg_Description_alt,,"Three mines bleed silver from the hills to the north and west; the rest of the city exists to spend it. Four districts sprawl around the clamorous marketplace, while St Barbara's, still unfinished, already stands as a monument to the city's pride, paid for with silver from its own hills."
 City_Kuttenberg_DisplayName,,Kuttenberg
@@ -15,16 +23,21 @@ City_London_Description,,"Western Europe's giant of 100,000 souls — thriving w
 City_London_DisplayName,,London
 City_Nurnberg_Description,,"The Empire's proud workshop, where patrician hands forge law and iron alike behind walls that bow to no prince."
 City_Nurnberg_DisplayName,,Nuremberg
+City_Size_DisplayName,,City Size
+City_Size_DisplayName_alt,,Size
+City_Size_Large,,Large
+City_Size_Medium,,Medium
+City_Size_Small,,Small
+City_Size_VeryLarge,,Very Large
+City_Size_VerySmall,,Very Small
 City_Wroclaw_Description,,"A Silesian crossroads of Czech authority and German tradition, where shifting allegiances and competing tongues define a city never truly claimed by one crown."
 City_Wroclaw_DisplayName,,Breslau
 City_Wroclaw_DisplayName_alt,,Wrocław
-City_Freiburg_DisplayName,,Freiburg
-City_Freiburg_Description,,"A busy city beside the Black Forest, known for its markets, craftsmen, and great church."
 CityHygiene_Description,,"Sanitation reflects city cleanliness and its impact on disease spread, especially among the homeless. "
 CityHygiene_Description_extra1,,"Poor Sanitation leads to frequent outbreaks, weakening the workforce, reducing productivity, and threatening population growth."
 CityInfrastructure_DisplayName,,Infrastructure
-CityOverview_DisplayName,,City Overview
 CityOverview_Button,,Open City Overview
+CityOverview_DisplayName,,City Overview
 CityStatictics_DisplayName,,Statistics
 CrimeRate_Description,,"Crime rate measures city safety and public perception, not just what is legally allowed."
 CrimeRate_Description_extra1,,"High crime lowers city reputation with the Emperor, increases accident risks, and makes patrolling harder for guards while benefiting criminals."
@@ -34,6 +47,23 @@ District_Description,,Major city divisions that provide space for expansion.
 District_Description_extra1,,"The Fencing Master, Dungeon Master, Colonel and Steward are responsible for unlocking new districts and fortifying them with walls."
 District_DisplayName,,District
 District_DisplayName_plural,,Districts
+Freiburg_District_01_DisplayName,,Old Town
+Freiburg_District_02_DisplayName,,Southern Outskirts
+Freiburg_District_03_DisplayName,,Neuburg
+Freiburg_District_04_DisplayName,,Western Fields
+Freiburg_Quarter_01_DisplayName,,Cathedral Square
+Freiburg_Quarter_02_DisplayName,,Rathausplatz
+Freiburg_Quarter_03_DisplayName,,Roach Village
+Freiburg_Quarter_04_DisplayName,,Holzmarkt
+Freiburg_Quarter_05_DisplayName,,Schlossberg
+Freiburg_Quarter_06_DisplayName,,Wheat Fields
+Freiburg_Quarter_07_DisplayName,,Water Canal Bank
+Freiburg_Quarter_08_DisplayName,,Rolling Farmland
+Freiburg_Quarter_09_DisplayName,,Mining Settlement
+Freiburg_Quarter_10_DisplayName,,Northern Hills
+Freiburg_Quarter_11_DisplayName,,Western Woods
+Freiburg_Quarter_12_DisplayName,,Wiehre
+Freiburg_Quarter_13_DisplayName,,Neuburg Gate Entrance
 Graz_Alchemist_Description,,tbd
 Graz_District_01_DisplayName,,Graz Town
 Graz_District_02_DisplayName,,Lend
@@ -92,6 +122,9 @@ Kuttenberg_Smith_Description,,"Your {B_OCC_SMI_01_C}forge{##} sits a {C_QUA_C}qu
 Kuttenberg_StoneMason_Description,,tbd
 Kuttenberg_Tailor_Description,,tbd
 Kuttenberg_Thief_Description,,tbd
+NumDynasties,,"{NumDynasties} {NumDynasties}|plural(one={CHAR_DYN_C}dynasty{##},other={CHAR_DYN_C}dynasties{##})"
+NumPlayers,,"{NumPlayers} {NumPlayers}|plural(one=player,other=players)"
+NumStartingDynasties,,"{NumStartingDynasties} {NumStartingDynasties}|plural(one=contender,other=contenders)"
 Nuremberg_Alchemist_Description,,tbd
 Nuremberg_Guard_Description,,tbd
 Nuremberg_Innkeeper_Description,,tbd
@@ -189,36 +222,3 @@ Wroclaw_Smith_Description,,tbd
 Wroclaw_StoneMason_Description,,tbd
 Wroclaw_Tailor_Description,,tbd
 Wroclaw_Thief_Description,,tbd
-NumPlayers,,"{NumPlayers} {NumPlayers}|plural(one=player,other=players)"
-NumDynasties,,"{NumDynasties} {NumDynasties}|plural(one={CHAR_DYN_C}dynasty{##},other={CHAR_DYN_C}dynasties{##})"
-NumStartingDynasties,,"{NumStartingDynasties} {NumStartingDynasties}|plural(one=contender,other=contenders)"
-Freiburg_Quarter_01_DisplayName,,Cathedral Square
-Freiburg_Quarter_02_DisplayName,,Rathausplatz
-Freiburg_Quarter_03_DisplayName,,Roach Village
-Freiburg_Quarter_04_DisplayName,,Holzmarkt
-Freiburg_Quarter_05_DisplayName,,Schlossberg
-Freiburg_Quarter_06_DisplayName,,Wheat Fields
-Freiburg_Quarter_07_DisplayName,,Water Canal Bank
-Freiburg_Quarter_08_DisplayName,,Rolling Farmland
-Freiburg_Quarter_09_DisplayName,,Mining Settlement
-Freiburg_Quarter_10_DisplayName,,Northern Hills
-Freiburg_Quarter_11_DisplayName,,Western Woods
-Freiburg_Quarter_12_DisplayName,,Wiehre
-Freiburg_Quarter_13_DisplayName,,Neuburg Gate Entrance
-Freiburg_District_01_DisplayName,,Old Town
-Freiburg_District_02_DisplayName,,Southern Outskirts
-Freiburg_District_03_DisplayName,,Neuburg
-Freiburg_District_04_DisplayName,,Western Fields
-City_Size_DisplayName,,City Size
-City_Size_DisplayName_alt,,Size
-City_Size_Small,,Small
-City_Size_Large,,Large
-City_Size_Medium,,Medium
-City_Size_VerySmall,,Very Small
-City_Size_VeryLarge,,Very Large
-City_Difficulty_DisplayName,,Difficulty
-City_Difficulty_Easy,,Easy
-City_Difficulty_Hard,,Hard
-City_Difficulty_Normal,,Normal
-City_Difficulty_VeryEasy,,Very Easy
-City_Difficulty_VeryHard,,Extreme

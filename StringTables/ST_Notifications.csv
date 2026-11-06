@@ -428,3 +428,5 @@ Action_DeliverEulogy_Instigator_Fail_Header,,A Rather Self-Centered Tribute
 Action_DeliverEulogy_Instigator_Fail_Message,,Your heartfelt tribute takes an unfortunate turn when you spend more time boasting about your inheritance than remembering the deceased. 
 Action_DeliverEulogy_Instigator_Success_Header,,A Most Touching Tribute
 Action_DeliverEulogy_Instigator_Success_Message,,"Your heartfelt words move the guests to tears. Everyone seems convinced that the deceased prepared you well to lead the family, and that you are a worthy successor. "
+Action_GainMasterGradeFamily_Message,,There's something rather satisfying about watching a relative advance in their profession while someone else does all the teaching.
+Action_TrainProfessionFamily_Message,,"Beaming with pride, you personally present them with their certificate."
