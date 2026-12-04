@@ -98,6 +98,7 @@ General_Button_CancelSelection,,Cancel Selection
 General_Button_Cheat,,Cheat
 General_Button_Close,,Close
 General_Button_Confirm,,Confirm
+General_Button_Unlock,,Unlock
 General_Button_Continue,,Continue
 General_Button_ContinuePlaying,,Continue Playing
 General_Button_Delete,,Delete
@@ -155,6 +156,7 @@ LeftClickToDrop_Instruction,,Left-click to drop
 LeftClickToPick_Instruction,,Left-click to pick
 Level_LevelUp_Prompt,,Level up
 Level_Number_Label,,Level {number}
+Level_Current,,Current Level
 LocalizationIncomplete_Warning_Message,,Some parts of the game are not yet translated and will appear in English.
 LocalizationIncomplete_Warning_Title,,Localization in Progress
 MaintenancePhase_AP_Description,,The total amount of {CHAR_AP} for the next turn.
@@ -457,6 +459,8 @@ VictoryCondition_Office_CongratulationText,,"Congratulations! You earned influen
 VictoryCondition_Office_Description,,Be elected to a rank {icon_n} {O_TYP_CIVOFF_C}office position{##}
 VictoryCondition_Renown_CongratulationText,,"Well done! Your dynasty will outlast you. Honor, reputation, the respect of the public... these are harder to build than any fortune, and you built them."
 VictoryCondition_Renown_Description,,Earn {value} {CHAR_REN_C}renown{##}
+VictoryCondition_Infamy_Description,,Earn {value} {CHAR_INF_C}infamy{##}
+VictoryCondition_Infamy_CongratulationText,,"Well done! Your dynasty will outlast you. Fear, infamy, a name whispered with dread... these are harder to forget than any fortune, and you made sure of that."
 VictoryCondition_Title_CongratulationText,,"Congratulations! You proved that hard work and determination can rise above the station you were born into. The title is yours, and you earned every bit of it."
 VictoryCondition_Title_Description,,Attain the {T_C}title{##} of {title}
 VictoryCondition_Wealth_CongratulationText,,"Impressive! You knew what others pretend not to — that money moves the world. While they chased prestige, you took the prize that matters."
@@ -467,3 +471,8 @@ Warning_SaveLimit_Header,,Caution!
 Warning_SaveLimit_Message,,"You can keep up to {NumManual} {NumManual}|plural(one=manual save,other=manual saves) and {NumAuto} {NumAuto}|plural(one=autosave,other=autosaves) — tracked separately for singleplayer and multiplayer. Once you hit the limit, saving again will overwrite the oldest slot."
 Wishlist_Steam_Prompt,,Wishlist the game on Steam
 Wishlist_Steam_Prompt_alt,,Wishlist on Steam
+Name_Generic,,Name
+VictoryCondition_DynastyRenown_CongratulationText,,"Well done! Your dynasty will outlast you. Honor, reputation, the respect of the public... these are harder to build than any fortune, and you built them."
+VictoryCondition_DynastyRenown_Description,,Have your dynasty reach {value} {CHAR_RENDYN_C}renown{##}
+VictoryCondition_DynastyInfamy_Description,,Have your dynasty reach {value} {CHAR_INFDYN_C}infamy{##}
+VictoryCondition_DynastyInfamy_CongratulationText,,"Well done! Your dynasty will outlast you. Fear, infamy, a name whispered with dread... these are harder to forget than any fortune, and you made sure of that."

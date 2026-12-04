@@ -15,38 +15,44 @@ Action_AscensionB_02_Instigator_Success_Message,,Two knights dispute who deserve
 Action_AscensionB_03_Instigator_Fail_Message,,"During Colonel Sandersdorf's visit, your hand slips and wine stains his pristine clothes. A costly mistake."
 Action_AscensionB_03_Instigator_Success_Message,,"Just before the toast, you catch the scent of poison in the cup. These nobles owe you their lives. You earn their recognition."
 Action_AscensionC_01_Instigator_Success_Message,,No one can deny that a noble's greatest virtue is wealth.
+Action_AssignCartToBuilding_Message,,The cart now has an official parking spot!
 Action_AttackCart_Instigator_Message,,tbd
 Action_BanditContract_01_Instigator_Message,,Some of these fellows would lose a battle against the rats from Tom's bakery — but you get what you pay for.
 Action_BanditContract_02_Instigator_Message,,"As the decent person you are, it is only natural not to want to be associated with those men. Judging by the look of them, they are bound to cause trouble."
 Action_BanditContract_03_Instigator_Message,,"If every robber were like those, the town would not last long."
+Action_BaptizeYourChild_Message,,"Your child has been baptized, and your spouse couldn't be happier that you kept their chosen name. A blessed day for the whole family!"
 Action_Bard_Instigator_Message,,What an inspiring tale!
 Action_BeeAttack_Instigator_Success_Message,,"She's a killer bee,\nBuzzing with hostility,\nFound her mark successfully,\nGuaranteed to bring you down."
 Action_BlackenName_Instigator_Message,,tbd
 Action_BlackenName_Target1_Message,,tbd
 Action_BlackenName_Target2_Message,,tbd
-Action_Bribe_Instigator_Fail_Message,,tbd
-Action_Bribe_Instigator_Success_Message,,tbd
+Action_Bribe_Instigator_Fail_Message,,They took one look at your coins and laughed in your face. How rude! A simple refusal would have sufficed.
+Action_Bribe_Instigator_Success_Message,,They happily pocketed your coins.
+Action_Bribe_Target_Fail_Message,,"Someone has offered you a bribe, but the amount is downright laughable! Do they really think your principles come that cheap?"
 Action_Bribe_Target_Message,,tbd
+Action_Bribe_Target_Success_Message,,"Someone has offered you a bribe. Not enough to retire on, but certainly enough to reconsider a few principles."
+Action_Bribe_Villa_Instigator_Fail_Message,,"They threw your money at your feet and stormed off, muttering something about honor and integrity. Some people simply cannot be bought!"
+Action_Bribe_Villa_Instigator_Success_Message,,"They accepted your coins with a bow so deep you feared they'd never straighten up. Apparently, you're the wisest and most generous soul they've ever met!"
+Action_Bribe_Villa_Target_Fail_Message,,"Someone has offered you a small fortune as a bribe! If your principles had a price, that would surely be it. But they don't. How dare they!"
+Action_Bribe_Villa_Target_Success_Message,,Someone has offered you a rather generous bribe! Even the most dignified soul would struggle to hide their excitement.
+Action_CallInGuildFavor_Instigator_Message,,The Guild has come through for you. Now you owe them one.
+Action_CalmBees_Message,,The bees have forgotten their frustrations and are buzzing busily again. The next harvest should be sting free.
 Action_CatchingBee_Instigator_Fail_Message,,Ouch. Nothing but stings and angry buzzing.
 Action_CatchingBee_Instigator_Success_Message,,"There she is! You place her in a basket, and the swarm follows. Time to start your own hive!"
 Action_ChooseHeir_Instigator_Message,,You declare an heir. May they honor the family name or die trying!
 Action_CleanService_Instigator_Message,,"The quarter looks better for your trouble. A few less ruins, a little less filth, and considerably more dignity."
 Action_CleanUp_Instigator_Message,,There now. Even the spiders must move out.
-Action_ContaminateBeehive_Instigator_Message,,You've poisoned a buch of hardworking bees. \nThey were just trying to make honey.
-Action_ContaminateBeehive_Instigator_Header,,What Did The Bees Ever Do to You?
-Action_ContaminateBeehive_Target_Message,,Someone has made your bees {ST_STR_BEESIC_C}sick{##}! The next harvest will be {I_CONHON_C}tainted{##}. What kind of monster does this?
-Action_ContaminateBeehive_Target_Header,,Bee-trayal!
 Action_CollectBeeswax_Instigator_Message,,"Soft, golden, and pleasantly fragrant. A fine harvest of beeswax!"
-Action_CollectHoneyMax_Instigator_Message,,tbd
-Action_CollectHoneyMax_Instigator_Header,,tbd
-Action_CollectHoneyMin_Instigator_Message,,tbd
-Action_CollectHoneyMin_Instigator_Header,,tbd
-Action_CollectHoneyContaminated_Instigator_Message,,tbd
-Action_CollectHoneyContaminated_Instigator_Header,,tbd
-Action_StealHoney_Instigator_Message,,tbd
-Action_StealHoney_Instigator_Header,,tbd
-Action_StealHoney_Target_Message,,tbd
-Action_StealHoney_Target_Header,,tbd
+Action_CollectHoneyContaminated_Instigator_Header,,Spoiled Honey Collected!
+Action_CollectHoneyContaminated_Instigator_Message,,"A spoiled harvest, but not necessarily a wasted one. There are other uses…"
+Action_CollectHoneyMax_Instigator_Header,,A Bountiful Honey Harvest!
+Action_CollectHoneyMax_Instigator_Message,,The bees have outdone themselves. What busy little workers!
+Action_CollectHoneyMin_Instigator_Header,,A Modest Honey Harvest
+Action_CollectHoneyMin_Instigator_Message,,A little honey is better than none.
+Action_ContaminateBeehive_Instigator_Header,,What Did The Bees Ever Do to You?
+Action_ContaminateBeehive_Instigator_Message,,You've poisoned a buch of hardworking bees. \nThey were just trying to make honey.
+Action_ContaminateBeehive_Target_Header,,Bee-trayal!
+Action_ContaminateBeehive_Target_Message,,Someone has made your bees {ST_STR_BEESIC_C}sick{##}! The next harvest will be {I_CONHON_C}tainted{##}. What kind of monster does this?
 Action_Courting_GiveGift_Bear_Instigator_Fail_Message,,Your beloved was deeply offended by the gift. Did you mean to suggest they were as wild and ill-tempered as a bear?
 Action_Courting_GiveGift_Bear_Instigator_Success_Message,,"After some discussion about where to keep the bear, they were thrilled by the grand gesture."
 Action_Courting_GiveGift_CheeseWheel_Instigator_Fail_Message,,"Unfortunately, your beloved has never been able to stomach dairy. They promptly rolled the enormous cheese wheel down a hill and watched it disappear into the distance."
@@ -71,21 +77,37 @@ Action_Courting_GiveGift_Tapestry_Instigator_Fail_Message,,"The craftsmanship is
 Action_Courting_GiveGift_Tapestry_Instigator_Success_Message,,"The tapestry has been given a place of honor, and your beloved has spent the afternoon showing it to every visitor. The story of your first date has now been told at least a dozen times."
 Action_Courting_StartCourting_Message_Description,,"The courtship has begun. Hearts are not won without effort: {A_SWETAL_C}sweet-talk{##} your chosen one and {A_SENGIF_C}send gifts{##} to prove your devotion, as well as your pecuniary means. But mind the competition: some suitors will try to outdo and even undermine your efforts."
 Action_Courting_StartCourting_Message_Name,,The Heart's Impatience
+Action_Courting_StartCourtingFamily_Message,,"Not a perfect match, but better than they would have found on their own. Hopefully, they will now stop complaining about how you never do anything for them."
 Action_Courting_StopCourting_Message,,Your courtship has ended — hopefully on amicable terms.
+Action_Courting_StopCourting_Message_alt,,"Keep looking. Sooner or later, you'll find the right person for you."
 Action_Courting_StopCourtingFamily_Message,,A catastrophe has been averted! You've convinced your relative to end their courtship before it could turn into another unfortunate affair in Verona.
 Action_Curse_Instigator_Message,,You must truly hate this person. The curse is cast.
 Action_Curse_Target_Message,,A needle pricks your spine. Sorcery! Someone must have cursed you!
+Action_DeliverEulogy_Instigator_Fail_Header,,A Rather Self-Centered Tribute
+Action_DeliverEulogy_Instigator_Fail_Message,,Your heartfelt tribute takes an unfortunate turn when you spend more time boasting about your inheritance than remembering the deceased. 
+Action_DeliverEulogy_Instigator_Success_Header,,A Most Touching Tribute
+Action_DeliverEulogy_Instigator_Success_Message,,"Your heartfelt words move the guests to tears. Everyone seems convinced that the deceased prepared you well to lead the family, and that you are a worthy successor. "
 Action_DestroyBees_Instigator_Stung_Header,,A Costly Victory
 Action_DestroyBees_Instigator_Stung_Message,,The hive is gone. The bees fought back to the end — a kind of courage you could never claim.
 Action_DestroyBees_Instigator_Success_Header,,A Petty Victory
 Action_DestroyBees_Instigator_Success_Message,,You took your grievance out on thousands of harmless bees. Proud of yourself?
 Action_DestroyBees_Target_Header,,Someone destroyed your hive
 Action_DestroyBees_Target_Message,,"You find the hive {buildingname} ruined and the colony dying. One last bee crawls toward you, wings trembling, before going still in your hand."
+Action_DiscussInterests_Instigator_Fail_1_Message,,"Halfway through your fascinating explanation, your beloved began to wonder whether being alone forever might actually be preferable."
+Action_DiscussInterests_Instigator_Fail_2_Message,,"Some people just don't appreciate honesty! Your beloved mentioned how much they enjoy listening to birds sing, so you explained that those stupid animals are just screaming about worms and territory. It's not music! It's a bunch of tiny landlords having an argument!"
+Action_DiscussInterests_Instigator_Success_1_Message,,It turns out you and your beloved have quite a lot in common! How delightful to finally meet someone with such excellent taste.
+Action_DiscussInterests_Instigator_Success_2_Message,,"You listened attentively, asked thoughtful questions, and even resisted the urge to talk about yourself. Your beloved was thoroughly charmed. Who knew shutting up could be so effective?"
 Action_DismissBuildingMaster_Instigator_Message,,"The master was dismissed with a harsh reprimand and a small bag of coin. You are now in charge of the building again, so all mistakes are your own."
+Action_DisownFamilyMember_Instigator_Success_Message,,"Your now-former family member has gathered their belongings and stormed out of town, making sure everyone within earshot knows exactly what they think of you. They swear they'll be back one day to make you regret this."
 Action_Duel_Challenge_Instigator_Message,,Your challenge has been sent. Steel yourself — the duel awaits if they accept.
 Action_ExterminateBees_Message,,"The smoke clears, and the familiar buzzing is gone. The hive stands empty now."
 Action_FeedBees_Message,,"The bees are fed, the buzzing is lively again, and the colony seems much happier for it."
+Action_GainMasterGradeFamily_Message,,There's something rather satisfying about watching a relative advance in their profession while someone else does all the teaching.
+Action_GiveElaborateSpeech_Instigator_Fail_Message,,"What passion! What eloquence! Your grand declaration of love was a masterpiece of poetry, with yourself as its shining star. Yet, somehow, everyone took your words the wrong way. Even your beloved looked offended! What on earth could you have said?"
+Action_GiveElaborateSpeech_Instigator_Success_Message,,"What passion! What eloquence! Your grand declaration of love brings tears to every eye, including the priest's."
 Action_GiveProfession_Instigator_Message,,"Watching family follow in your footsteps has a certain satisfaction to it. With their place in the guild secured, they can now serve as {B_OCC_MGR_C}master{##} of one of your businesses."
+Action_GiveSimpleSpeech_Instigator_Fail_Message,,"You stumble over your words, stuttering your way through what should have been a simple declaration of love. Somewhere in the crowd, you hear a snort of laughter. Your spouse looks terribly embarrassed, but later admits that seeing you so nervous was actually rather endearing."
+Action_GiveSimpleSpeech_Instigator_Success_Message,,"Simple, sweet, and all the more beautiful for it."
 Action_GuardService_Instigator_IfEnemies_Message,,"But some of the guards were less pleased, worried you might be there to take their post."
 Action_GuardService_Instigator_IfFriends_Message,,"And you even made a few friends over a story about the time you supposedly faced three armed men at once. The details changed slightly with every telling, but no one seemed to notice."
 Action_GuardService_Instigator_IfInjured_Message,,"Unfortunately, the work was every bit as dangerous as it looked."
@@ -99,14 +121,35 @@ Action_LampoonAlpha_Instigator_Message,,Everyone is talking about it.\nThe citiz
 Action_LampoonAlpha_Target_Message,,Laughter circles the Town Hall today but it slips away whenever you approach. A lampoon says you laugh at your own jokes before anyone can. How embarrassing!
 Action_OverseeProduction_Instigator_IfUnrest_Message,,"Still, too much time spent shoulder to shoulder can give working folk ideas about their importance."
 Action_OverseeProduction_Instigator_Message,,"With you pacing the workshop, distractions quickly disappear and production improves."
+Action_PawnFamilySilver_Instigator_Fail_Message,,"The pawnbroker scraped the underside of one of the pieces, studied the mark, and raised an eyebrow. Silver-plated. Not quite the treasure the family had believed it to be. You left with rather less coin than expected."
+Action_PawnFamilySilver_Instigator_Success_Message,,"The pawnbroker recognized one of the pieces and knew exactly whose table it once graced. Apparently, family history still has some value. You walked away with more coin than expected."
 Action_PhysicianCheck_Fail_Message,,"The physician is not entirely sure what you have, but they are very interested in it."
 Action_PhysicianCheck_Success_Message,,The physician finds something in a place one tends to forget to check. A remedy is applied. Eye contact is not maintained.
+Action_PoisonFamilyMember_Instigator_Fail_Message,,"Something tastes rather odd. Thankfully, you notice before finishing your drink. A quick glance reveals that your intended victim has somehow ended up with the other cup. Did they suspect your little scheme and switch them on purpose?"
+Action_PoisonFamilyMember_Instigator_Success_Message,,"“Another family! In another town! Can you imagine? And all they left us was this farewell letter!” you wail, waving the conveniently discovered note before a gathering of horrified onlookers. A few gasp, someone rushes to comfort you, and you graciously allow yourself to be consoled. The body is safely out of sight, and your performance is going splendidly. Perhaps another sob, just for good measure."
 Action_Pray_Message,,Praise be to the heavens! The Lord hears your prayer.
 Action_PublicService_Instigator_Message,,Someone among the town servants takes a special interest in you.
 Action_PublicService_Target_Message,,Today you encounter someone serving the town. They leave quite an impression.
+Action_RedeemFamilySilver_Message,,"The family silver is home again. A little of the old dignity has been restored, and the children will have more than stories to inherit."
+Action_RemoveOwnHeir_Instigator_Message,,The heir's place is vacant. Your relatives now have every reason to remind you of their finest qualities. Just remember to {A_CHOHEI_C}choose{##} one before death settles the matter in its own way.  
+Action_RenameAndBaptizeYourChild_Message,,"Your spouse gave you a rather nasty look when you announced the child's new name before the visiting Priest. Thankfully, they had the decency not to make a scene while he was there. The moment he left, however, was another matter entirely."
+Action_RenameBuilding_Instigator_Message,,There! That has a much nicer ring to it.
+Action_RenameCart_Instigator_Message,,"Ride it like the wind at double speed,\nDelivering wares with efficiency you've never, never seen!"
+Action_ScholarlyDebate_Instigator_Fail_1_Message,,Your beloved has learned something valuable today: never ask you a question unless they have an entire afternoon to spare.
+Action_ScholarlyDebate_Instigator_Fail_2_Message,,"You crushed their arguments, dismantled their logic, and left them with no shred of dignity to defend. A glorious victory!"
+Action_ScholarlyDebate_Instigator_Success_1_Message,,"Your intellectual chemistry is undeniable. The hours flew by, and somewhere between philosophy and theology, a different kind of spark was ignited."
+Action_ScholarlyDebate_Instigator_Success_2_Message,,Your beloved admires your intelligence. Who knew all those years arguing with strangers at the tavern about whether the king was secretly a lizard would finally pay off in romance?
 Action_SeekCure_Message,,"The physician gives you a bubbling concoction — “detox,” she says. It tastes awful, but it works."
 Action_SellEvidence_Message,,Coin in your purse. What follows is no longer your concern.
 Action_SendHelp_Instigator_Messsage,,Your letter of support and accompanying funds have been delivered.
+Action_Serenade_Instigator_Fail_Message,,"Your beloved winced at a particularly unfortunate note, then gently suggested that some feelings are better expressed in words."
+Action_Serenade_Instigator_Success_Message,,"Your beloved was utterly enchanted by your serenade. They begged you to sing another song, and then another. You may have found your most devoted admirer!"
+Action_SetMainResidence_Instigator_Message,,You have chosen your new home. May you enjoy its every nook and cranny!
+Action_SettleGuildFavor_Instigator_Message,,"The money is returned, the fee is paid, and your account with the Guild is clear again."
+Action_ShareInheritance_Instigator_Fail_Header,,Not Quite Enough
+Action_ShareInheritance_Instigator_Fail_Message,,"Your relative seems pleasantly surprised when you hand them the envelope. But as they open it and count the coins, their smile slowly fades. Apparently, they expected a much larger share of the inheritance. They pocket the money nonetheless, looking almost offended by your generosity."
+Action_ShareInheritance_Instigator_Success_Header,,A Generous Gesture
+Action_ShareInheritance_Instigator_Success_Message,,"Your relative looks surprised by the envelope, then delighted by its contents. They thank you profusely, declaring you the most deserving member of the family. The others, they whisper, were never quite as close to the deceased anyway."
 Action_ShootCannonBall_Instigator_Fail_Header,,Missed!
 Action_ShootCannonBall_Instigator_Fail_Message,,"The cannon roared, the shot flew… and somehow, nothing was hit."
 Action_ShootCannonBall_Instigator_Success_Header,,Direct Hit!
@@ -124,13 +167,33 @@ Action_SmearReputation_Target_Message,,"Doubt has been {A_SMEREP_C}planted{##} i
 Action_Snitch_Instigator_Message,,The informants are grateful for your work — but a commoner may have spotted you snooping around.
 Action_Snitch_Target_Message,,"Someone {A_SNI_C}reports{##} what happens in town to the informants. A necessary evil, or a traitor to the people?"
 Action_Socialize_Message,,"A day at the inn, well spent. Tomorrow, a visit to the church should settle things."
+Action_StealHoney_Instigator_BeeStung_Header,,A Painful Prize
+Action_StealHoney_Instigator_BeeStung_Message,,"The bees weren't about to give up their honey without a fight, but you managed to get what you came for. Now, where's that ointment?"
+Action_StealHoney_Instigator_Header,,A Sweet Escape
+Action_StealHoney_Instigator_Message,,"The bees were none too pleased with your visit, but you managed to make off with the honey without a single sting. Don't get too comfortable, though. Bees are said to remember faces."
+Action_StealHoney_Target_BeeStung_Header,,Sweet Revenge
+Action_StealHoney_Target_BeeStung_Message,,"Someone has stolen your honey! Fortunately, your bees made sure the thief paid for every drop."
+Action_StealHoney_Target_Header,,Honey Heist!
+Action_StealHoney_Target_Message,,"Someone has stolen your honey! Worse still, the thief escaped without so much as a sting. Your bees have some explaining to do."
 Action_SuppressCrime_Instigator_Message,,"Crime is down and the streets are safer. Yet somehow, people are complaining that the guards are becoming a bigger nuisance than the thieves. There is no pleasing some people."
 Action_SuppressCrime_Target_Message,,"The {O_COL_C}Colonel{##} ordered a {A_SUPCRI_C}crackdown on crime{##}, and now there are guards everywhere. The quarter is safer, sure, but good luck getting home without having your purse searched."
 Action_SuppressCrimeWeak_Instigator_Message,,Crime is down. Things are staying where people left them.
 Action_SuppressCrimeWeak_Target_Message,,"The {O_FENMAS_C}Fencing Master{##} {A_SUPCRIW_C}stepped up the patrols{##}, and trouble in the quarter has quieted down. Nothing dramatic, just fewer reasons to clutch your purse on the way home."
+Action_TellAJoke_Instigator_Fail_1_Joke,,"One of two identical twins died. When a man met the surviving brother, he asked, “Was it you who died, or your brother?”"
+Action_TellAJoke_Instigator_Fail_1_Message,,"They stare at you for a moment, apparently waiting for the funny part."
+Action_TellAJoke_Instigator_Fail_2_Joke,,"A merchant complains, “The donkey you sold me has died!” The seller replies, “How strange! It never did that while I owned it.”"
+Action_TellAJoke_Instigator_Fail_2_Message,,"Your joke has struck a nerve! Instead of laughing, they demand an apology."
+Action_TellAJoke_Instigator_Success_1_Joke,,"A tax collector walks into a tavern. The innkeeper asks, “What will you have?” The tax collector replies, “Half of whatever everyone else is having.” "
+Action_TellAJoke_Instigator_Success_1_Message,,"Your audience bursts into laughter, their face turning bright red. They can barely catch their breath!"
+Action_TellAJoke_Instigator_Success_2_Joke,,"A young man hears that his beard is finally coming in. He immediately goes to wait by the front gate. His friend asks, “What if it comes through the back?”"
+Action_TellAJoke_Instigator_Success_2_Message,,"A little snort of laughter escapes them. They try to hide it, but you heard it."
+Action_TrainKillerBee_Instigator_Message,,You have subdued a force of nature and gained the most elegant of piercing weapons.
 Action_TrainProfession_Instigator_Message,,Some tricks of the trade are best learned from those who already know them.
 Action_TrainProfession_Instigator_StandingUp_Message,,A few fellow professionals were happy to see you.
 Action_TrainProfession_Instigator_TrainingFatigue_Message,,But that lesson took more out of you than expected. Best let it settle before trying again.
+Action_TrainProfessionFamily_Instigator_Message,,It's good to see your family taking their craft seriously.
+Action_TrainProfessionFamily_Instigator_TrainingFatigue_Message,,Though their head is now positively bursting with knowledge.
+Action_TrainProfessionFamily_Message,,"Beaming with pride, you personally present them with their certificate."
 Action_TrainProfessionWorker_Instigator_Message,,It is always good to see your workers thrive!
 Action_TrainProfessionWorker_Instigator_StandingDown_Message,,Even when they do not want to.
 Action_TrainProfessionWorker_Instigator_StandingUp_Message,,Better yet when they are grateful.
@@ -145,6 +208,8 @@ Action_TrainSkillRhetoric_Instigator_Message,,A well-placed word can do more tha
 Action_TrainSkillRhetoric_Instigator_TrainingFatigue_Message,,tbd
 Action_TrainSkillStealth_Instigator_Message,,Best learn the tricks before someone tries them on you.
 Action_TrainSkillStealth_Instigator_TrainingFatigue_Message,,tbd
+Action_TurnFamilyAgainstTarget_Instigator_Message,,"The story made its way around the family, with only the smallest improvements along the way. They all agree now: this person is clearly the problem."
+Action_UnassignCartFromBuilding_Message,,"The workers bid their four-legged colleague a fond farewell, complete with a few pats and a treat or two. The cart is now ready to be assigned to another building."
 Action_UnlockProfession_Alchemist_Message,,"We, the Alchemists' Guild, grant you license. See that your experiments yield more than smoke."
 Action_UnlockProfession_GraveyardWarden_Message,,We entrust you with the dead. Keep order — silence is no excuse for neglect.
 Action_UnlockProfession_Guard_Message,,"We, the Guards' Guild, accept your oath. Stand watch — and do not fail it."
@@ -161,6 +226,10 @@ Action_UnlockProfession_Tailor_Message,,"We, the Tailors' Guild, grant you licen
 Action_UnlockProfession_Thief_Message,,You're in. Stay unseen — and take what matters.
 Action_UnlockProfession_Trader_Message,,"We, the Merchants' Guild, grant you license. Trade well — and profit better."
 Action_UnlockProfession_TravellingEntertainer_Message,,Your troupe is recognized. Hold their gaze — and earn their coin.
+Action_VouchForFamily_Instigator_Fail_Message,,"You meant to make your relative sound charming. Instead, you told an embarrassing story from their past. Everyone laughed with you, certainly, but somehow they did not come away liking your relative any better."
+Action_VouchForFamily_Instigator_Success_Message,,"You spoke warmly of your relative, and the office holders listened. A respected name, a few well-chosen words, and suddenly they seem to be looking at them a little differently."
+Action_WeddingQuickie_Instigator_Success_Message,,"The guests barely noticed your absence, though the smiles on your faces upon returning raised a few eyebrows. What a lovely start to married life!"
+Action_WeddingToast_Instigator_Success_Message,,"Huzzah! Your toast was met with cheers and raised cups! Everyone loves you, you love everyone, and you may have had a cup too many. Huzzah again!"
 Activity_FindEvidenceFromWorld_Intigator_Fail_Message,,Your worker listened closely to the tavern talk. No crime to report — just a poor fellow being mocked for snoring loud enough to wake the whole street.
 Activity_FindEvidenceFromWorld_Intigator_Success_Message,,Loose tongues and strong drink did their work. Evidence of a crime has surfaced.
 Activity_PickpocketCitizen_Intigator_Fail_Message,,They were either more roguish than your rogues… or simply had nothing worth taking.
@@ -389,44 +458,182 @@ Worker_Quit_Header,,A worker has quit
 Worker_Quit_Message,,{workername} has had enough and quit working at {buildingtype}. Harsh hands and hard days can drive even the loyal to leave.
 Worker_QuitAboutTo_LowStanding_Header,,Even the most patient mule eventually kicks
 Worker_QuitAboutTo_LowStanding_Message,,The leash of loyalty grows slack around your workers. Consider {WOR_TRE_C}treating{##} them better — or {A_PAYONETIMBON_C}paying{##} them better — before they seek service elsewhere.
-Action_TellAJoke_Instigator_Success_1_Message,,"Your audience bursts into laughter, their face turning bright red. They can barely catch their breath!"
-Action_TellAJoke_Instigator_Success_1_Joke,,"A tax collector walks into a tavern. The innkeeper asks, “What will you have?” The tax collector replies, “Half of whatever everyone else is having.” "
-Action_TellAJoke_Instigator_Success_2_Message,,"A little snort of laughter escapes them. They try to hide it, but you heard it."
-Action_TellAJoke_Instigator_Success_2_Joke,,"A young man hears that his beard is finally coming in. He immediately goes to wait by the front gate. His friend asks, “What if it comes through the back?”"
-Action_TellAJoke_Instigator_Fail_1_Message,,"They stare at you for a moment, apparently waiting for the funny part."
-Action_TellAJoke_Instigator_Fail_1_Joke,,"One of two identical twins died. When a man met the surviving brother, he asked, “Was it you who died, or your brother?”"
-Action_TellAJoke_Instigator_Fail_2_Message,,"Your joke has struck a nerve! Instead of laughing, they demand an apology."
-Action_TellAJoke_Instigator_Fail_2_Joke,,"A merchant complains, “The donkey you sold me has died!” The seller replies, “How strange! It never did that while I owned it.”"
-Action_Serenade_Instigator_Success_Message,,"Your beloved was utterly enchanted by your serenade. They begged you to sing another song, and then another. You may have found your most devoted admirer!"
-Action_Serenade_Instigator_Fail_Message,,"Your beloved winced at a particularly unfortunate note, then gently suggested that some feelings are better expressed in words."
-Action_ScholarlyDebate_Instigator_Success_1_Message,,"Your intellectual chemistry is undeniable. The hours flew by, and somewhere between philosophy and theology, a different kind of spark was ignited."
-Action_ScholarlyDebate_Instigator_Success_2_Message,,Your beloved admires your intelligence. Who knew all those years arguing with strangers at the tavern about whether the king was secretly a lizard would finally pay off in romance?
-Action_ScholarlyDebate_Instigator_Fail_1_Message,,Your beloved has learned something valuable today: never ask you a question unless they have an entire afternoon to spare.
-Action_ScholarlyDebate_Instigator_Fail_2_Message,,"You crushed their arguments, dismantled their logic, and left them with no shred of dignity to defend. A glorious victory!"
-Action_DiscussInterests_Instigator_Success_1_Message,,It turns out you and your beloved have quite a lot in common! How delightful to finally meet someone with such excellent taste.
-Action_DiscussInterests_Instigator_Success_2_Message,,"You listened attentively, asked thoughtful questions, and even resisted the urge to talk about yourself. Your beloved was thoroughly charmed. Who knew shutting up could be so effective?"
-Action_DiscussInterests_Instigator_Fail_1_Message,,"Halfway through your fascinating explanation, your beloved began to wonder whether being alone forever might actually be preferable."
-Action_DiscussInterests_Instigator_Fail_2_Message,,"Some people just don't appreciate honesty! Your beloved mentioned how much they enjoy listening to birds sing, so you explained that those stupid animals are just screaming about worms and territory. It's not music! It's a bunch of tiny landlords having an argument!"
-Action_AssignCartToBuilding_Message,,The cart now has an official parking spot!
-Action_UnassignCartFromBuilding_Message,,"The workers bid their four-legged colleague a fond farewell, complete with a few pats and a treat or two. The cart is now ready to be assigned to another building."
-Action_BaptizeYourChild_Message,,"Your child has been baptized, and your spouse couldn't be happier that you kept their chosen name. A blessed day for the whole family!"
-Action_RenameAndBaptizeYourChild_Message,,"Your spouse gave you a rather nasty look when you announced the child's new name before the visiting Priest. Thankfully, they had the decency not to make a scene while he was there. The moment he left, however, was another matter entirely."
-Action_PoisonFamilyMember_Instigator_Success_Message,,"“Another family! In another town! Can you imagine? And all they left us was this farewell letter!” you wail, waving the conveniently discovered note before a gathering of horrified onlookers. A few gasp, someone rushes to comfort you, and you graciously allow yourself to be consoled. The body is safely out of sight, and your performance is going splendidly. Perhaps another sob, just for good measure."
-Action_PoisonFamilyMember_Instigator_Fail_Message,,"Something tastes rather odd. Thankfully, you notice before finishing your drink. A quick glance reveals that your intended victim has somehow ended up with the other cup. Did they suspect your little scheme and switch them on purpose?"
-Action_DisownFamilyMember_Instigator_Success_Message,,"Your now-former family member has gathered their belongings and stormed out of town, making sure everyone within earshot knows exactly what they think of you. They swear they'll be back one day to make you regret this."
-Action_GiveSimpleSpeech_Instigator_Success_Message,,"Simple, sweet, and all the more beautiful for it."
-Action_GiveSimpleSpeech_Instigator_Fail_Message,,"You stumble over your words, stuttering your way through what should have been a simple declaration of love. Somewhere in the crowd, you hear a snort of laughter. Your spouse looks terribly embarrassed, but later admits that seeing you so nervous was actually rather endearing."
-Action_GiveElaborateSpeech_Instigator_Success_Message,,"What passion! What eloquence! Your grand declaration of love brings tears to every eye, including the priest's."
-Action_GiveElaborateSpeech_Instigator_Fail_Message,,"What passion! What eloquence! Your grand declaration of love was a masterpiece of poetry, with yourself as its shining star. Yet, somehow, everyone took your words the wrong way. Even your beloved looked offended! What on earth could you have said?"
-Action_WeddingQuickie_Instigator_Success_Message,,"The guests barely noticed your absence, though the smiles on your faces upon returning raised a few eyebrows. What a lovely start to married life!"
-Action_WeddingToast_Instigator_Success_Message,,"Huzzah! Your toast was met with cheers and raised cups! Everyone loves you, you love everyone, and you may have had a cup too many. Huzzah again!"
-Action_ShareInheritance_Instigator_Fail_Header,,Not Quite Enough
-Action_ShareInheritance_Instigator_Fail_Message,,"Your relative seems pleasantly surprised when you hand them the envelope. But as they open it and count the coins, their smile slowly fades. Apparently, they expected a much larger share of the inheritance. They pocket the money nonetheless, looking almost offended by your generosity."
-Action_ShareInheritance_Instigator_Success_Header,,A Generous Gesture
-Action_ShareInheritance_Instigator_Success_Message,,"Your relative looks surprised by the envelope, then delighted by its contents. They thank you profusely, declaring you the most deserving member of the family. The others, they whisper, were never quite as close to the deceased anyway."
-Action_DeliverEulogy_Instigator_Fail_Header,,A Rather Self-Centered Tribute
-Action_DeliverEulogy_Instigator_Fail_Message,,Your heartfelt tribute takes an unfortunate turn when you spend more time boasting about your inheritance than remembering the deceased. 
-Action_DeliverEulogy_Instigator_Success_Header,,A Most Touching Tribute
-Action_DeliverEulogy_Instigator_Success_Message,,"Your heartfelt words move the guests to tears. Everyone seems convinced that the deceased prepared you well to lead the family, and that you are a worthy successor. "
-Action_GainMasterGradeFamily_Message,,There's something rather satisfying about watching a relative advance in their profession while someone else does all the teaching.
-Action_TrainProfessionFamily_Message,,"Beaming with pride, you personally present them with their certificate."
+Action_SpouseHelp_Instigator_Message,,"It's a lot of work, but your spouse is happy to lend a hand!"
+Action_PrivateTime_Instigator_Message,,Marriage isn't all work and duty. Some pleasures are worth making time for.
+ConstructBuilding_Generic_Started_Instigator_Message,,"Construction has begun! With enough time, effort, and a healthy dose of patience, you may even live to see it finished."
+UpgradeQuarter1_Started_Instigator_Message,,"The dirt paths are finally becoming proper roads! With any luck, citizens will soon reach home without losing a boot in the mud."
+UpgradeQuarter2_Started_Instigator_Message,,Work has begun on strengthening the quarter's roads! Perhaps they'll finally survive a passing cart without falling apart.
+UpgradeQuarter3_Started_Instigator_Message,,"The quarter's roads are being paved! Soon, even the nobility might dare to walk them without looking down in disgust."
+UpgradeDistrict1_Started_Instigator_Message,,"Work has begun to open the district for settlement! Soon, where there was nothing, there will be houses, neighbors, and disputes over property."
+UpgradeDistrict2_Started_Instigator_Message,,"A wooden palisade is being raised around the district! It should keep trouble out, provided trouble doesn't bring an axe."
+UpgradeDistrict3_Started_Instigator_Message,,"Stone walls are rising around the district! A considerable improvement over wood, especially against enemies with a fondness for fire."
+UpgradeDistrict4_Started_Instigator_Message,,The district's defenses are being reinforced! Anyone planning an invasion may want to reconsider their travel arrangements.
+Action_WeaponsPriceUp_Instigator_Success_Message,,"By your decree, fewer citizens can afford to bear arms."
+Action_WeaponsPriceDown_Instigator_Success_Message,,You have put steel within reach of the common folk. May they remember whom to thank.
+Action_WeaponsStockUp_Instigator_Success_Message,,The city's confiscated weapons are back in circulation. May they serve a more honest purpose this time.
+Action_WeaponsStockDown_Instigator_Success_Message,,You have replenished the city's armory. May its weapons never be needed.
+Action_FineriesPriceDown_Instigator_Success_Message,,"By your decree, luxury is within reach of more citizens. A customer's coin is worth the same regardless of their ancestry."
+Action_FineriesPriceUp_Instigator_Success_Message,,Symbols of wealth now demand an even greater display of it.
+Action_FineriesStockDown_Instigator_Success_Message,,"Luxury goods are now scarcer at the marketplace, but no distinguished guest need be received empty-handed."
+Action_FineriesStockUp_Instigator_Success_Message,,"The city's official halls have surrendered some of their splendor, and the marketplace is now brimming with luxury goods."
+Action_BooksPriceUp_Instigator_Success_Message,,"By your decree, knowledge now comes at a steeper price."
+Action_BooksPriceDown_Instigator_Success_Message,,Books are now more affordable. Wisdom need not be a luxury.
+Action_BooksStockUp_Instigator_Success_Message,,"Manuscripts from abroad have arrived, leaving the marketplace well stocked with books."
+Action_BooksStockDown_Instigator_Success_Message,,Forbidden books have been removed from the marketplace. Some knowledge is better left undiscovered.
+Action_PotionsPriceUp_Instigator_Success_Message,,"Potions are now more expensive. Until alchemists learn to turn lead into gold, their trade must provide a living."
+Action_PotionsPriceDown_Instigator_Success_Message,,"By your decree, the wonders of alchemy come at a more modest price."
+Action_PotionsStockUp_Instigator_Success_Message,,"By your order, previously seized potions are once again available at the marketplace. The market stalls are now brimming with potions."
+Action_PotionsStockDown_Instigator_Success_Message,,Potions have been seized for examination by the clergy. They will no doubt reach a conclusion as soon as they work out what they are examining.
+Action_PerfumesPriceUp_Instigator_Success_Message,,No respectable citizen wishes to offend polite company with an unpleasant smell. Raise the price of perfumes and take advantage of this social necessity.
+Action_PerfumesPriceDown_Instigator_Success_Message,,Perfumes are now more affordable. The city's noses may yet find some relief.
+Action_PerfumesStockUp_Instigator_Success_Message,,The marketplace is now well stocked with perfumes. A welcome change for the city's noses.
+Action_PerfumesStockDown_Instigator_Success_Message,,"Perfumes unworthy of your refined taste have been removed from the marketplace. After smelling so many of them, you can no longer smell anything at all."
+Action_ArmorPriceUp_Instigator_Success_Message,,Have you seen the price of a breastplate lately? Getting stabbed might be the cheaper option.
+Action_ArmorPriceDown_Instigator_Success_Message,,Who needs divine protection when a perfectly good suit of armor is going for a few coins?
+Action_ArmorStockUp_Instigator_Success_Message,,"There's enough armor in town to outfit an army, or one exceptionally nervous nobleman."
+Action_ArmorStockDown_Instigator_Success_Message,,"The knights are growing desperate, and some are considering wearing cooking pots as helmets."
+Action_WitchcraftPriceUp_Instigator_Success_Message,,The price of witchcraft goods has risen. A small voodoo doll has appeared on your doorstep with a note thanking you for your support.
+Action_WitchcraftPriceDown_Instigator_Success_Message,,"Witchcraft goods now sell for less. The devil's servants will earn less coin, but some citizens have taken the opportunity to stock up on charms."
+Action_WitchcraftStockUp_Instigator_Success_Message,,"Confiscated witchcraft goods are back on sale, and the marketplace is well stocked. You cannot quite remember why you ordered their release, but it seemed perfectly reasonable at the time."
+Action_WitchcraftStockDown_Instigator_Success_Message,,Several witchcraft goods have been seized and burned. Some of your men swear they heard the charms scream as they caught fire.
+Action_WeaponsPriceUp_Target_Success_Message,,The Fencing Master has raised the price of weapons to keep them out of the wrong hands. Since when has wealth been a measure of virtue?
+Action_WeaponsPriceDown_Target_Success_Message,,"By order of the Fencing Master, weapons are now more affordable. Whether the newly armed citizens will prove grateful or troublesome remains to be seen."
+Action_WeaponsStockUp_Target_Success_Message,,The Fencing Master has released confiscated weapons for public sale. Those looking to arm themselves will find plenty to choose from at the marketplace. How long before some of them are confiscated again?
+Action_WeaponsStockDown_Target_Success_Message,,"The Fencing Master has requisitioned weapons to better equip the city guard. A reassuring measure, surely. But with fewer weapons left at the marketplace, some citizens are beginning to wonder whether the authorities know something they do not."
+Action_FineriesPriceDown_Target_Success_Message,,"The Mayor has lowered the price of luxury goods. Will the nobility find new ways to distinguish themselves, or will the city's burghers finally be considered good company?"
+Action_FineriesPriceUp_Target_Success_Message,,"Luxury goods now come at a steeper price by decree of the Mayor. Oddly enough, those most inclined to buy them seem to be the least inclined to complain."
+Action_FineriesStockDown_Target_Success_Message,,"The Mayor has procured diplomatic gifts at the expense of the marketplace's supply of luxury goods. Some citizens would rather see such treasures remain available to locals, even if they would never dream of spending their hard-earned coin on them."
+Action_FineriesStockUp_Target_Success_Message,,The Mayor has ordered the sale of unnecessary luxuries from the city's official buildings. Citizens can now visit the marketplace to admire what their taxes once paid for.
+Action_BooksPriceUp_Target_Success_Message,,"The Bishop has ordered an increase in book prices. Some welcome the decision as a sign of greater respect for knowledge, while others wonder whether ignorance is simply more convenient for those in power."
+Action_BooksPriceDown_Target_Success_Message,,"By decree of the Bishop, books are now more affordable. Perhaps the city will soon see its first scholars from families better known for the work of their hands than the work of their minds."
+Action_BooksStockUp_Target_Success_Message,,The Bishop has arranged for manuscripts to be brought in from other cities. Books are now plentiful at the marketplace. Some citizens hope the city will one day be as renowned for its scholars as it is for its merchants.
+Action_BooksStockDown_Target_Success_Message,,"The Bishop has ordered the confiscation of forbidden books, leaving fewer books available at the marketplace. Some citizens are now rather curious about what they were not supposed to read."
+Action_PotionsPriceUp_Target_Success_Message,,The Deacon has raised the price of potions. The alchemists are pleased to find such appreciation for their work among the clergy.
+Action_PotionsPriceDown_Target_Success_Message,,"The Deacon has lowered the price of potions, arguing that the wonders of God's creation should be within everyone's reach. Some alchemists might argue that their ingredients are not gifts from God."
+Action_PotionsStockUp_Target_Success_Message,,"The Deacon has authorized the sale of previously seized potions, leaving the marketplace well stocked. Some citizens welcome the Church's willingness to reconsider its decisions, while others wonder what made these potions ungodly in the first place."
+Action_PotionsStockDown_Target_Success_Message,,"The Deacon has seized a considerable number of potions from the marketplace. If you are going into battle and require the strongest potions, you may be in for a disappointment."
+Action_PerfumesPriceUp_Target_Success_Message,,"The Prefect has lowered the price of perfumes. This is welcome news, particularly for those who spend their days in crowded places."
+Action_PerfumesPriceDown_Target_Success_Message,,A bottle of perfume costs less than a bath. Several citizens have already made their choice.
+Action_PerfumesStockUp_Target_Success_Message,,"The Prefect has secured additional supplies of perfume, and the market stalls are now brimming with them. There is little excuse for smelling unpleasant today."
+Action_PerfumesStockDown_Target_Success_Message,,"The Prefect has ordered the removal of several perfumes from the marketplace, citing poor quality."
+Action_ArmorPriceUp_Target_Success_Message,,Have you seen the price of a breastplate lately? Getting stabbed might be the cheaper option.
+Action_ArmorPriceDown_Target_Success_Message,,Who needs divine protection when a perfectly good suit of armor is going for a few coins?
+Action_ArmorStockUp_Target_Success_Message,,"There's enough armor in town to outfit an army, or one exceptionally nervous nobleman."
+Action_ArmorStockDown_Target_Success_Message,,"The knights are growing desperate, and some are considering wearing cooking pots as helmets."
+Action_WitchcraftPriceUp_Target_Success_Message,,The Inquisitor has raised the price of witchcraft goods to discourage superstition. The city's witches seem rather pleased with this attempt to ruin their trade.
+Action_WitchcraftPriceDown_Target_Success_Message,,The Inquisitor has lowered the price of witchcraft goods in an attempt to undermine the trade. Some citizens have taken the opportunity to stock up on charms instead.
+Action_WitchcraftStockUp_Target_Success_Message,,"The Inquisitor has returned confiscated witchcraft goods to the marketplace, where they are now plentiful. Rumors are spreading that someone may have cast a spell on the Inquisitor."
+Action_WitchcraftStockDown_Target_Success_Message,,"The Inquisitor has seized and burned some witchcraft goods, leaving fewer available at the marketplace. Witnesses claim to have heard screams coming from the fire."
+Quarter_CrimeRate_Up_Message,,"Crime is on the rise, making the quarter's streets more dangerous."
+Quarter_CrimeRate_Down_Message,,The quarter's streets are becoming safer as crime declines.
+Quarter_Devastation_Up_Message,,Filth and decay are spreading through the quarter's streets.
+Quarter_Devastation_Down_Message,,The streets of the quarter are becoming cleaner and better maintained.
+Quarter_Unrest_Up_Message,,People in the quarter are growing restless.
+Quarter_Unrest_Down_Message,,People in the quarter are feeling a little more content.
+Quarter_Zeal_Up_Message,,Piety and devotion are growing among the quarter's inhabitants.
+Quarter_Zeal_Down_Message,,People in the quarter are growing more indulgent in worldly pleasures and less devoted to the Church.
+Quarter_Reputation_Up_Message,,The Crown looks more favorably upon the quarter.
+Quarter_Reputation_Down_Message,,The quarter is falling out of imperial favor.
+Action_ShowSkills_Instigator_Message,,A splendid performance!
+Action_ShowSkills_Instigator_StandingUp_Message,,Your performance won the admiration of your workers. They couldn't stop praising your skills!
+Action_ShowSkills_Instigator_NoEffects_Message,,"No one was particularly impressed, but points for bravery!"
+Action_IncreaseZeal_Instigator_Success_Message,,"Repent, sinners, or burn in Hell!"
+Action_LowerDestruction_Instigator_Success_Message,,Another triumph of your administration!
+Action_LowerUnrest_Instigator_Success_Message,,Who wants to hear about complicated plans and reforms? You know what the people truly need: a good mug of beer!
+Action_IncreaseZeal_Target_Success_Message,,HELL IS WAITING FOR YOU! The Bishop's sermon has sent the quarter into a panic. People are confessing sins they haven't even committed!
+Action_LowerDestruction_Target_Success_Message,,The Mayor has ordered repairs throughout the quarter. Not a loose stone in sight! What are people supposed to kick around on their way home now?
+Action_LowerUnrest_Target_Success_Message,,"The Privy Councilor has distributed free beer to calm the quarter. By the time you heard about it, the barrels were empty and the troublemakers were singing."
+Action_DistributeFirewood_Instigator_Success_Message,,"You handed out firewood generously throughout the quarter, and people are eagerly stocking up their homes."
+Action_DistributeFirewood_Target_Success_Message,,The Hearth Warden has distributed firewood throughout the quarter. Its inhabitants can look forward to a warm and cozy winter.
+Action_WithholdFirewood_Instigator_Success_Message,,"You ignored the sad and angry faces when you told the people there was simply no firewood left. A few of them called your bluff, and after some brief haggling, you managed to find a few leftover logs, which you were happy to share. For a small contribution, of course."
+Action_WithholdFirewood_Target_Success_Message,,"The Hearth Warden has distributed firewood to the quarter, but it was nowhere near enough. This will be a cold winter..."
+Action_DriveOutBeggars_Instigator_Success_Message,,"Whether it was the hefty sum you offered or the speech you gave, the beggars heeded your command and left the area. The quarter's business owners will surely be grateful."
+Action_DriveOutBeggars_Target_Success_Message,,The Beggar Master has convinced the beggars to take their trade to other parts of town. That should be good for business!
+Action_DriveOutBeggars_Instigator_Failure_Message,,"The beggars happily took your money, but despite your best efforts to move them along, they stayed right where they were."
+Action_SendBeggars_Instigator_Success_Message,,"With just a few well-chosen words, you explained to the beggars that it would be in everyone's best interest to focus their efforts on this very spot..."
+Action_SendBeggars_Target_Success_Message,,"All of a sudden, beggars are swarming your business! You try desperately to chase them away, but they're everywhere, and your customers are starting to leave in a hurry..."
+Action_SendBeggars_Instigator_Failure_Message,,The beggars thanked you for the alms but refused to harass your rival's business. Something about a beggar's honor...
+Action_EstablishCheckpoints_Instigator_Success_Message,,"Your men quickly got to work and set up checkpoints along the main roads. No criminal will slip through unnoticed, but traffic has slowed to a crawl..."
+Action_EstablishCheckpoints_Target_Success_Message,,"The Gatekeeper has set up checkpoints on the main roads! No doubt an attempt to fight crime, but merchant carts will take longer to reach their destination."
+Action_KeepTheGatesOpen_Instigator_Success_Message,,Your men hurried to open the gates and clear the roads of any obstacles. A few carts needed a little push to keep the traffic flowing.
+Action_KeepTheGatesOpen_Target_Success_Message,,The Gatekeeper's men have opened the gates and are even lending a hand to keep the traffic moving.
+Action_WeaponsRemoved_Instigator_Success_Message,,You have disarmed the marketplace. The city's criminals will have to make do with the weapons they already own.
+Action_FineriesRemoved_Instigator_Success_Message,,"You have rid the marketplace of its worldly temptations. Keeping them somewhere safe is, of course, a matter of public duty."
+Action_BooksRemoved_Instigator_Success_Message,,"Every book has been confiscated from the marketplace. Not a single heresy has escaped you, whatever it may have been."
+Action_PotionsRemoved_Instigator_Success_Message,,You have confiscated all potions from the marketplace. The next miracle is God's responsibility.
+Action_PerfumesRemoved_Instigator_Success_Message,,You have confiscated every bottle of perfume on the market. May the citizens now learn the virtues of soap and fidelity.
+Action_WitchcraftRemoved_Instigator_Success_Message,,You have confiscated all witchcraft goods. A remarkable number of protective charms proved entirely useless.
+Action_WeaponsRemoved_Target_Success_Message,,The Fencing Master has confiscated all weapons from the marketplace. Those who have yet to buy a sword had better hope their enemies haven't either.
+Action_FineriesRemoved_Target_Success_Message,,The Mayor has confiscated all fineries from the marketplace. The nobility will have to find less subtle ways of reminding everyone how wealthy they are.
+Action_BooksRemoved_Target_Success_Message,,The Bishop has ordered the confiscation of every book on the market. Nobody seems quite sure what was so offensive about the cookbooks.
+Action_PotionsRemoved_Target_Success_Message,,"By order of the Deacon, no potions remain available at the marketplace. The sick are advised to have a little more faith."
+Action_PerfumesRemoved_Target_Success_Message,,The Prefect has confiscated all perfumes from the marketplace. The city's adulterers have developed a sudden interest in bathing.
+Action_WitchcraftRemoved_Target_Success_Message,,The Inquisitor has seized all witchcraft goods from the marketplace. The merchants have assured the authorities that they will live to regret it. Though perhaps not for very long.
+Structure_LoweredCorruption_Description,,"Someone has rooted out corruption in the allocation of market stalls, allowing the merchants to lower their prices considerably."
+Structure_LoweredCorruption_DisplayName,,Reduced Corruption
+Structure_IncreasedCorruption_Description,,Corruption in the quarter has driven prices up.
+Structure_IncreasedCorruption_DisplayName,,Increased Corruption
+City_SpyActivity_Description,,The Spy has been busy snooping around the city.
+City_SpyActivity_DisplayName,,The Spy Has Been at Work
+Quarter_PettyFines_Description,,The town's authorities are handing out fines for even the most trivial offenses.
+Quarter_PettyFines_DisplayName,,Petty Fines
+City_NightlyPatrols_Description,,The Night Watchman is patrolling the streets.
+City_NightlyPatrols_DisplayName,,Night Patrols
+Character_Tired_Description,,This person slept poorly and is feeling tired.
+Character_Tired_DisplayName,,Tired
+Character_WellRested_Description,,This person slept soundly and is full of energy and motivation.
+Character_WellRested_DisplayName,,Well-Rested
+Structure_NightlyInspection_Description,,The Night Watchman inspected this building in the middle of the night. Its residents are still recovering from the lost sleep...
+Structure_NightlyInspection_DisplayName,,Night Inspection
+Structure_NightlyPeace_Description,,"The Night Watchman has patrolled this area, making sure everyone got a good night's sleep."
+Structure_NightlyPeace_DisplayName,,Peaceful Night
+Quarter_NightlyPeace_Description,,"The Night Watchman has patrolled this area, making sure everyone got a good night's sleep."
+Quarter_NightlyPeace_DisplayName,,Peaceful Night
+Action_ReportCorruption_Instigator_Success_Message,,It didn't take long to spot the first town official taking coin in exchange for a choice spot at the market. You quickly put a stop to it and fined the culprits.
+Action_ReportCorruption_Instigator_Failure_Message,,"Despite all your efforts, you couldn't find a shred of evidence of corruption anywhere on the market. Either everything is in order, or you didn't look hard enough."
+Action_PettyFines_Instigator_Success_Message,,"A stolen cabbage leaf, socks worn with sandals and other grave offenses have earned you a tidy sum in fines."
+Action_PettyFines_Instigator_Failure_Message,,Your career in law enforcement came to an abrupt end when you tried to fine someone for being too tall and got a punch in the face for your trouble.
+Action_KeepThePeace_Instigator_Success_Message,,"You patrolled the streets all night, making sure everyone got enough sleep to start the next day well rested."
+Action_NightInspection_Instigator_Success_Message,,"Without warning, you burst into your rival's house in search of criminals, or perhaps a runaway goose. You don't quite remember, and it hardly matters. What does matter is that nobody in that house got any sleep that night."
+Action_NightInspection_Target_Success_Message,,"You were sound asleep when, all of a sudden, the Night Watchman was standing in your bedroom, shouting about a criminal goose on the loose! You tried to get back to sleep, but it eluded you for the rest of the night..."
+Action_NightInspection_Instigator_Failure_Message,,"You spent all night trying to get into the house and begin your so-called inspection, but it was too dark to find the door. By the time you gave up, dawn was already breaking."
+Action_ResignFromOffice_Instigator_Message,,"You resign from office, leaving behind your duties and whatever mess your successor will have to deal with."
+Action_ConfiscateItemsInBuilding_Instigator_Success_Message,,Anyone with nothing to hide should have nothing to complain about. A most reasonable exercise of your authority!
+Action_ConfiscateItemsInBuilding_Instigator_Target_Message,,"The Grand Inquisitor arrived with guards and confiscated everything in your building. They even took Nuggies, the building's unofficial mascot chicken! All your hard work, gone, and you doubt you'll ever see any of it again. At least they left a \""Recently Audited\"" notice on your door. That should keep them from coming back tomorrow. "
+Action_ExpeditePaperwork_Instigator_Success_Message,,"You sorted the stacks, found the missing seals and made sure every petition reached the right desk. The town hall hasn't run this smoothly in years, and the officials are already taking credit for it."
+Action_MisplacePaperwork_Instigator_Success_Message,,"A petition slipped behind a cabinet here, an important letter filed under the wrong name there... By the end of the day, the town hall was in wonderful disarray, and nobody suspects the humble clerk."
+Action_DrinkFromTheWell_Instigator_Success_Message,,The cool water has quenched your thirst and left you feeling refreshed.
+Action_DrinkFromTheWell_Instigator_Failure_Message,,"The water tasted perfectly fine. Unfortunately, a few tiny creatures have found themselves a new home inside you."
+Action_TakeWaterForYourAnimal_Instigator_Success_Message,,Your four-legged companion seems quite happy after a good drink of fresh water!
+Action_ThrowCabbage_Instigator_Success_Message,,Your cabbage found its mark. Your little display of cruelty has not gone unnoticed.
+Action_PrayForTheirSouls_Instigator_Failure_Message,,"Amid the insults and laughter, you kneel before the pilloried and pray for their souls. May God have mercy on them, and may everyone notice what a good Christian you are."
+Action_PrayForTheirSouls_Instigator_Success_Message,,"While the crowd mocks the pilloried, you kneel in prayer for their souls. It seems your display of Christian virtue has caught the attention of heaven itself."
+Action_StealCabbage_Instigator_Success_Message,,The cabbage is yours. Time to administer justice!
+Action_StealCabbage_Instigator_Failure_Message,,Even stealing a cabbage requires some skill.
+Action_JumpIntoFountain_Instigator_Success_Message,,A few coins richer and considerably wetter. Not a bad day's work.
+Action_JumpIntoFountain_Instigator_Failure_Message,,"Not a single coin, but at least you had a bath."
+Action_JumpIntoFountain_Instigator_Caught_Message,,"Apparently, helping yourself to other people's wishes is frowned upon."
+Action_ThrowCoin_Instigator_Success_Message,,"After tossing the coin, you return home to find a courier in a splendid carriage looking for you. A very distant relative, whose name you barely recognize, has passed away and left you a small fortune in their will."
+Action_ThrowCoin_Instigator_Failure_Message,,Your coin sinks to the bottom of the fountain. Time will tell whether your wish comes true.
+Action_WashShoes_Instigator_Success_Message,,Not a soul noticed. You walk away with clean shoes and a rather smug smile.
+Action_WashShoes_Instigator_Failure_Message,,"So much for a little mischief. You were caught dirtying the fountain, angering the locals and earning yourself a fine."
+Action_CartInspection_Instigator_Success_Message,,"After a long and painstaking search, you found exactly what you were hoping for: a crate was not properly secured. The owner grudgingly paid the fine, and the cart lost the better part of the day."
+Action_CartInspection_Instigator_Failure_Message_Injury,,"The driver didn't take kindly to having their cargo rummaged through, and the argument quickly turned into a brawl. You came away with a black eye, but at least the cart wasn't going anywhere for a while."
+Action_CartInspection_Instigator_Failure_Message,,"The driver took one look at you, burst out laughing and simply drove on. By the time you had gathered your dignity, the cart was long gone."
+Action_CartInspection_Target_Success_Message,,"The Gatekeeper stopped your cart at the gate and searched it from top to bottom. Eventually they found a crate that wasn't properly secured, an offense worth a hefty fine, apparently. Of course, the inspection also delayed your delivery."
+Action_BuyCabbageAtPIllory_Instigator_Success_Message,,"Your cabbage, good sir! Would you care to insure it against a missed throw?"
+Action_InsultMayor_Instigator_Success_Message,,"Your speech has turned the crowd against the Mayor! Boos and angry shouts erupt around the rostrum, and even the guards seem reluctant to intervene."
+Action_InsultMayor_Instigator_Failure_Message,,"A few boos, a thrown cabbage, and then someone shouts, \""Long live the Mayor!\"" The crowd takes up the chant. This has gone terribly wrong."
+Action_InsultMayor_Target_Success_Message,,"Your name is being cursed from the rostrum! The crowd is calling for your resignation, and even the guards are booing!"
+Action_InsultMayor_Target_Failure_Message,,Someone dared to insult you from the rostrum! The crowd booed them into silence and erupted in cheers for you. Long live the Mayor!
+Action_InsultGuards_Instigator_Success_Message,,"The crowd erupts in boos and insults! The guards are furious, but with so many people against them, they wisely keep their distance."
+Action_InsultGuards_Instigator_Failure_Message,,"You insult the guards, but the crowd starts booing you instead. One guard takes a bow. The others applaud."
+Action_InsultGuards_Instigator_Injured_Message,,The guards rush the rostrum and give you a sound beating! If only they responded to crime with such enthusiasm.
+Action_InsultGuards_Target_Success_Message,,"Someone has taken to the rostrum to insult the guards, and the crowd is cheering every word! The Town Bailiffs are now being blamed for the incompetence of the men under their command."
+Action_InsultGuards_Target_Failure_Message,,"Someone has taken to the rostrum to insult the guards, but the crowd turns against the speaker! A little girl even hands a guard a flower. The Town Bailiffs are receiving all the praise for keeping such fine men in service!"
+Action_GiveSpeech_EternalDamnation_Instigator_Success_Message,,"People are falling to their knees, begging for forgiveness. Others are quietly returning things they borrowed years ago."
+Action_GiveSpeech_ComingPlague_Instigator_Success_Message,,"Your warning has spread faster than the plague itself! Every cough now causes a panic, and nobody dares sneeze in public."
+Action_GiveSpeech_RisingPrices_Instigator_Success_Message,,"The crowd is furious! The bakers blame the millers, the millers blame the farmers, and everyone blames the Mayor."
+Action_GiveSpeech_FightCrime_Instigator_Success_Message,,"The citizens have taken to patrolling the streets themselves! Criminals had better watch out, and so should anyone unfortunate enough to be mistaken for one."
+Action_GiveSpeech_BlameImmigrants_Instigator_Success_Message,,"Your speech has split the crowd in two! One side blames the newcomers for everything, while the other dismisses even fair concerns about the city as hatred of foreigners. Both would rather win the argument than fix the city."
+Action_GiveSpeech_CallForUnity_Instigator_Success_Message,,"For once, the crowd leaves the rostrum without shouting, arguing, or threatening anyone."

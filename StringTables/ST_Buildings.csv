@@ -501,7 +501,7 @@ Manager_Privileges_SetTreatment_DisplayName,,Set Worker Treatment
 Manager_Privileges_SupplyItems_DisplayName,,Supply Items
 Manager_Privileges_TakeFromOwnedStorefront_DisplayName,,Supply from Your Storefronts
 Manager_Privileges_UpgradeBuilding_DisplayName,,Upgrade Building
-Manager_Privileges_AssignWorkers_Description,,Assign workers to different tasks within the building.
+Manager_Privileges_AssignWorkers_Description,,"Assign workers to {A_ACT_CRA_C}crafting{##} and {A_ACT_GATING_C}looking for ingredients{##}. Other activities, such as {A_ACT_OUT_C}outdoor tasks{##}, remain your responsibility."
 Manager_Privileges_BuildImprovements_Description,,Construct improvements that enhance the building's capabilities.
 Manager_Privileges_HireEscortForCarts_Description,,Hire escorts to protect carts and their cargo during travel.
 Manager_Privileges_HireWorkers_Description,,Hire new workers to join the building's workforce.

@@ -40,7 +40,7 @@ Rights_SquireService_Description,,"Fast, but dangerous. Tests Martial and Roguer
 Rights_CupbearerService_Description,,Balanced risk and time. Tests Handicraft.
 Rights_DiplomaticService_Description,,"Safe, but slow. Tests Negotiation and Rhetoric."
 Benefit_PermittedResidence,,Permitted Residence
-Title_Description,,"Titles are hereditary ranks in the social hierarchy. They come with privileges and requirements, and are set by your {CHAR_WEA_C}wealth{##} and the {I_NOBRIG_C}rights{##} you've earned."
+Title_Description,,"Titles are hereditary ranks in the social hierarchy. They come with privileges and requirements, and are set by your {CHAR_REN_C}renown{##} and the {I_NOBRIG_C}rights{##} you've earned."
 Title_Description_extra1,,"From lowest to highest, the titles are:"
 Title_Description_extra2,,Your next title awaits at the {B_PUB_TOWHAL_E}Town Hall{##}.
 Benefit_CanApplyToOffices,,Eligible for {O_TYP_CIVOFF_C}Office Positions{##}

@@ -377,3 +377,9 @@ Office_Election_AppointerCandidate_CannotVote_BeforeApplying_Warning,,"By applyi
 Office_Election_AppointerCandidate_CannotVote_DuringElection_Warning,,You cannot be both an appointer and a candidate in the same election. You can no longer vote.
 Office_Election_AppointerCandidate_AutomaticVote_Warning,,"As both an appointer and a candidate, your vote is automatically cast for yourself."
 Trial_AccusedAndCrime,,"Trial: {name}, {crime}"
+CivicOffice_Informants_BeggarMaster_Description,,TBD
+CivicOffice_Informants_BeggarMaster_DisplayName,,Beggar Master
+CivicOffice_TownBailiffs_GateKeeper_Description,,TBD
+CivicOffice_TownBailiffs_GateKeeper_DisplayName,,Gate Keeper
+CivicOffice_TownServants_HearthInspector_Description,,TBD
+CivicOffice_TownServants_HearthInspector_DisplayName,,Hearth Warden

@@ -105,9 +105,12 @@ Standing_TwoCharacters,,{value} {CHAR_STA_C}opinion{##} with {character1} and {c
 Surrender_Goods,,goods lost
 Taget_AllMembersOfYourChamber,,All members of your chamber
 Taget_AllOfficeHolders,,All office holders
+Taget_OfficeHolders,,Office holders
+Taget_UpToNumberOfficeHolders,,"up to {NumOfficials} {NumOfficials}|plural(one=office holder,other=office holders)"
 Target_AllCitizens,,All citizens
 Target_AllCitizensAndWorkers_01,,All townspeople
 Target_AllCitizensAndWorkers_02,,Everyone
+Target_AllBuildings,,All buildings
 Target_AllDynastyBuildings,,All buildings of the dynasty
 Target_AllDynastyMembers,,All members of the dynasty
 Target_AllWorkers,,All workers
@@ -142,16 +145,23 @@ TrainingFatigue_Cure,,Cures {ST_CHR_TRAFAT_C}Training Fatigue{##}
 TrainingFatigue_Effect,,Cannot be trained
 Trait_ExceptionalBlood,,Children are born with significantly more {S_C}skill{##} points
 Trait_StrongBlood,,Children are born with additional {S_C}skill{##} points
+V2_Building_DismissBuildingMaster_CashStash,,Business fund is withdrawn and added to your purse
+V2_Building_SetMainResidence_Building,,Building becomes the main residence of your family
 V2_CartWithTag,,Cart With Tag
+V2_CourtingStarted,,Courting Started
+V2_CourtingEnded,,Courting Ended
+V2_Dynasty_OwnHeirRemoval,,Has current heir disinherited
+V2_Dynasty_RemoveSelfAsHeir,,Has heir status revoked
+V2_Dynasty_SetAsHeir,,Is appointed heir
 V2_EspionageSlot,,Espionage
 V2_EvidenceDynamic,,"Receives Evidence, if available"
 V2_EvidenceInstances,,Evidence Instances
 V2_Manager,,Manager
-V2_ManagerWithParticipant,,Assigns New Master
+V2_ManagerWithParticipant,,Has new master assigned
 V2_MoneyInterval,,Money
 V2_OfficeWithTag,,Office Position
-V2_ProfessionActive,,Sets Active Profession
-V2_ProfessionRanks,,Sets Profession Rank
+V2_ProfessionActive,,Has active profession set
+V2_ProfessionRanks,,Has profession rank set
 V2_ProfessionXP,,Profession XP
 V2_ProfessionXPList,,Profession XP List
 V2_StatusEffects,,Status Effects
@@ -160,3 +170,12 @@ VigilantDriver_ImmuneToCartAttack,,Immune to {A_ATKCAR_C}cart attacks{##}
 VowsExchanged,,The vows were exchanged.
 Worker_Quit_Chance_High,,High chance of a worker from the selected building quitting
 XPperturn,,{CHAR_XP} per turn
+V2_QuarterUpgrade,,Quarter is upgraded
+V2_DistrictUpgrade,,District is upgraded
+V2_ConstructQuarterBuilding,,Building is constructed
+V2_AdoptChild,,The adopted child becomes your child for all purposes
+V2_PromoteWorker,,Is promoted
+V2_RemovesAllItems,,Has all items removed
+V2_RemovesAllItemsOfCategory,,Has all items in the {category} category removed
+CannotBeTargetOfConfiscateItems,,Exempt from {A_CONITEBUI_C}Confiscate Items{##}
+CannotCommissionABard,,Cannot commission a bard

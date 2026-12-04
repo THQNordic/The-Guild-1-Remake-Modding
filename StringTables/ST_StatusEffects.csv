@@ -86,15 +86,98 @@ Cart_Escort_Medium_Description,,"Trained guards, steady formation, and weapons m
 Cart_Escort_Medium_DisplayName,,Escorted
 Cart_Escort_Special_Description,,"Guards reserved for special services, where failure is not an option."
 Cart_Escort_Special_DisplayName,,Selectively Escorted
+Cart_FreeRoads_Description,,"The gates are open, and the Gatekeeper's men are keeping the roads clear for carts."
+Cart_FreeRoads_DisplayName,,Clear Roads
+Cart_SlowedDownByCheckpoints_Description,,The checkpoints in this district are slowing the cart down.
+Cart_SlowedDownByCheckpoints_DisplayName,,Held up at Checkpoints
 Cart_UnderAttack_Description,,Someone thought this cart looked profitable. Hand it over — or {A_HIRESC_C}fight{##}!
+Cart_UnderAttack_Description_1,,Stopped and held for ransom by the attackers
 Cart_UnderAttack_DisplayName,,Under Attack
 Cart_WorkedOn_Description,,The joiners are tending to its splinters and stubborn nails. It will roll again soon.
 Cart_WorkedOn_DisplayName,,In the Joiner's Care
 CartSuperstructureImproved_Description,,"Rebuilt for speed and durability. Moves faster, wears slower — if at all."
 CartSuperstructureImproved_DisplayName,,Rebuilt
 CausedBy_Label,,Caused by
+Character_BitterCold_Description,,"The hearth at home went cold last night, and this person is starting to feel unwell."
+Character_BitterCold_DisplayName,,Bitter Cold
+Character_ComfortablyWarm_Description,,"With a well-tended fire at home, this person feels healthy and full of energy."
+Character_ComfortablyWarm_DisplayName,,Warm and Cozy
 CharmingWeakBeer_Description,,Ale does not make a man wiser — but it does make him considerably less aware of that fact.
 CharmingWeakBeer_DisplayName,,Liquid Courage
+City_ArmorPriceDown_Description,,Who needs divine protection when a perfectly good suit of armor is going for a few coins?
+City_ArmorPriceDown_DisplayName,,Armor at a Bargain
+City_ArmorPriceUp_Description,,Have you seen the price of a breastplate lately? Getting stabbed might be the cheaper option.
+City_ArmorPriceUp_DisplayName,,Armor at a Premium
+City_ArmorStockDown_Description,,"The knights are growing desperate, and some are considering wearing cooking pots as helmets."
+City_ArmorStockDown_DisplayName,,Armor Shortage
+City_ArmorStockUp_Description,,"There's enough armor in town to outfit an army, or one exceptionally nervous nobleman."
+City_ArmorStockUp_DisplayName,,Armor in Abundance
+City_BooksPriceDown_Description,,"At these prices, there's no excuse for ignorance! Though some people seem determined to prove otherwise."
+City_BooksPriceDown_DisplayName,,Books at a Bargain
+City_BooksPriceUp_Description,,Want to become a scholar? Better become a rich merchant first!
+City_BooksPriceUp_DisplayName,,Books at a Premium
+City_BooksRemoved_Description,,The markets have been cleansed of dangerous ideas. The harmless ones were confiscated just in case.
+City_BooksRemoved_DisplayName,,Books Off the Market
+City_BooksStockDown_Description,,"You'd better hope you've still got that dusty old encyclopedia collection at home! Books are scarce in the city's markets, and now might be a good time to put those forgotten volumes to use."
+City_BooksStockDown_DisplayName,,Book Shortage
+City_BooksStockUp_Description,,"History, poetry, philosophy! With so many books around, people may start fancying themselves scholars. And yet, somehow, they'll still find nothing sensible to say!"
+City_BooksStockUp_DisplayName,,Books in Abundance
+City_ControlledBeggars_Description,,"The Beggar Master has used their influence over the city's beggars. Whatever the outcome, the beggars will turn a deaf ear to the authorities for a while."
+City_ControlledBeggars_DisplayName,,The Beggars Have Been Dealt With
+City_DistributedFirewood_Description,,"The Hearth Warden has distributed firewood throughout the city, though some quarters were treated more generously than others..."
+City_DistributedFirewood_DisplayName,,Firewood Distributed
+City_FineriesPriceDown_Description,,"Silks, velvet, jewels! For once, you don't need a noble title to dress like royalty."
+City_FineriesPriceDown_DisplayName,,Fineries at a Bargain
+City_FineriesPriceUp_Description,,"A velvet cloak costs HOW MUCH?! For that price, it had better come with a title, an estate, and a marriage proposal!"
+City_FineriesPriceUp_DisplayName,,Fineries at a Premium
+City_FineriesRemoved_Description,,How is a rich man supposed to make a poor man feel poor now?
+City_FineriesRemoved_DisplayName,,Fineries Off the Market
+City_FineriesStockDown_Description,,"The tailors have empty racks, the jewelers have bare displays, and the nobility are beginning to repeat outfits."
+City_FineriesStockDown_DisplayName,,Fineries Shortage
+City_FineriesStockUp_Description,,"There's enough silk, lace, and jewelry in the markets to dress every pig in town like a duchess."
+City_FineriesStockUp_DisplayName,,Fineries in Abundance
+City_GatesPolicy_Description,,"The Gatekeeper has decided whether to keep the gates open and the roads clear, or to set up checkpoints for carts."
+City_GatesPolicy_DisplayName,,New Gate Policy
+City_PerfumesPriceDown_Description,,A bottle of perfume costs less than a bath. Several citizens have already made their choice.
+City_PerfumesPriceDown_DisplayName,,Perfumes at a Bargain
+City_PerfumesPriceUp_Description,,"At these prices, smelling delightful is a privilege reserved for those who probably need it least."
+City_PerfumesPriceUp_DisplayName,,Perfumes at a Premium
+City_PerfumesRemoved_Description,,The city's natural fragrance can finally be appreciated in all its glory.
+City_PerfumesRemoved_DisplayName,,Perfumes Off the Market
+City_PerfumesStockDown_Description,,The perfumers are down to their last drops. You may finally discover what your sweetheart actually smells like.
+City_PerfumesStockDown_DisplayName,,Perfume Shortage
+City_PerfumesStockUp_Description,,There's so much perfume in town that merchants have started spraying it in the latrines. Not that anyone can tell the difference.
+City_PerfumesStockUp_DisplayName,,Perfumes in Abundance
+City_PotionsPriceDown_Description,,"Potions are on sale! Whether you're seeking good health, eternal beauty, or a cure for your questionable decisions, potions have rarely been so affordable!"
+City_PotionsPriceDown_DisplayName,,Potions at a Bargain
+City_PotionsPriceUp_Description,,"At that price, the potion had better cure your ailments, mend your marriage, and grant eternal youth!"
+City_PotionsPriceUp_DisplayName,,Potions at a Premium
+City_PotionsRemoved_Description,,"Perhaps the Church has finally won its crusade against pagans and sorcerers. Whatever you once cured with a potion, you'll now have to pray away."
+City_PotionsRemoved_DisplayName,,Potions Off the Market
+City_PotionsStockDown_Description,,"Suddenly, the alchemists are recommending fresh air and a good night's sleep."
+City_PotionsStockDown_DisplayName,,Potion Shortage
+City_PotionsStockUp_Description,,"The alchemists' shelves are groaning under bottles of every color. If one doesn't solve your problem, perhaps three will give you an entirely new one!"
+City_PotionsStockUp_DisplayName,,Potions in Abundance
+City_WeaponsPriceDown_Description,,"Swords, daggers, axes! Arm yourselves, good people! At these prices, even your enemies can afford a weapon!"
+City_WeaponsPriceDown_DisplayName,,Weapons at a Bargain
+City_WeaponsPriceUp_Description,,A sword for that price?! Does it come with a knight to wield it? Weapons cost a small fortune these days…
+City_WeaponsPriceUp_DisplayName,,Weapons at a Premium
+City_WeaponsRemoved_Description,,Disagreements will have to be settled like civilized people: with fists.
+City_WeaponsRemoved_DisplayName,,Weapons Off the Market
+City_WeaponsStockDown_Description,,There's hardly a blade to be found! Perhaps it's time to sharpen your kitchen knives!
+City_WeaponsStockDown_DisplayName,,Weapon Shortage
+City_WeaponsStockUp_Description,,There are more weapons circulating in this city than men to wield them! Why not gift one to your mother-in-law?
+City_WeaponsStockUp_DisplayName,,Weapons in Abundance
+City_WitchcraftPriceDown_Description,,The occult is finally within everyone's budget! The local exorcists have never felt more secure in their employment.
+City_WitchcraftPriceDown_DisplayName,,Witchcraft Goods at a Bargain
+City_WitchcraftPriceUp_Description,,Witchcraft has become a luxury for the wealthy. Even the witches are considering honest work. Dark times indeed.
+City_WitchcraftPriceUp_DisplayName,,Witchcraft Goods at a Premium
+City_WitchcraftRemoved_Description,,The authorities seized both the curses and the charms against them. Hopefully in the right order.
+City_WitchcraftRemoved_DisplayName,,Witchcraft Goods Off the Market
+City_WitchcraftStockDown_Description,,Witchcraft goods are vanishing from the markets. Rumor has it the covens are hoarding them for something special. Best not ask what.
+City_WitchcraftStockDown_DisplayName,,Witchcraft Goods Shortage
+City_WitchcraftStockUp_Description,,"Nobody knows where all these strange charms and occult trinkets are coming from. The merchants swear they appear overnight, and nobody dares ask questions."
+City_WitchcraftStockUp_DisplayName,,Witchcraft Goods in Abundance
 CleanBuilding_Description,,"Swept floors, polished counters, and not a single rat in sight. "
 CleanBuilding_DisplayName,,Spotless
 ComplexCivicService_Description,,"Well-staffed and far-reaching. Bureaucrats track what enters, what exits, and who's not playing by the rules."
@@ -126,8 +209,14 @@ Dishonored_Description,,Refused to fight for their name. Now even friends speak 
 Dishonored_DisplayName,,Dishonored
 Disreputable_Description,,"Somewhere, an Imperial clerk is writing your city's name down for the wrong reasons."
 Disreputable_DisplayName,,Cast from the Crown's Good Graces
+District_Checkpoints_Description,,The Gatekeeper has set up checkpoints in the streets to search for illegal goods. Carts should expect longer travel times.
+District_Checkpoints_DisplayName,,Checkpoints
+District_OpenGates_Description,,"The Gatekeeper has opened the gates and scaled back the checkpoints to keep trade flowing freely. This eases traffic, but it also makes life easier for criminals..."
+District_OpenGates_DisplayName,,Open Gates
 Dreams_Description,,(LocMe)Dreams01.
 Dreams_DisplayName,,(LocMe)Dreams01
+DynastyHead_Description,,They appear to have inherited all the family's finest qualities.
+DynastyHead_DisplayName,,Dynasty Head
 FertilityDecrease_Description,,Obligations keep the spouses apart. Nature must wait.
 FertilityDecrease_DisplayName,,Work Comes First
 FertilityIncrease_Description,,Disheveled hair and a certain satisfied glow. A well-tended marriage leaves its marks.
@@ -143,6 +232,8 @@ GreasedWheels_DisplayName,,Well-Greased
 GriefStricken_Description,,Their heart lies burried with the one they lost; it is not yet ready to love again.
 GriefStricken_Description_BugMessage,,"This is a known bug, so naturally, we've decided to call it a feature!\nWhile we work on a fix, give a child a home and raise them as your heir!"
 GriefStricken_DisplayName,,Grief-Stricken
+GuildFavor_Description,,A well-connected family is never truly without options. Just occasionally without coin.
+GuildFavor_DisplayName,,Indebted to the Guild
 HappyHour_Description,,Nobody counts coins when the room is spinning.
 HappyHour_DisplayName,,Happy Hour
 Homelessness_Catastrophic_Description,,Shelter is scarce. Families sleep in alleys. The city's unraveling.
@@ -218,6 +309,8 @@ Paralyzed_Description,,"Completely immobilized. Still conscious, and unfortunate
 Paralyzed_DisplayName,,Paralyzed
 PavedRoads_Description,,A shining example of what happens when the city actually spends money on infrastructure.
 PavedRoads_DisplayName,,Paved Roads
+PawnFamilySilver_Description,,Nothing says 'the coffers are empty' quite like pawning the family silver.
+PawnFamilySilver_DisplayName,,Short on Coin
 PossiblyCausedBy_Label,,Possibly caused by
 ProductionOverseen_Description,,"The boss is watching. No slouching, no slacking — just suspiciously efficient work."
 ProductionOverseen_DisplayName,,Under Watchful Eye
@@ -225,6 +318,10 @@ ProtectedBuilding_Description,,Kept safe by the kind of people you don't say no 
 ProtectedBuilding_DisplayName,,Criminal Protection
 ProtectiveCover_Description,,"A sturdy cover shields the cart, making it last longer."
 ProtectiveCover_DisplayName,,Under Cover
+Quarter_BeggarsActivity_Description,,Someone has convinced the beggars that the customers in this quarter are particularly wealthy and generous...
+Quarter_BeggarsActivity_DisplayName,,Swarming with Beggars
+Quarter_BeggarsDrivenOut_Description,,"The Beggar Master has persuaded this quarter's beggars to seek their fortune elsewhere. Business owners can breathe easy, as their customers will be left in peace for a while."
+Quarter_BeggarsDrivenOut_DisplayName,,Beggars Driven Away
 Quarter_CrimeRate_Tier00_Worsens,,"Crime is under control.\nIf {QUA_CRI_C}Crime Rate{##} rises above {value}, the quarter becomes {ST_QTR_CRI_1_C}Shady{##}."
 Quarter_CrimeRate_Tier01_Description,,"A few petty acts here and there — nothing alarming, but keep a hand on your purse."
 Quarter_CrimeRate_Tier01_DisplayName,,Shady
@@ -242,8 +339,14 @@ Quarter_Devastation_Tier02_DisplayName_alt,,Filthy Streets
 Quarter_Devastation_Tier03_Description,,"Buildings shed debris, and filth fouls the streets. Watch your step — and your head."
 Quarter_Devastation_Tier03_DisplayName,,Declared Ruinous
 Quarter_Devastation_Tier03_DisplayName_alt,,Crumbling Streets
+Quarter_FirewoodSupplied_Description,,A generous supply of firewood has made this quarter warm and cozy.
+Quarter_FirewoodSupplied_DisplayName,,Well-Stocked with Firewood
+Quarter_FirewoodUnderstocked_Description,,"Firewood is scarce, and the people of this quarter are left shivering."
+Quarter_FirewoodUnderstocked_DisplayName,,Firewood Shortage
 Quarter_Hygiene_Tier01_Description,,TBD
 Quarter_Hygiene_Tier01_DisplayName,,TBD
+Quarter_OpenGates_Description,,"The Gatekeeper has opened the gates and scaled back the checkpoints to keep trade flowing freely. This eases traffic, but it also makes life easier for criminals..."
+Quarter_OpenGates_DisplayName,,Open Gates
 Quarter_Reputation_Tier01_Description,,TBD
 Quarter_Reputation_Tier01_DisplayName,,TBD
 Quarter_Unrest_Tier00_Worsens,,"The people are content.\nIf {QUA_UNR_C}Unrest{##} rises above {value}, the quarter becomes {ST_QTR_UNR_1_C}Restless{##}."
@@ -298,6 +401,14 @@ StrengthenedRoads_Description,,"Reinforced and reliable. Less wear, more speed, 
 StrengthenedRoads_DisplayName,,Strengthened Roads
 StrongDefensiveInstallations_Description,,"Built with real stone, real planning, and real money."
 StrongDefensiveInstallations_DisplayName,,Strong Defensive Installations
+Structure_BesiegedByBeggars_Description,,The beggars seem convinced that this building's customers are especially charitable. This is terrible for business...
+Structure_BesiegedByBeggars_DisplayName,,Besieged by Beggars
+Structure_ColdHearth_Description,,"The hearth in this building is running low on firewood, and its inhabitants can feel the cold creeping in."
+Structure_ColdHearth_DisplayName,,Cold Hearth
+Structure_LeftAloneByBeggars_Description,,"Lately, the area around this building has been remarkably free of beggars, which is good for business."
+Structure_LeftAloneByBeggars_DisplayName,,Spared by Beggars
+Structure_WarmHearth_Description,,"The hearth in this building is well supplied with firewood, keeping everyone inside warm and content."
+Structure_WarmHearth_DisplayName,,Warm Hearth
 TerriblyMaintained_Description,,"Unsafe, unpleasant, and barely holding together."
 TerriblyMaintained_DisplayName,,Dilapidated
 TerriblyMaintained_Improves,,"If {B_HP_C}Integrity{##} rises above {value}%, the building becomes {ST_STR_BADMAI_C}Neglected{##}."
@@ -338,5 +449,71 @@ Wrecked_Description,,"Broken, bent, and better as firewood."
 Wrecked_DisplayName,,Wrecked
 Wrecked_Improves,,"If {B_HP_C}Integrity{##} rises above {value}%, the cart becomes {ST_CAR_TERMAI_C}Run-Down{##}."
 Wrecked_Worsens,,"If {B_HP_C}Integrity{##} falls below {value}%, the cart becomes {ST_CAR_BRO_C}Broken Beyond Use{##}."
-DynastyHead_DisplayName,,Dynasty Head
-DynastyHead_Description,,They appear to have inherited all the family's finest qualities.
+Structure_LoweredCorruption_Description,,"Someone has rooted out corruption in the allocation of market stalls, allowing the merchants to lower their prices considerably."
+Structure_LoweredCorruption_DisplayName,,Reduced Corruption
+Structure_IncreasedCorruption_Description,,Corruption in the quarter has driven prices up.
+Structure_IncreasedCorruption_DisplayName,,Increased Corruption
+City_SpyActivity_Description,,The Spy has been busy snooping around the city.
+City_SpyActivity_DisplayName,,The Spy Has Been at Work
+Quarter_PettyFines_Description,,The town's authorities are handing out fines for even the most trivial offenses.
+Quarter_PettyFines_DisplayName,,Petty Fines
+City_NightlyPatrols_Description,,The Night Watchman is patrolling the streets.
+City_NightlyPatrols_DisplayName,,Night Patrols
+Character_Tired_Description,,This person slept poorly and is feeling tired.
+Character_Tired_DisplayName,,Tired
+Character_WellRested_Description,,This person slept soundly and is full of energy and motivation.
+Character_WellRested_DisplayName,,Well-Rested
+Structure_NightlyInspection_Description,,The Night Watchman inspected this building in the middle of the night. Its residents are still recovering from the lost sleep...
+Structure_NightlyInspection_DisplayName,,Night Inspection
+Structure_NightlyPeace_Description,,"The Night Watchman has patrolled this area, making sure everyone got a good night's sleep."
+Structure_NightlyPeace_DisplayName,,Peaceful Night
+Quarter_NightlyPeace_Description,,"The Night Watchman has patrolled this area, making sure everyone got a good night's sleep."
+Quarter_NightlyPeace_DisplayName,,Peaceful Night
+City_InfluencedAdministration_Description,,The Town Servant has been busy at the town hall. Whether the paperwork is now in better shape or worse remains to be seen...
+City_InfluencedAdministration_DisplayName,,Influenced Administration
+City_EfficientAdministration_Description,,"The town hall is running smoothly. Petitions are answered promptly and permits granted without delay, so the townsfolk have little to complain about."
+City_EfficientAdministration_DisplayName,,Efficient Administration
+City_IncompetentAdministration_Description,,"Petitions pile up, documents go missing, and every visit to the town hall seems to end with being sent somewhere else. The townsfolk are running out of patience..."
+City_IncompetentAdministration_DisplayName,,Incompetent Administration
+Character_BlamedOfficial_Description,,"Petitions pile up, and the townsfolk have decided who's to blame. Never mind that some of those papers seem to have gone missing on their own..."
+Character_BlamedOfficial_DisplayName,,Blamed Official
+Character_RespectedOfficial_Description,,Petitions are answered promptly and nothing seems to get lost on this official's desk. The townsfolk have taken notice.
+Character_RespectedOfficial_DisplayName,,Respected Official
+Character_DiligentClerk_Description,,"Always ready to lend a hand, this clerk keeps the chamber's paperwork in good order and helps out wherever needed."
+Character_DiligentClerk_DisplayName,,Diligent Clerk
+Character_GreasedPalms_Description,,"For a small fee, this clerk can make any paperwork move remarkably fast. Without the fee, it tends to move remarkably slowly. Funny how that works..."
+Character_GreasedPalms_DisplayName,,Greased Palms
+Refreshed_DisplayName,,Refreshed
+Refreshed_Description,,Ahh! Few things are as satisfying as a drink of cold water when particularly thirsty.
+BellyWorms_DisplayName,,Belly Worms
+BellyWorms_Description,,"A constant feeling of hunger despite a full belly, and a rather persistent itch where the sun seldom shines. The unwanted guests seem to eat well, even when their host does not."
+HappyHooves_DisplayName,,Happy Hooves
+HappyHooves_Description,,A well-cared-for beast of burden is a happy and hardworking one.
+Cabbage_DisplayName,,Armed with a Cabbage
+Cabbage_Description,,An innocent cabbage acquired with less than innocent intentions.
+Character_LostForWords_Description,,"This person poured every fine word they had into the eulogy. For now, their well of eloquence has run completely dry..."
+Character_LostForWords_DisplayName,,Delivered Eulogy
+Character_RecoveringFromDuel_Description,,This person has only recently challenged someone to a duel. Challenging someone else so soon would look less like a matter of honor and more like a bad habit...
+Character_RecoveringFromDuel_DisplayName,,Gauntlet Thrown
+Structure_RecentlyAudited_DisplayName,,Recently Audited
+Structure_RecentlyAudited_Description,,"Every item has been thoroughly examined, and the building is officially marked as audited. Further inspections can wait. There's little left to take anyway."
+Character_RespectedOfficial_Effect_OpinionGain,,Higher opinion among citizens
+Character_BlamedOfficial_Effect_OpinionLoss,,Lower opinion among citizens
+Character_DiligentClerk_Effect_OpinionGain,,Higher opinion among citizens
+Structure_LoweredCorruption_Effect_PricesDown,,Lower buying prices
+Structure_IncreasedCorruption_Effect_PricesUp,,Higher buying prices
+Structure_WarmHearth_Effect_HealthUp,,Residents: More health and energy
+Structure_ColdHearth_Effect_HealthDown,,Residents: Less health
+Quarter_Checkpoints_Effect_SpeedDown,,Carts: May be held up
+Quarter_OpenGates_Effect_SpeedUp,,Carts: Faster travel
+Quarter_FirewoodSupplied_Effect_WarmHearth,,Residents: More health and energy
+Quarter_FirewoodUnderstocked_Effect_ColdHearth,,Residents: Less health
+Quarter_BeggarsDrivenOut_Effect_AttractivityUp,,Businesses: Higher customer appeal
+Quarter_PettyFines_Effect_IncreasedCorruption,,Higher buying prices at the marketplace
+Quarter_EfficientAdministration_Effect_OpinionGain,,Town Servants: Gain opinion
+Quarter_IncompetentAdministration_Effect_OpinionLoss,,Town Servants: Lose opinion
+Quarter_NightlyPeace_Effect_SleptWell,,Residents: Well rested
+Structure_NightlyPeace_Effect_SleptWell,,Residents: Well rested
+Quarter_SwarmingWithBeggars_Effect_AttractivityDown,,Businesses: Lower customer appeal
+BardComissioned_DisplayName,,Five Minutes of Fame
+BardComissioned_Description,,"Oh, it's the one from the song! Great deeds or terrible misdeeds, it hardly matters when the tune is this catchy. Toss a coin and all your riches, oh valley of plenty!"

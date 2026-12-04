@@ -155,9 +155,10 @@ Religion_Catholic,,Catholic
 Religion_Protestant,,Protestant
 Renown_Description,,"Renown measures how much you are respected in the city. It reflects upon the {CHAR_RENDYN_C}dynasty{##} and its members, and is inherited across generations."
 Renown_Description_extra1,,"High renown can make you more persuasive and command greater respect, but it may also draw unwanted attention — from rivals, criminals, and those seeking to take advantage of your success."
+Renown_Description_extra2,,"Renown is required to advance your {T_C}title{##}. Earn it by advancing through the {A_MASGRA_C}Mastery Grades{##} of your hopefully honest profession, holding {O_TYP_CIVOFF_C}office{##}, or serving the city through opportunities at places like the {B_PUB_TOWHAL_C}Town Hall{##} or even the {B_PUB_PRI_C}Prison{##}."
 Renown_Description_v2,,"Renown measures how much you are respected in the city. Compared to the rest of your family members, your renown counts more towards the {CHAR_RENDYN_C}dynasty prestige{##}."
 Renown_DisplayName,,Renown
-RenownDynasty_Description,,A dynasty's renown is the combined {CHAR_REN_C}renown{##} of all its members.
+RenownDynasty_Description,,"A dynasty's renown is the combined {CHAR_REN_C}renown{##} of all its members, with the dynasty head contributing a greater share than the others."
 RenownDynasty_DisplayName,,Dynasty Renown
 Requirement_ActiveCourtship_Description,,"Courtship is where love starts. Guide it well and it leads to marriage, an {CHAR_HEI_C}heir{##}, and a secure {CHAR_DYN_C}dynasty{##}. "
 Requirement_ActiveCourtship_Description_extra1,,"The more you nurture it, the faster it blossoms. Try {A_SWETAL_C}sweet-talking{##} or {A_SENGIF_C}sending gifts{##}."
@@ -198,6 +199,7 @@ Surname_DisplayName_alt_01,,Name
 Surname_DisplayName_alt_02,,Dynasty Name
 Surname_Warning,,"All your heirs, as well as your spouse, will receive the same surname."
 Wealth_Amount,,{value} of {CHAR_WEA_C}wealth{##}
+Renown_Amount,,{value} {CHAR_REN_C}renown{##}
 Wealth_CharacterScreen_instructions,,Your Wealth is shown in your Character Details.
 Wealth_Description,,"Wealth is the total value of your assets, including cash, buildings, and carts."
 Wealth_DisplayName,,Wealth
@@ -207,3 +209,8 @@ YouAndYourDynasty_Description,,"Who are you, and what surname will carry your le
 YouAndYourDynasty_DisplayName,,You and Your Dynasty
 YourStory,,Your Story
 You_Label,,You
+Infamy_Description,,"Infamy measures how notorious you are in the city, whether through scandal, crime, or cruelty."
+Infamy_Description_extra1,,"An infamous dynasty head can stain the family name, but so can the distant cousin everyone knows better than to cross, albeit to a lesser extent."
+InfamyDynasty_Description,,"A name associated with scandal, cruelty, and crime may strike fear into rivals, but it also breeds distrust. Every family member contributes to this reputation, though the dynasty head carries the greatest weight."
+Infamy_DisplayName,,Infamy
+InfamyDynasty_DisplayName,,Dynasty Infamy

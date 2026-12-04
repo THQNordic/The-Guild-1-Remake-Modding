@@ -23,7 +23,7 @@ Escort_Type_ShadyEscort_DisplayName,,Shady Escort
 Escort_Type_SpecialEscort_DisplayName,,Special Escort
 Message_CurrentlyHiredEscortDismissed,,Currently hired escort will be dismissed.
 Message_NoCartsInBuilding,,You have no carts parked here.
-Message_NumCartsInBuilding,,"There are {NumCarts} {NumCarts}|plural(one=cart,other=carts) parked here."
+Message_NumCartsInBuilding,,"There {NumCarts}|plural(one=is {NumCarts} cart,other=are {NumCarts} carts) parked here."
 Message_CartsInBuilding,,Parked carts
 SelectDestionation_Prompt,,Select destination
 Sell_Cart_Description,,Sell the cart for {value}?

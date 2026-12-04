@@ -502,11 +502,12 @@ TreasureFound_Description_0,,You stumble upon hidden treasure — a stroke of lu
 TreasureFound_Description_1,,"Keep it to enrich your dynasty, or donate it to earn respect from poor workers or city officials."
 TreasureFound_Name,,Your Lucky Day
 TreasureFound_Option_01,,Donate to the city
-TreasureFound_Option_01_Result_01,,TBD
+TreasureFound_Option_01_Result_Instigator,,Your contribution to our fine city has not gone unnoticed by the officials.
 TreasureFound_Option_02,,Donate to the poor
-TreasureFound_Option_02_Result_01,,workers are impressed by your generosity
+TreasureFound_Option_02_Result_Instigator,,Workers across the city are impressed by your generosity and will surely expect a similar attitude from their current or future employer
 TreasureFound_Option_03,,Keep it
-TreasureFound_Option_03_Result_01,,TBD
+TreasureFound_Option_03_Result_Name,,Keep the treasure
+TreasureFound_Option_03_Result_Instigator,,"Your decision has made your pockets heavier. Alas, your family expected better of you."
 TutorialBusiness_Description_0,,"Welcome to our beautiful city! A person of your {P_C}Profession{##} will find no shortage of opportunities here. Do it well to earn {CHAR_MON_C}Money{##}, professional {P_MASGRA_C}Mastery{##}, {CHAR_WEA_C}Wealth{##}, and {CHAR_REN_C}Renown{##}, so you can climb the {T_C}ranks of society{##}."
 TutorialBusiness_Description_1,,Assign your {CHAR_CITVSWOR_C}Workers{##} to {A_ACT_CRA_C}craft{##} products from various materials that you purchase or gather. Hire more workers as needed and watch their {CHAR_ENE_C}Energy{##} — it affects {CHAR_PRO_C}Productivity{##}.
 TutorialBusiness_Description_2,,"{A_OVEPRO_C}Oversee Work{##} to motivate your employees to work faster. If their {CHAR_STA_C}Opinion{##} of you is too low, they may leave; if overworked, they will be prone to {B_PARAM_ACCPRO_ACC}Accidents{##}."
@@ -542,7 +543,7 @@ TutorialGoToHerleTutorial_Description_4,,May your trade prosper!
 TutorialGoToHerleTutorial_Description_5,,tbd
 TutorialGoToHerleTutorial_Name,,New to Europa 1410?\nBegin with the tutorial in Herle!
 TutorialOffice_Description_0,,"{O_TYP_CIVOFF_C}Political offices{##} can grant incredible power to drive the city's development, as well as unofficial perks afforded by the natural desire of citizens to seek the good graces of city officials."
-TutorialOffice_Description_1,,"Understandably, regular people with no notable {CHAR_WEA_C}Wealth{##} or {T_C}Title{##} are ineligible for such honor. Once you amass sufficient wealth, go to the {B_PUB_TOWHAL_C}Town Hall{##} and apply for the title of {T_FULCIT_C}Burgher{##}; then, apply for an open position in any low-level office such as {O_CHA_TOWSER_C}Town Servant{##}."
+TutorialOffice_Description_1,,"Understandably, regular people with no notable {CHAR_REN_C}Renown{##} or {T_C}Title{##} are ineligible for such honor. Once you amass sufficient renown, go to the {B_PUB_TOWHAL_C}Town Hall{##} and apply for the title of {T_FULCIT_C}Burgher{##}; then, apply for an open position in any low-level office such as {O_CHA_TOWSER_C}Town Servant{##}."
 TutorialOffice_Description_2,,"Every application is judged by certain appointers, who can be swayed. As you wait for the {O_ELE_C}elections{##}, try to improve your {S_RHE_C}Rhetoric skill{##} and use Actions and Items to boost the appointers' {CHAR_STA_C}Opinion{##} of you, as well as to {A_BLANAM_C}undermine{##} your competitors."
 TutorialOffice_Description_3,,"While in office, you receive a hefty salary and can use the city treasury to improve the city {C_DIS_C}Districts{##} and {C_QUA_C}Quarters{##}."
 TutorialOffice_Description_4,,"You may also change {L_LAW_C}laws{##}, especially those regulating which behaviors are {CR_CRI_C}criminalized{##} and how severely the perpetrators should be punished. After all, reading the wrong books can often be more damaging than robbing carts, which helps with distributing wealth more equally across our fair city."
@@ -628,3 +629,38 @@ RomeoAndJuliet_Option_BuryThemTogether,,Bury Them Together
 RomeoAndJuliet_Option_BuryThemSeparate,,Bury Them Separately
 RomeoAndJuliet_Option_BuryThemTogether_Result,,"Their love has finally met with your approval. A little late, perhaps."
 RomeoAndJuliet_Option_BuryThemSeparate_Result,,"Separate graves, as you ordered. A dreadful loss, certainly. But there are other relatives whose futures still require your guidance."
+Thanksgiving_Name,,A Feast of Goodwill or Fowl Intentions?
+Thanksgiving_Description_0,,"This autumn, you receive an invitation from an old acquaintance you would normally cross the road to avoid."
+Thanksgiving_Description_1,,"You have long forgotten the original offense, but by now, disliking each other has become something of a tradition."
+Thanksgiving_Description_2,,"The letter is friendly, which is suspicious in itself."
+Thanksgiving_Description_3,,"They wish to set old grievances aside and share the harvest. With some pride, they mention a bird from distant lands, unlike any fowl seen in these parts and fat enough to feed an entire household."
+Thanksgiving_Description_4,,Perhaps it is finally time to bury the hatchet.
+Thanksgiving_Option_BuryTheHatchet,,Bury the hatchet
+Thanksgiving_Option_BuryTheHatchet_Result_0,,"Dinner begins surprisingly well. You even find yourself laughing at one of your host's jokes. Encouraged by this newfound friendship, you ask what it was that made you fall out all those years ago."
+Thanksgiving_Option_BuryTheHatchet_Result_1,,"\""You know perfectly well what you did!\"""
+Thanksgiving_Option_BuryTheHatchet_Result_2,,"The trouble is, you really don't. Your attempts to explain this only make matters worse, and before long, you are remembering several other reasons why you never liked this person."
+Thanksgiving_Option_BuryTheHatchet_Result_3,,"You leave with a bloody nose and an empty stomach, having never laid eyes on the famous bird."
+Thanksgiving_Option_BringAHatchet,,Bring a hatchet instead
+Thanksgiving_Option_BringAHatchet_Result_0,,"When your host asks about the hatchet you brought along, you explain that you carry it out of habit. Funnily enough, they have much the same explanation for the club beneath their chair."
+Thanksgiving_Option_BringAHatchet_Result_1,,"You cannot quite remember who struck first, but you got a few good blows in yourself. Unfortunately, your host has a rather large family."
+Thanksgiving_Option_Decline,,Some traditions are worth preserving
+Thanksgiving_Option_Decline_Result_0,,"Your refusal is frowned upon by many, as your old acquaintance is rather well liked around town. They had swallowed their pride, prepared a feast, and you couldn't even bring yourself to share a meal with them!"
+Thanksgiving_Option_Decline_Result_1,,"Still, you have a feeling you made the right decision."
+TurkeyPardon_Name,,Forgive Thy Victim
+TurkeyPardon_Description_0,,"Your old acquaintance has apparently reported the incident to the local authorities. God only knows what they told them, but things must have been blown wildly out of proportion."
+TurkeyPardon_Description_1,,You have just received word that the Pope is coming to town.
+TurkeyPardon_Description_2,,To settle your quarrel.
+TurkeyPardon_Description_3,,"And so here you are, standing before His Holiness with the entire town gathered to witness the occasion."
+TurkeyPardon_Description_4,,"After a moving speech on forgiveness, the Pope praises your old acquaintance as a shining example of Christian charity for having welcomed an enemy to their table. In a remarkable display of mercy, your old acquaintance and His Holiness both grant you their forgiveness. The crowd erupts in applause."
+TurkeyPardon_Description_5,,"You are awarded a few coins for your troubles and invited to embrace your adversary. With the whole town watching, what else can you do?"
+TurkeyPardon_Option_End,,Just Be Thankful…
+TurkeyPardon_Option_End_Result,,"You never got to see the bird, but you did get to meet the Pope."
+GoosezillaFeast_Description_0,,"An enormous goose has been spotted devouring the city's cabbage harvest. Taller than a house, the bird has a long, slender neck, remarkably powerful legs, small wings tipped with claws and an unusually long, feathered tail."
+GoosezillaFeast_Description_1,,"People have the strangest methods of fattening their geese. Some sleep beside their birds in the hope of passing on their own fat, while others swear by whispering words of encouragement into their geese's ears at feeding time. Still, nobody has ever managed to raise a goose quite this large."
+GoosezillaFeast_Description_2,,"Müller, who takes the loss of the cabbage harvest rather personally, gathers a group of brave citizens to slay the beast and avenge the cabbages."
+GoosezillaFeast_Description_3,,"Much to everyone's delight, Černý discovers that the cabbages have begun to ferment inside the bird. He suggests roasting the goose as it is, since it has already taken the trouble of preparing its own sauerkraut. All that is missing now, he reckons, are the dumplings."
+GoosezillaFeast_Description_4,,"Dubois takes a particular interest in the exceptionally fatty liver and generously offers Müller the rest of the bird in exchange for it. Both men are delighted with the arrangement, and both feel a little sorry for the other."
+GoosezillaFeast_Description_5,,"Nagy examines the breastbone and predicts a winter of unprecedented length. In light of this troubling news, he recommends everyone eat another helping to ensure they do not go hungry in the coming year."
+GoosezillaFeast_Description_6,,"Smith, who firmly believes that eating goose brings financial prosperity, helps himself to three portions and is terribly offended when asked to contribute to the cost of the feast."
+GoosezillaFeast_Description_7,,"And so, despite the destruction of an entire harvest, nobody goes to bed hungry that evening. The citizens agree to commemorate the occasion every autumn, preferably with a smaller goose."
+GoosezillaFeast_Name,,No Paltry Poultry

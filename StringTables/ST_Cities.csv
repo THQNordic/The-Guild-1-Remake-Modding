@@ -38,6 +38,8 @@ CityHygiene_Description_extra1,,"Poor Sanitation leads to frequent outbreaks, we
 CityInfrastructure_DisplayName,,Infrastructure
 CityOverview_Button,,Open City Overview
 CityOverview_DisplayName,,City Overview
+CityOverview_Actions_Introduction,,Holding public office grants you the authority to influence the city's affairs. The actions available to you depend on the office you hold.
+CityOverview_Actions_NoActionsAvailable,,You currently have no office actions available in the city. 
 CityStatictics_DisplayName,,Statistics
 CrimeRate_Description,,"Crime rate measures city safety and public perception, not just what is legally allowed."
 CrimeRate_Description_extra1,,"High crime lowers city reputation with the Emperor, increases accident risks, and makes patrolling harder for guards while benefiting criminals."
@@ -222,3 +224,13 @@ Wroclaw_Smith_Description,,tbd
 Wroclaw_StoneMason_Description,,tbd
 Wroclaw_Tailor_Description,,tbd
 Wroclaw_Thief_Description,,tbd
+Level_Number_Status,,Level {number} ({status})
+Status_Quarter_Level0,,Unpaved Land
+Status_Quarter_Level1,,Dirt Roads
+Status_Quarter_Level2,,Reinforced Roads
+Status_Quarter_Level3,,Cobblestone Streets
+Status_District_Level0,,Unsettled Land
+Status_District_Level1,,Established District
+Status_District_Level2,,Wooden Palisade
+Status_District_Level3,,Stone Walls
+Status_District_Level4,,Fortified Stone Walls

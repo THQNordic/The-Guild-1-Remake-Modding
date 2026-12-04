@@ -109,6 +109,8 @@ InventoryItem_FragrantSalve_Description,,People trust what doesn't offend their 
 InventoryItem_FragrantSalve_DisplayName,,Fragrant Salve
 InventoryItem_GoldChain_Description,,"Not subtle, not meant to be."
 InventoryItem_GoldChain_DisplayName,,Gold Chain
+InventoryItem_Hatchet_DisplayName,,Hatchet
+InventoryItem_Hatchet_Description,,Traditionally buried to settle disputes. Instructions rarely specify where.
 InventoryItem_GreasePot_Description,,"A thick, dark grease. Keeps cart wheels moving smoothly while protecting them from wear."
 InventoryItem_GreasePot_DisplayName,,Grease Jar
 InventoryItem_Grindstone_Description,,"Turn dull edges into deadly weapons, keeping your entire arsenal sharp and ready."
@@ -176,6 +178,8 @@ InventoryItem_SilverChain_Description,,A striking silver chain that draws admira
 InventoryItem_SilverChain_DisplayName,,Silver Chain
 InventoryItem_SilverRing_Description,,"In city halls, a polished ring says more than a polished speech."
 InventoryItem_SilverRing_DisplayName,,Silver Ring
+InventoryItem_Cabbage_Description,,A humble cabbage destined for greater things than the cooking pot.
+InventoryItem_Cabbage_DisplayName,,Cabbage
 InventoryItem_SkillBookI_Description,,Hidden knowledge revealed. One reading and you'll discover talents you never knew were dormant inside you.
 InventoryItem_SkillBookI_DisplayName,,Skill Book I
 InventoryItem_SkillBookII_Description,,The sequel delves into techniques once deemed “too advanced for beginners.” The author hasn't been seen since the manuscript was delivered.
@@ -394,6 +398,9 @@ Type_FinishedProduct_Potion_DisplayName_plural,,Potions
 Type_FinishedProduct_Witchcraft_Description,,SORCERY!!!\nConsult the {L_WITCRA_C}Witchcraft Law{##} before they bring the torches.
 Type_FinishedProduct_Witchcraft_DisplayName,,Mystical Object
 Type_FinishedProduct_Witchcraft_DisplayName_plural,,Mystical Objects
+Type_FinishedProduct_Fineries_Description,,"Silks, jewels, and other extravagances!"
+Type_FinishedProduct_Fineries_DisplayName,,Luxury Good
+Type_FinishedProduct_Fineries_DisplayName_plural,,Luxury Goods
 Type_Imports_DisplayName,,Imports
 Type_Ingredient_DisplayName,,Ingredient
 Type_Ingredient_DisplayName_Plural,,Ingredients
@@ -414,3 +421,4 @@ Type_ItemType_DisplayName,,Item type
 Type_Mysticals_DisplayName,,Mysticals
 Type_StoneAndBeer_DisplayName,,Stone & Beer
 Type_WoodAndIron_DisplayName,,Wood & Iron
+UsageList_Label,,Uses

@@ -10,6 +10,25 @@ Cart_Cow_Pool008,,Sisyphus
 Cart_Cow_Pool009,,Chubbyhoof
 Cart_Cow_Pool010,,Big Guy
 Cart_Cow_Pool011,,Bessy
+Cart_Cow_Pool012,,Buttercup
+Cart_Cow_Pool013,,Sir Beef
+Cart_Cow_Pool014,,Moolan
+Cart_Cow_Pool015,,Ham Burgher
+Cart_Cow_Pool016,,Steakhouse
+Cart_Cow_Pool017,,Johan
+Cart_Cow_Pool018,,Io
+Cart_Cow_Pool019,,Carl
+Cart_Cow_Pool020,,Milkman
+Cart_Cow_Pool021,,Brisket
+Cart_Cow_Pool022,,Rich Broth
+Cart_Cow_Pool023,,Chunky
+Cart_Cow_Pool024,,Pullman
+Cart_Cow_Pool025,,Oxenheimer
+Cart_Cow_Pool026,,Jotun
+Cart_Cow_Pool027,,Wheyfarer
+Cart_Cow_Pool028,,Angus
+Cart_Cow_Pool029,,Hol Stein
+Cart_Cow_Pool030,,Patty
 Cart_Donkey_Pool001,,Stallion
 Cart_Donkey_Pool002,,Ogre's Best Friend
 Cart_Donkey_Pool003,,Kong
@@ -20,6 +39,26 @@ Cart_Donkey_Pool007,,Benjamin
 Cart_Donkey_Pool008,,Jack
 Cart_Donkey_Pool009,,Speedy
 Cart_Donkey_Pool010,,Ranger
+Cart_Donkey_Pool011,,Stu Born
+Cart_Donkey_Pool012,,Stubby
+Cart_Donkey_Pool013,,Burro
+Cart_Donkey_Pool014,,Qon Dixote
+Cart_Donkey_Pool015,,Assassin
+Cart_Donkey_Pool016,,Muletrain
+Cart_Donkey_Pool017,,Kickback
+Cart_Donkey_Pool018,,Plodder
+Cart_Donkey_Pool019,,Hee Haw
+Cart_Donkey_Pool020,,Sancho
+Cart_Donkey_Pool021,,Grumpy
+Cart_Donkey_Pool022,,Workhorse
+Cart_Donkey_Pool023,,Grigori
+Cart_Donkey_Pool024,,Slowpoke
+Cart_Donkey_Pool025,,Graybeard
+Cart_Donkey_Pool026,,Puller
+Cart_Donkey_Pool027,,Long Ears
+Cart_Donkey_Pool028,,Fly Trap
+Cart_Donkey_Pool029,,The Devil
+Cart_Donkey_Pool030,,Judgement Day
 Cart_Goat_Pool001,,Tanngrisnir 
 Cart_Goat_Pool002,,Tanngnjóstr 
 Cart_Goat_Pool003,,Amalthea
@@ -31,6 +70,25 @@ Cart_Goat_Pool008,,Lightning
 Cart_Goat_Pool009,,Biscuit
 Cart_Goat_Pool010,,G.O.A.T.
 Cart_Goat_Pool011,,Billy the Kid
+Cart_Goat_Pool012,,Kidman
+Cart_Goat_Pool013,,Pan
+Cart_Goat_Pool014,,Caprica
+Cart_Goat_Pool015,,Nanny
+Cart_Goat_Pool016,,Ed Horn
+Cart_Goat_Pool017,,Footsie
+Cart_Goat_Pool018,,Al Pine
+Cart_Goat_Pool019,,Satyr
+Cart_Goat_Pool020,,French
+Cart_Goat_Pool021,,Judge Dread
+Cart_Goat_Pool022,,Devil's Advocate
+Cart_Goat_Pool023,,Belze Bob
+Cart_Goat_Pool024,,Sabrina
+Cart_Goat_Pool025,,Hex
+Cart_Goat_Pool026,,Mo Tan
+Cart_Goat_Pool027,,Hans
+Cart_Goat_Pool028,,Jinxie
+Cart_Goat_Pool029,,Loki
+Cart_Goat_Pool030,,Bertha
 Cart_Horse_Pool001,,Torrent
 Cart_Horse_Pool002,,Sugarfoot
 Cart_Horse_Pool003,,Shadowmane
@@ -44,6 +102,23 @@ Cart_Horse_Pool010,,Atlas
 Cart_Horse_Pool011,,Glitterhoof
 Cart_Horse_Pool012,,Pferdinand
 Cart_Horse_Pool013,,Boxer
+Cart_Horse_Pool014,,Thunder
+Cart_Horse_Pool015,,Draft
+Cart_Horse_Pool016,,Steady Eddie
+Cart_Horse_Pool017,,Blazer
+Cart_Horse_Pool018,,Rufus
+Cart_Horse_Pool019,,Bucephalus
+Cart_Horse_Pool020,,Ringer
+Cart_Horse_Pool021,,Dixie
+Cart_Horse_Pool022,,Gallop
+Cart_Horse_Pool023,,Whinny
+Cart_Horse_Pool024,,Lightning
+Cart_Horse_Pool025,,Roci
+Cart_Horse_Pool026,,Pegasus
+Cart_Horse_Pool027,,Beet Da Bop
+Cart_Horse_Pool028,,Ironhoof
+Cart_Horse_Pool029,,Charge
+Cart_Horse_Pool030,,Uncle Seth
 Dwelling_Dwelling_Pool001,,TBD
 Dwelling_Dwelling_Pool002,,TBD
 Dwelling_Dwelling_Pool003,,TBD
@@ -124,6 +199,9 @@ Guild_GuardsGuild_Pool007,,The Order of Paid Discretion
 Guild_GuardsGuild_Pool008,,The Guild of Selective Enforcement
 Guild_GuardsGuild_Pool009,,The Brotherhood of Convenient Blindness
 Guild_GuardsGuild_Pool010,,We'll Need to Check That
+Guild_GuildHouse_Pool001,,Just a Guild House
+Guild_GuildHouse_Pool002,,Another Guild House
+Guild_GuildHouse_Pool003,,Yet Another Guild House
 Guild_InnkeepersGuild_Pool001,,The Order of the Bottomless Mug
 Guild_InnkeepersGuild_Pool002,,The Guild of Responsible Drinking
 Guild_InnkeepersGuild_Pool003,,The Fellowship of Heard Conversations
@@ -255,6 +333,26 @@ OccupationBuilding_Alchemist_Pool007,,Health in Danger
 OccupationBuilding_Alchemist_Pool008,,Magic Parlour
 OccupationBuilding_Alchemist_Pool009,,Alchemist's Corner
 OccupationBuilding_Alchemist_Pool010,,Fantastic Flasks
+OccupationBuilding_Alchemist_Pool011,,Brews for Your Views
+OccupationBuilding_Alchemist_Pool012,,Vial Intents
+OccupationBuilding_Alchemist_Pool013,,Philosopher's Flop
+OccupationBuilding_Alchemist_Pool014,,Smoke and Mirrors
+OccupationBuilding_Alchemist_Pool015,,Unstable Solutions
+OccupationBuilding_Alchemist_Pool016,,Essence of Maybe
+OccupationBuilding_Alchemist_Pool017,,Toxic Transmutations
+OccupationBuilding_Alchemist_Pool018,,Flask of Folly
+OccupationBuilding_Alchemist_Pool019,,Herbal Hazards
+OccupationBuilding_Alchemist_Pool020,,Distilled Ambition
+OccupationBuilding_Alchemist_Pool021,,Unquestionable Elixirs
+OccupationBuilding_Alchemist_Pool022,,Arcane Odours
+OccupationBuilding_Alchemist_Pool023,,Mercurial Haze
+OccupationBuilding_Alchemist_Pool024,,Potions of Gnosis
+OccupationBuilding_Alchemist_Pool025,,Troubling Liquids
+OccupationBuilding_Alchemist_Pool026,,Lucky Tincture
+OccupationBuilding_Alchemist_Pool027,,The Golden Mistake
+OccupationBuilding_Alchemist_Pool028,,Vapours of Miasma
+OccupationBuilding_Alchemist_Pool029,,The Last Experiment
+OccupationBuilding_Alchemist_Pool030,,Base Metals for High Hopes
 OccupationBuilding_Church_Pool001,,The Crying Virgin
 OccupationBuilding_Church_Pool002,,Donations Welcome!
 OccupationBuilding_Church_Pool003,,Faith Will be Rewarded!
@@ -265,6 +363,25 @@ OccupationBuilding_Church_Pool007,,Confess & Pray
 OccupationBuilding_Church_Pool008,,Conservative Concepts
 OccupationBuilding_Church_Pool009,,Almighty Praise
 OccupationBuilding_Church_Pool010,,The 5 Apostles
+OccupationBuilding_Church_Pool012,,Tithes for the Virgin's Tears
+OccupationBuilding_Church_Pool013,,The Open Hand
+OccupationBuilding_Church_Pool014,,Blessed Be the Donor
+OccupationBuilding_Church_Pool015,,Absolution Fee for Free
+OccupationBuilding_Church_Pool016,,Relics for the Zealots
+OccupationBuilding_Church_Pool017,,Pious Profits
+OccupationBuilding_Church_Pool018,,The Sinner's Discount
+OccupationBuilding_Church_Pool019,,Eternal Rewards
+OccupationBuilding_Church_Pool020,,Hymns for Handouts
+OccupationBuilding_Church_Pool021,,Holier than Thou
+OccupationBuilding_Church_Pool022,,Remorseful Pilgrims
+OccupationBuilding_Church_Pool023,,Sacred Beliefs
+OccupationBuilding_Church_Pool024,,From Damnation to Divination
+OccupationBuilding_Church_Pool025,,Turn the Other Cheek
+OccupationBuilding_Church_Pool026,,Quiet Collection
+OccupationBuilding_Church_Pool027,,Seek and You Shall Find
+OccupationBuilding_Church_Pool028,,The Fall of Evil
+OccupationBuilding_Church_Pool029,,Graceful Penitence
+OccupationBuilding_Church_Pool030,,The Rise of Lazarus
 OccupationBuilding_Entertainer_Pool001,,Making Merry
 OccupationBuilding_Entertainer_Pool002,,True Vagabonds
 OccupationBuilding_Entertainer_Pool003,,Animals & Sensations
@@ -299,6 +416,26 @@ OccupationBuilding_Guard_Pool007,,Vigilant Steel
 OccupationBuilding_Guard_Pool008,,Swords of Justice
 OccupationBuilding_Guard_Pool009,,Vengeful Vigilantes
 OccupationBuilding_Guard_Pool010,,Judgment's Wrath
+OccupationBuilding_Guard_Pool011,,Under a Watchful Eye
+OccupationBuilding_Guard_Pool012,,Pastries Appreciated
+OccupationBuilding_Guard_Pool013,,Protect and Swerve
+OccupationBuilding_Guard_Pool014,,Safety First
+OccupationBuilding_Guard_Pool015,,Long Arm of the Law
+OccupationBuilding_Guard_Pool016,,Crime Doesn't Pay
+OccupationBuilding_Guard_Pool017,,"Heavy Hand, Happy Thoughts"
+OccupationBuilding_Guard_Pool018,,Pumping Steel
+OccupationBuilding_Guard_Pool019,,Watchers on the Walls
+OccupationBuilding_Guard_Pool020,,Iron Fist and Steel Resolve
+OccupationBuilding_Guard_Pool021,,Peace at the Right Price
+OccupationBuilding_Guard_Pool022,,Swords Before Words
+OccupationBuilding_Guard_Pool023,,Enroll!
+OccupationBuilding_Guard_Pool024,,Feeding the War Machine
+OccupationBuilding_Guard_Pool025,,City's Finest
+OccupationBuilding_Guard_Pool026,,Hall of Anger Management
+OccupationBuilding_Guard_Pool027,,Best Escorts
+OccupationBuilding_Guard_Pool028,,Vigil's Toll
+OccupationBuilding_Guard_Pool029,,Milk Is for Babies
+OccupationBuilding_Guard_Pool030,,Constable Macron
 OccupationBuilding_Inn_Pool001,,Laughter & Liquid
 OccupationBuilding_Inn_Pool002,,Decent Glasses
 OccupationBuilding_Inn_Pool003,,Closing Time
@@ -309,6 +446,26 @@ OccupationBuilding_Inn_Pool007,,Patricians' Corner
 OccupationBuilding_Inn_Pool008,,The Fat Goose
 OccupationBuilding_Inn_Pool009,,The Stewed Chicken
 OccupationBuilding_Inn_Pool010,,The Three Oaks
+OccupationBuilding_Inn_Pool011,,Overflowing Tankards
+OccupationBuilding_Inn_Pool012,,Ale Beats Anger
+OccupationBuilding_Inn_Pool013,,Weary Travellers
+OccupationBuilding_Inn_Pool014,,Frothy Mug
+OccupationBuilding_Inn_Pool015,,Suspicious Porridge
+OccupationBuilding_Inn_Pool016,,Midnight Serenades
+OccupationBuilding_Inn_Pool017,,Soft Straw and Friendly Fleas
+OccupationBuilding_Inn_Pool018,,Horn of Plenty
+OccupationBuilding_Inn_Pool019,,The Daily Show
+OccupationBuilding_Inn_Pool020,,Rumors for Laughs
+OccupationBuilding_Inn_Pool021,,Your Secrets Are Safe
+OccupationBuilding_Inn_Pool022,,Leave a Tip
+OccupationBuilding_Inn_Pool023,,Digestible Meals
+OccupationBuilding_Inn_Pool024,,Just a Good Time
+OccupationBuilding_Inn_Pool025,,Loose Tongues
+OccupationBuilding_Inn_Pool026,,Better than Evening Mass
+OccupationBuilding_Inn_Pool027,,Forgive and Forget
+OccupationBuilding_Inn_Pool028,,Cheap but Good
+OccupationBuilding_Inn_Pool029,,Everyone Loves Mary
+OccupationBuilding_Inn_Pool030,,Crossroads Demon
 OccupationBuilding_Joiner_Pool001,,Rotten Wood
 OccupationBuilding_Joiner_Pool002,,Very Brittle
 OccupationBuilding_Joiner_Pool003,,Saw Shavings
@@ -319,6 +476,26 @@ OccupationBuilding_Joiner_Pool007,,Wooden Decorations
 OccupationBuilding_Joiner_Pool008,,Turned Angel
 OccupationBuilding_Joiner_Pool009,,Only Oak
 OccupationBuilding_Joiner_Pool010,,Ornate Decoration
+OccupationBuilding_Joiner_Pool011,,Splinter Cell
+OccupationBuilding_Joiner_Pool012,,Walk the Plank
+OccupationBuilding_Joiner_Pool013,,Shavings for Your Savings
+OccupationBuilding_Joiner_Pool014,,The Wobbly Chair
+OccupationBuilding_Joiner_Pool015,,The Unfinished Table
+OccupationBuilding_Joiner_Pool016,,Promising Furnishings
+OccupationBuilding_Joiner_Pool017,,Wooden Joys
+OccupationBuilding_Joiner_Pool018,,One Last Joint
+OccupationBuilding_Joiner_Pool019,,Troublesome Timber
+OccupationBuilding_Joiner_Pool020,,Haughty Pines
+OccupationBuilding_Joiner_Pool021,,Waiting for It to Dry
+OccupationBuilding_Joiner_Pool022,,"You Scratch It, You Buy It"
+OccupationBuilding_Joiner_Pool023,,Carving Opportunities
+OccupationBuilding_Joiner_Pool024,,Joseph's Corner
+OccupationBuilding_Joiner_Pool025,,Long-Nosed Boy
+OccupationBuilding_Joiner_Pool026,,The Conjoined Twins
+OccupationBuilding_Joiner_Pool027,,Spindle of Joy
+OccupationBuilding_Joiner_Pool028,,Crooked but Unbroken
+OccupationBuilding_Joiner_Pool029,,Wooden Idols
+OccupationBuilding_Joiner_Pool030,,Splinter in the Eye
 OccupationBuilding_MoneyLender_Pool001,,Gold Reserves
 OccupationBuilding_MoneyLender_Pool002,,Interest on Interest
 OccupationBuilding_MoneyLender_Pool003,,The Golden Hen
@@ -339,6 +516,26 @@ OccupationBuilding_Perfumer_Pool007,,Shady Scents
 OccupationBuilding_Perfumer_Pool008,,Scent of Sin
 OccupationBuilding_Perfumer_Pool009,,Smell Without Regret
 OccupationBuilding_Perfumer_Pool010,,Perfect Perfumes
+OccupationBuilding_Perfumer_Pool011,,Lingering Scent
+OccupationBuilding_Perfumer_Pool012,,"Small Bottles, Strong Essence"
+OccupationBuilding_Perfumer_Pool013,,Petals for Profit
+OccupationBuilding_Perfumer_Pool014,,Masked Musk
+OccupationBuilding_Perfumer_Pool015,,Odorless Regrets
+OccupationBuilding_Perfumer_Pool016,,The Virgin's Oils
+OccupationBuilding_Perfumer_Pool017,,Stringent Pomace of Fortune
+OccupationBuilding_Perfumer_Pool018,,Fragrance of the Concubine
+OccupationBuilding_Perfumer_Pool019,,Shameless Nose
+OccupationBuilding_Perfumer_Pool020,,Rub It in
+OccupationBuilding_Perfumer_Pool021,,Lasting Impressions
+OccupationBuilding_Perfumer_Pool022,,Something in the Air
+OccupationBuilding_Perfumer_Pool023,,Overpowering Bouquet
+OccupationBuilding_Perfumer_Pool024,,Quintessential Oils
+OccupationBuilding_Perfumer_Pool025,,Covers It up Nicely
+OccupationBuilding_Perfumer_Pool026,,Sniffly Maid
+OccupationBuilding_Perfumer_Pool027,,Fragrance of Youth
+OccupationBuilding_Perfumer_Pool028,,Sweet Pomace of the Maiden
+OccupationBuilding_Perfumer_Pool029,,"Fruity, Spicy, Floral, Moral"
+OccupationBuilding_Perfumer_Pool030,,Flirtatious Smells
 OccupationBuilding_Robber_Pool001,,Dark Fortress
 OccupationBuilding_Robber_Pool002,,The Black Fee
 OccupationBuilding_Robber_Pool003,,Robbers' Den
@@ -349,6 +546,26 @@ OccupationBuilding_Robber_Pool007,,The Dark Passage
 OccupationBuilding_Robber_Pool008,,The Highwaymen's Roost
 OccupationBuilding_Robber_Pool009,,The Silver Toll
 OccupationBuilding_Robber_Pool010,,The Extortion Gate
+OccupationBuilding_Robber_Pool011,,Toll of Blood
+OccupationBuilding_Robber_Pool012,,Shadow Keep
+OccupationBuilding_Robber_Pool013,,Fortified Ruins
+OccupationBuilding_Robber_Pool014,,Crime Pays
+OccupationBuilding_Robber_Pool015,,Go Big or Go Home
+OccupationBuilding_Robber_Pool016,,Rite of Passage
+OccupationBuilding_Robber_Pool017,,Pay Your Dues
+OccupationBuilding_Robber_Pool018,,Honest Protection Fees
+OccupationBuilding_Robber_Pool019,,Bane of the Guards
+OccupationBuilding_Robber_Pool020,,Who Watches the Watchmen
+OccupationBuilding_Robber_Pool021,,The Hood
+OccupationBuilding_Robber_Pool022,,Renegade Crusaders
+OccupationBuilding_Robber_Pool023,,Tools of Siege
+OccupationBuilding_Robber_Pool024,,Money Can Buy Happiness
+OccupationBuilding_Robber_Pool025,,Respect by Force
+OccupationBuilding_Robber_Pool026,,Masters of Ambush
+OccupationBuilding_Robber_Pool027,,Patrons of the Axe
+OccupationBuilding_Robber_Pool028,,Pride in Prejudice
+OccupationBuilding_Robber_Pool029,,Stolen Banner
+OccupationBuilding_Robber_Pool030,,Brave Companions
 OccupationBuilding_Smithy_Pool001,,Heavy Hammer
 OccupationBuilding_Smithy_Pool002,,The Farrier
 OccupationBuilding_Smithy_Pool003,,Hot Embers
@@ -361,6 +578,24 @@ OccupationBuilding_Smithy_Pool009,,Nails Here!
 OccupationBuilding_Smithy_Pool010,,Iron Work
 OccupationBuilding_Smithy_Pool011,,Rusty & Heavy
 OccupationBuilding_Smithy_Pool012,,The Silver Lining
+OccupationBuilding_Smithy_Pool013,,Ringing Anvils
+OccupationBuilding_Smithy_Pool014,,Unbreakable Blades
+OccupationBuilding_Smithy_Pool015,,Sparks of Steel
+OccupationBuilding_Smithy_Pool016,,Get Hammered
+OccupationBuilding_Smithy_Pool017,,Untempered Anger
+OccupationBuilding_Smithy_Pool018,,Iron Will
+OccupationBuilding_Smithy_Pool019,,Nailed It
+OccupationBuilding_Smithy_Pool020,,We Strike It Hard
+OccupationBuilding_Smithy_Pool021,,"Hot Coals, Cold Hearts"
+OccupationBuilding_Smithy_Pool022,,"Heavy Arm, Light Conscience"
+OccupationBuilding_Smithy_Pool023,,Forging Your Fate
+OccupationBuilding_Smithy_Pool024,,Don't Forget the Horseshoes
+OccupationBuilding_Smithy_Pool025,,Metal Heads
+OccupationBuilding_Smithy_Pool026,,We Bend It Back in Shape
+OccupationBuilding_Smithy_Pool027,,Whitesmiths
+OccupationBuilding_Smithy_Pool028,,Strong Arms
+OccupationBuilding_Smithy_Pool029,,Tools for Fools
+OccupationBuilding_Smithy_Pool030,,Questionable Alloys
 OccupationBuilding_StoneMason_Pool001,,Stone by Stone
 OccupationBuilding_StoneMason_Pool002,,Could Collapse
 OccupationBuilding_StoneMason_Pool003,,First Attempt
@@ -371,6 +606,26 @@ OccupationBuilding_StoneMason_Pool007,,Ornate Relief
 OccupationBuilding_StoneMason_Pool008,,No Experiments
 OccupationBuilding_StoneMason_Pool009,,Slate & Ebony
 OccupationBuilding_StoneMason_Pool010,,Ready To Move In!
+OccupationBuilding_StoneMason_Pool011,,Solid Foundations
+OccupationBuilding_StoneMason_Pool012,,Mighty Mortar
+OccupationBuilding_StoneMason_Pool013,,Square Compass
+OccupationBuilding_StoneMason_Pool014,,Leaning Tower
+OccupationBuilding_StoneMason_Pool015,,Heavy Lifting
+OccupationBuilding_StoneMason_Pool016,,Corner Stones
+OccupationBuilding_StoneMason_Pool017,,As Solid as Rock
+OccupationBuilding_StoneMason_Pool018,,Chisel of Fortune
+OccupationBuilding_StoneMason_Pool019,,Built to Last
+OccupationBuilding_StoneMason_Pool020,,Lifetime Warrantee
+OccupationBuilding_StoneMason_Pool021,,Crumble Pie
+OccupationBuilding_StoneMason_Pool022,,Bricked in
+OccupationBuilding_StoneMason_Pool023,,Don't Throw the First Stone
+OccupationBuilding_StoneMason_Pool024,,Getting Stoned Hurts
+OccupationBuilding_StoneMason_Pool025,,Master's Block of Disaster
+OccupationBuilding_StoneMason_Pool026,,Cobble Trouble
+OccupationBuilding_StoneMason_Pool027,,Sticks and Stones
+OccupationBuilding_StoneMason_Pool028,,No Stone Left Unturned
+OccupationBuilding_StoneMason_Pool029,,Fabulous Arches
+OccupationBuilding_StoneMason_Pool030,,Archibald's Secret Mortar
 OccupationBuilding_Tailor_Pool001,,The Golden Sash 
 OccupationBuilding_Tailor_Pool002,,The Nimble Needle
 OccupationBuilding_Tailor_Pool003,,The Outfitter
@@ -381,6 +636,26 @@ OccupationBuilding_Tailor_Pool007,,Leather & Linen
 OccupationBuilding_Tailor_Pool008,,The Brocade Cloak
 OccupationBuilding_Tailor_Pool009,,Bags'n'Socks
 OccupationBuilding_Tailor_Pool010,,The Brave Little Tailor
+OccupationBuilding_Tailor_Pool011,,Garments of Judgement
+OccupationBuilding_Tailor_Pool012,,Mending Broken Hearts
+OccupationBuilding_Tailor_Pool013,,Perfect Fit
+OccupationBuilding_Tailor_Pool014,,Bursting at the Seams
+OccupationBuilding_Tailor_Pool015,,A Measure of Merit
+OccupationBuilding_Tailor_Pool016,,"Soft Fabrics, Hard Stitches"
+OccupationBuilding_Tailor_Pool017,,Hidden Pockets
+OccupationBuilding_Tailor_Pool018,,Robes of Statute
+OccupationBuilding_Tailor_Pool019,,Fate's Golden Thread
+OccupationBuilding_Tailor_Pool020,,Cloth of Fortitude
+OccupationBuilding_Tailor_Pool021,,Needless needles
+OccupationBuilding_Tailor_Pool022,,Uncomfortable Undergarments
+OccupationBuilding_Tailor_Pool023,,We Help You Fake It Till You Make It
+OccupationBuilding_Tailor_Pool024,,"Tailors Have Furs, Not Tails"
+OccupationBuilding_Tailor_Pool025,,The Tailor's Tale
+OccupationBuilding_Tailor_Pool026,,Scratchy Pants
+OccupationBuilding_Tailor_Pool027,,Breeches That Slide Right off
+OccupationBuilding_Tailor_Pool028,,The Wet Sock
+OccupationBuilding_Tailor_Pool029,,Indecent Exposure
+OccupationBuilding_Tailor_Pool030,,Measure of Character
 OccupationBuilding_Thief_Pool001,,The One-Armed Bandit
 OccupationBuilding_Thief_Pool002,,The Empty Purse
 OccupationBuilding_Thief_Pool003,,The Lost Wallet
@@ -391,6 +666,26 @@ OccupationBuilding_Thief_Pool007,,Town Guard's Friend
 OccupationBuilding_Thief_Pool008,,Lilias Pastia
 OccupationBuilding_Thief_Pool009,,Scoundrels' Meet
 OccupationBuilding_Thief_Pool010,,The Bloody Dagger
+OccupationBuilding_Thief_Pool011,,"Mi Casa, Su Casa"
+OccupationBuilding_Thief_Pool012,,There Are No Secrets
+OccupationBuilding_Thief_Pool013,,Quiet Fortune
+OccupationBuilding_Thief_Pool014,,Honor among Thieves
+OccupationBuilding_Thief_Pool015,,Missing Coins and Misplaced Valuables
+OccupationBuilding_Thief_Pool016,,The Skeleton Key
+OccupationBuilding_Thief_Pool017,,Open Door Policy
+OccupationBuilding_Thief_Pool018,,Always There for You
+OccupationBuilding_Thief_Pool019,,We Watch You Sleep
+OccupationBuilding_Thief_Pool020,,Robbing You Gently
+OccupationBuilding_Thief_Pool021,,Soft Touch Guaranteed
+OccupationBuilding_Thief_Pool022,,We Like to Hear What You Have to Say
+OccupationBuilding_Thief_Pool023,,Cellar Full of Borrowed Goods
+OccupationBuilding_Thief_Pool024,,Lift Job
+OccupationBuilding_Thief_Pool025,,We Leave You Feeling Lighter
+OccupationBuilding_Thief_Pool026,,Need Help Digging out Hidden Treasures?
+OccupationBuilding_Thief_Pool027,,Best Spies Money Can Buy
+OccupationBuilding_Thief_Pool028,,It's Good to Feel Unseen and Unheard
+OccupationBuilding_Thief_Pool029,,Whispers of Fortune
+OccupationBuilding_Thief_Pool030,,Friends with Benefits
 OccupationBuilding_Trader_Pool001,,The Well-Stocked Trader
 OccupationBuilding_Trader_Pool002,,Overseas Dispatch
 OccupationBuilding_Trader_Pool003,,The Large Cart
@@ -416,6 +711,21 @@ PersonalBuilding_BeeHives_Pool012,,We Are Many
 PersonalBuilding_BeeHives_Pool013,,Workers' Union (All Female)
 PersonalBuilding_BeeHives_Pool014,,Long Live the Fertile One
 PersonalBuilding_BeeHives_Pool015,,Stingholders' Assembly
+PersonalBuilding_BeeHives_Pool016,,The Queen's Share
+PersonalBuilding_BeeHives_Pool017,,A Real Sting Job
+PersonalBuilding_BeeHives_Pool018,,Killer Ambitions
+PersonalBuilding_BeeHives_Pool019,,Buzz off!
+PersonalBuilding_BeeHives_Pool020,,Poison Tastes Like Honey
+PersonalBuilding_BeeHives_Pool021,,What a Drone
+PersonalBuilding_BeeHives_Pool022,,The Truth Stings
+PersonalBuilding_BeeHives_Pool023,,Seasonal Blessings
+PersonalBuilding_BeeHives_Pool024,,Sticky Hexagons
+PersonalBuilding_BeeHives_Pool025,,Beeswax!
+PersonalBuilding_BeeHives_Pool026,,Good Investments Buzz by So Fast
+PersonalBuilding_BeeHives_Pool027,,Swarm of Fortune
+PersonalBuilding_BeeHives_Pool028,,Dangerous Harvests
+PersonalBuilding_BeeHives_Pool029,,The Realm's Delight
+PersonalBuilding_BeeHives_Pool030,,Wasps Shall Be Killed
 PersonalBuilding_Shrine_Pool001,,The Devout Corner
 PersonalBuilding_Shrine_Pool002,,The “Just in Case” Shrine
 PersonalBuilding_Shrine_Pool003,,Saint Mercator the Well-Margined
@@ -426,6 +736,26 @@ PersonalBuilding_Shrine_Pool007,,Private Dealings with the Divine
 PersonalBuilding_Shrine_Pool008,,The Saint of Convenient Outcomes
 PersonalBuilding_Shrine_Pool009,,The Altar of Selective Repentance
 PersonalBuilding_Shrine_Pool010,,Candlelit Sanctum
+PersonalBuilding_Shrine_Pool011,,Spot for Convenient Miracles
+PersonalBuilding_Shrine_Pool012,,Altar of Acceptable Sins
+PersonalBuilding_Shrine_Pool013,,"Light a Candle, Close a Deal"
+PersonalBuilding_Shrine_Pool014,,Saint Weather of the Layered Garment
+PersonalBuilding_Shrine_Pool015,,Place Your Offerings Here
+PersonalBuilding_Shrine_Pool016,,A Little Something for The Saints
+PersonalBuilding_Shrine_Pool017,,"God Giveth, Man Taketh"
+PersonalBuilding_Shrine_Pool018,,Quiet Bargain with the Heavens
+PersonalBuilding_Shrine_Pool019,,Saint Expedient the Practical but Impatient
+PersonalBuilding_Shrine_Pool020,,Devout Investments
+PersonalBuilding_Shrine_Pool021,,Altar of Modest Expectations
+PersonalBuilding_Shrine_Pool022,,Shrine of Better Outcomes
+PersonalBuilding_Shrine_Pool023,,Saint Cornelius of Sour Wine and Lame Poetry
+PersonalBuilding_Shrine_Pool024,,Site of Prayers for the Forefathers' Souls
+PersonalBuilding_Shrine_Pool025,,Private Audience with the Divine
+PersonalBuilding_Shrine_Pool026,,Shrine of the Last Resort
+PersonalBuilding_Shrine_Pool027,,Altar of Plausible Deniability
+PersonalBuilding_Shrine_Pool028,,Saint Mentatio of Predestination and Procrastination
+PersonalBuilding_Shrine_Pool029,,Saint Bernard of Timely Intervention
+PersonalBuilding_Shrine_Pool030,,Saint Calculus of Fruitful Business Dealings
 PersonalBuilding_Statue_Pool001,,The One Who Definitely Deserved a Statue
 PersonalBuilding_Statue_Pool002,,The Eternal Taxpayer
 PersonalBuilding_Statue_Pool003,,The Master of Coin
@@ -441,6 +771,21 @@ PersonalBuilding_Statue_Pool012,,Commissioned by Popular Demand (Unverified)
 PersonalBuilding_Statue_Pool013,,The Generous Soul (According to Himself)
 PersonalBuilding_Statue_Pool014,,The Self-Made Hero
 PersonalBuilding_Statue_Pool015,,Our Esteemed Neighbor
+PersonalBuilding_Statue_Pool016,,The Most Civil of Servants
+PersonalBuilding_Statue_Pool017,,The Most Worthy of Praise and Cheese
+PersonalBuilding_Statue_Pool018,,The One Who Always Helps (Himself)
+PersonalBuilding_Statue_Pool019,,The First Among Equals
+PersonalBuilding_Statue_Pool020,,The Anonymous Benefactor
+PersonalBuilding_Statue_Pool021,,The Statue of Quiet Influence
+PersonalBuilding_Statue_Pool022,,The Citizen of Unquestionable Merit (Don't Ask)
+PersonalBuilding_Statue_Pool023,,Self-Declared Pillar of the Community
+PersonalBuilding_Statue_Pool024,,This Could Have Been a Stone Tablet
+PersonalBuilding_Statue_Pool025,,The Slightly but Surely More Equal
+PersonalBuilding_Statue_Pool026,,The Citizen of Remarkable Timing
+PersonalBuilding_Statue_Pool027,,The Noblest of Burghers
+PersonalBuilding_Statue_Pool028,,The One and Only
+PersonalBuilding_Statue_Pool029,,Self-Commissioned in Gratitude
+PersonalBuilding_Statue_Pool030,,Proof of Payment
 PersonalBuilding_StorageShed_Pool001,,The Strategic Hoard
 PersonalBuilding_StorageShed_Pool002,,The “I Might Need This” House
 PersonalBuilding_StorageShed_Pool003,,The Necessary Excess
@@ -451,6 +796,26 @@ PersonalBuilding_StorageShed_Pool007,,Profit Pending
 PersonalBuilding_StorageShed_Pool008,,Stored Advantage
 PersonalBuilding_StorageShed_Pool009,,Just in Case
 PersonalBuilding_StorageShed_Pool010,,Absolutely Needed
+PersonalBuilding_StorageShed_Pool011,,For the Hoard!
+PersonalBuilding_StorageShed_Pool012,,Shedding Profit
+PersonalBuilding_StorageShed_Pool013,,From Cache to Cash
+PersonalBuilding_StorageShed_Pool014,,Cutting the Middleman
+PersonalBuilding_StorageShed_Pool015,,Mighty Speculation
+PersonalBuilding_StorageShed_Pool016,,Less Is Not More
+PersonalBuilding_StorageShed_Pool017,,Shed of Deferred Profit
+PersonalBuilding_StorageShed_Pool018,,Paint It Red
+PersonalBuilding_StorageShed_Pool019,,Strategic Surplus
+PersonalBuilding_StorageShed_Pool020,,Whatever Didn't Fit under the Bed
+PersonalBuilding_StorageShed_Pool021,,Holding out
+PersonalBuilding_StorageShed_Pool022,,For Rainy Days
+PersonalBuilding_StorageShed_Pool023,,A Real Trading Hub
+PersonalBuilding_StorageShed_Pool024,,Doesn't Hurt to Be Prepared
+PersonalBuilding_StorageShed_Pool025,,One Day I Will Make It Big
+PersonalBuilding_StorageShed_Pool026,,Piles and Piles
+PersonalBuilding_StorageShed_Pool027,,I Am the Economy!
+PersonalBuilding_StorageShed_Pool028,,Boxes and Crates
+PersonalBuilding_StorageShed_Pool029,,Feeling Boxed in
+PersonalBuilding_StorageShed_Pool030,,Creating Demand
 PublicBuilding_Blackmarket_Pool001,,TBD
 PublicBuilding_Blackmarket_Pool002,,TBD
 PublicBuilding_Blackmarket_Pool003,,TBD
@@ -461,6 +826,19 @@ PublicBuilding_Blackmarket_Pool007,,TBD
 PublicBuilding_Blackmarket_Pool008,,TBD
 PublicBuilding_Blackmarket_Pool009,,TBD
 PublicBuilding_Blackmarket_Pool010,,TBD
+PublicBuilding_CannonTower_Pool001,,The Argument Settler
+PublicBuilding_CannonTower_Pool002,,Diplomatic Tower
+PublicBuilding_CannonTower_Pool003,,The Roof Inspector
+PublicBuilding_CannonTower_Pool004,,The Last Word
+PublicBuilding_CannonTower_Pool005,,The Long-Distance Complaint
+PublicBuilding_CannonTower_Pool006,,The Window Maker
+PublicBuilding_CannonTower_Pool007,,The Renovator
+PublicBuilding_CannonTower_Pool008,,The Sleeping Giant
+PublicBuilding_CannonTower_Pool009,,Old Agnes
+PublicBuilding_CannonTower_Pool010,,Tower No. 4
+PublicBuilding_CannonTower_Pool011,,Orthan's Tower
+PublicBuilding_CannonTower_Pool012,,Ramazin's Tower
+PublicBuilding_CannonTower_Pool013,,Tower of Zott
 PublicBuilding_Fountain_Pool001,,Mayor's Generosity
 PublicBuilding_Fountain_Pool002,,Civic Refresher
 PublicBuilding_Fountain_Pool003,,Moisture for the Masses
@@ -564,19 +942,6 @@ PublicBuilding_Well_Pool010,,Hydration Infrastructure (Manual)
 PublicBuilding_Well_Pool011,,Bring Your Own Bucket
 PublicBuilding_Well_Pool012,,The Hole Stares Back
 PublicBuilding_Well_Pool013,,The Thirst Abyss
-PublicBuilding_CannonTower_Pool001,,The Argument Settler
-PublicBuilding_CannonTower_Pool002,,Diplomatic Tower
-PublicBuilding_CannonTower_Pool003,,The Roof Inspector
-PublicBuilding_CannonTower_Pool004,,The Last Word
-PublicBuilding_CannonTower_Pool005,,The Long-Distance Complaint
-PublicBuilding_CannonTower_Pool006,,The Window Maker
-PublicBuilding_CannonTower_Pool007,,The Renovator
-PublicBuilding_CannonTower_Pool008,,The Sleeping Giant
-PublicBuilding_CannonTower_Pool009,,Old Agnes
-PublicBuilding_CannonTower_Pool010,,Tower No. 4
-PublicBuilding_CannonTower_Pool011,,Orthan's Tower
-PublicBuilding_CannonTower_Pool012,,Ramazin's Tower
-PublicBuilding_CannonTower_Pool013,,Tower of Zott
 PublicBuilding_WorkersAccommodation_Pool001,,Workers' Rest
 PublicBuilding_WorkersAccommodation_Pool002,,Cold Storeroom
 PublicBuilding_WorkersAccommodation_Pool003,,Homestead
@@ -587,16 +952,26 @@ PublicBuilding_WorkersAccommodation_Pool007,,Serfs' Home
 PublicBuilding_WorkersAccommodation_Pool008,,End of the Day
 PublicBuilding_WorkersAccommodation_Pool009,,Windy Hut
 PublicBuilding_WorkersAccommodation_Pool010,,Cold Cottage
-PublicBuilding_WorkersAccommodation_Pool011,,TBD
-PublicBuilding_WorkersAccommodation_Pool012,,TBD
-PublicBuilding_WorkersAccommodation_Pool013,,TBD
-PublicBuilding_WorkersAccommodation_Pool014,,TBD
-PublicBuilding_WorkersAccommodation_Pool015,,TBD
-PublicBuilding_WorkersAccommodation_Pool016,,TBD
-PublicBuilding_WorkersAccommodation_Pool017,,TBD
-PublicBuilding_WorkersAccommodation_Pool018,,TBD
-PublicBuilding_WorkersAccommodation_Pool019,,TBD
-PublicBuilding_WorkersAccommodation_Pool020,,TBD
+PublicBuilding_WorkersAccommodation_Pool011,,Never a Quiet Moment
+PublicBuilding_WorkersAccommodation_Pool012,,Outside Working Hours
+PublicBuilding_WorkersAccommodation_Pool013,,Rest after the Day's Toils
+PublicBuilding_WorkersAccommodation_Pool014,,A Place to Lie Down
+PublicBuilding_WorkersAccommodation_Pool015,,Fits a Bed
+PublicBuilding_WorkersAccommodation_Pool016,,A Roof and Little Else
+PublicBuilding_WorkersAccommodation_Pool017,,Modest Shelter
+PublicBuilding_WorkersAccommodation_Pool018,,Rest for the Wicked
+PublicBuilding_WorkersAccommodation_Pool019,,Cheap Crib
+PublicBuilding_WorkersAccommodation_Pool020,,Rotten Floorboards
+PublicBuilding_WorkersAccommodation_Pool021,,Even Rats Feel at Home
+PublicBuilding_WorkersAccommodation_Pool022,,"In or Out, Close the Door"
+PublicBuilding_WorkersAccommodation_Pool023,,"If It Had Windows, They Would Stay Open"
+PublicBuilding_WorkersAccommodation_Pool024,,A Place to Laugh and Cry
+PublicBuilding_WorkersAccommodation_Pool025,,Community Housing
+PublicBuilding_WorkersAccommodation_Pool026,,Your Taxes Paid for This
+PublicBuilding_WorkersAccommodation_Pool027,,Abode for the Unassuming
+PublicBuilding_WorkersAccommodation_Pool028,,Those Who Can Lean Can Clean
+PublicBuilding_WorkersAccommodation_Pool029,,Attic Full of Bird Nests
+PublicBuilding_WorkersAccommodation_Pool030,,Squeaky Floorboards
 Residence_House_Pool001,,House and Court
 Residence_House_Pool002,,Evening Peace
 Residence_House_Pool003,,Solid Walls
@@ -608,15 +983,25 @@ Residence_House_Pool008,,Bourgeois Homestead
 Residence_House_Pool009,,Comfortably Habitable
 Residence_House_Pool010,,Warm Winters
 Residence_House_Pool011,,Count the Bricks
-Residence_House_Pool012,,TBD
-Residence_House_Pool013,,TBD
-Residence_House_Pool014,,TBD
-Residence_House_Pool015,,TBD
-Residence_House_Pool016,,TBD
-Residence_House_Pool017,,TBD
-Residence_House_Pool018,,TBD
-Residence_House_Pool019,,TBD
-Residence_House_Pool020,,TBD
+Residence_House_Pool012,,No Place Like Home
+Residence_House_Pool013,,"Home, Sweet Home"
+Residence_House_Pool014,,A Veritable Burgher's Nest
+Residence_House_Pool015,,"Warm Hearth, Cold Heart"
+Residence_House_Pool016,,House of the Rising Son
+Residence_House_Pool017,,House of Counted Blessings
+Residence_House_Pool018,,Respectable Abode
+Residence_House_Pool019,,Not Worth the Inheritance Tax
+Residence_House_Pool020,,Home Is Where the Heart Is
+Residence_House_Pool021,,Voices in the Walls
+Residence_House_Pool022,,Roof Only Leaks in Autumn
+Residence_House_Pool023,,Can't Afford Hired Help
+Residence_House_Pool024,,Stepping on Many Toes
+Residence_House_Pool025,,"Eat, Pray, Pay Your Taxes"
+Residence_House_Pool026,,Raised by Generations
+Residence_House_Pool027,,Married with Children
+Residence_House_Pool028,,"Squeaky Door, Squeaky Floor"
+Residence_House_Pool029,,Inner Peace
+Residence_House_Pool030,,Wish I Had a Villa
 Residence_Villa_Pool001,,Money is Good!
 Residence_Villa_Pool002,,Riches? Yes!
 Residence_Villa_Pool003,,We're Doing Well!
@@ -627,3 +1012,23 @@ Residence_Villa_Pool007,,Hill of Decadence
 Residence_Villa_Pool008,,Large Family
 Residence_Villa_Pool009,,Villa Abode
 Residence_Villa_Pool010,,Rosy Home
+Residence_Villa_Pool011,,Respectable Dowry
+Residence_Villa_Pool012,,Merely a House of Generous Proportions
+Residence_Villa_Pool013,,A Labyrinth to Lose Oneself in
+Residence_Villa_Pool014,,Enough to Keep Friends Close and Enemies Closer
+Residence_Villa_Pool015,,The Estate
+Residence_Villa_Pool016,,Sit Back and Relax
+Residence_Villa_Pool017,,Unmanageable Maintenance Expenses
+Residence_Villa_Pool018,,Impossible to Clean
+Residence_Villa_Pool019,,Villainous Villa
+Residence_Villa_Pool020,,"Large Rooms, Larger Ambitions"
+Residence_Villa_Pool021,,From Rags to Riches
+Residence_Villa_Pool022,,Villa of Unapologetic Means
+Residence_Villa_Pool023,,A Testament of Status and Fortune
+Residence_Villa_Pool024,,The Envy of the City
+Residence_Villa_Pool025,,Ostentatious Flirtations with the Goddess Fortuna
+Residence_Villa_Pool026,,Fate Smiles on Us at Last
+Residence_Villa_Pool027,,Fixing the Roof Costs a Fortune
+Residence_Villa_Pool028,,Comfort above All
+Residence_Villa_Pool029,,Finally Sleeping in Peace
+Residence_Villa_Pool030,,Everything to Lose

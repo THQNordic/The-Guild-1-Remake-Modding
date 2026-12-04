@@ -44,7 +44,7 @@ AdoptChild_Older_Description,,"Are your children ungrateful, useless, or showing
 AdoptChild_Older_DisplayName,,Adopt an Older Child
 AdoptChild_Young_Description,,"Give a young child a home and watch them grow into the family. You will have plenty of time to care for them, teach them, and gently steer them toward becoming exactly the sort of heir you had in mind."
 AdoptChild_Young_DisplayName,,Adopt a Young Child
-ApplyForNextTitle_Description,,Submit the necessary papers and have your {T_C}title{##} recognized by the city. Your {CHAR_WEA_C}wealth{##} and earned {I_NOBRIG_C}rights{##} determine which rank you may claim.
+ApplyForNextTitle_Description,,Submit the necessary papers and have your {T_C}title{##} recognized by the city. Your {CHAR_REN_C}renown{##} and earned {I_NOBRIG_C}rights{##} determine which rank you may claim.
 ApplyForNextTitle_DisplayName,,Claim Your Next Title
 ApplyForNextTitle_Requirements_Header,,Title Costs and Requirements
 ApplyForOffice_Button_Apply,,Apply for position
@@ -67,7 +67,7 @@ ApplyForOffice_Family_ChurchAuthority_TaxCollector_DisplayName,,Nominate for Tax
 ApplyForOffice_Family_Description,,"Have a member of your dynasty run for office. Their chances of winning depend on {S_RHE_C}rhetoric{##} and the appointers' {CHAR_STA_C}opinion{##} of them, but a relative in office can open doors, turn a blind eye, and ensure that certain family interests are never overlooked."
 ApplyForOffice_Family_Informants_CouncilInformer_DisplayName,,Nominate for Council Informer
 ApplyForOffice_Family_Informants_Informer_DisplayName,,Nominate for Informer
-ApplyForOffice_Family_Informants_SpyA_DisplayName,,Nominate for Spy — Seat A
+ApplyForOffice_Family_Informants_SpyA_DisplayName,,Nominate for Spy
 ApplyForOffice_Family_Informants_SpyB_DisplayName,,Nominate for Spy — Seat B
 ApplyForOffice_Family_StateAuthority_Archbishop_DisplayName,,Nominate for Archbishop
 ApplyForOffice_Family_StateAuthority_Colonel_DisplayName,,Nominate for Colonel
@@ -77,7 +77,7 @@ ApplyForOffice_Family_StateAuthority_PrivyCouncilor_DisplayName,,Nominate for Pr
 ApplyForOffice_Family_StateAuthority_Steward_DisplayName,,Nominate for Steward
 ApplyForOffice_Family_TownBailiffs_FencingMaster_DisplayName,,Nominate for Fencing Master
 ApplyForOffice_Family_TownBailiffs_Guardsman_DisplayName,,Nominate for Guardsman
-ApplyForOffice_Family_TownBailiffs_NightWatchmanA_DisplayName,,Nominate for Night Watchman — Seat A
+ApplyForOffice_Family_TownBailiffs_NightWatchmanA_DisplayName,,Nominate for Night Watchman
 ApplyForOffice_Family_TownBailiffs_NightWatchmanB_DisplayName,,Nominate for Night Watchman — Seat B
 ApplyForOffice_Family_TownCouncil_BuildingMaster_DisplayName,,Nominate for Building Master
 ApplyForOffice_Family_TownCouncil_CustomsMaster_DisplayName,,Nominate for Customs Master
@@ -87,11 +87,11 @@ ApplyForOffice_Family_TownCouncil_Mayor_DisplayName,,Nominate for Mayor
 ApplyForOffice_Family_TownCouncil_Treasurer_DisplayName,,Nominate for Treasurer
 ApplyForOffice_Family_TownServants_CouncilAssistant_DisplayName,,Nominate for Council Assistant
 ApplyForOffice_Family_TownServants_TownClerk_DisplayName,,Nominate for Town Clerk
-ApplyForOffice_Family_TownServants_TownServantA_DisplayName,,Nominate for Town Servant — Seat A
+ApplyForOffice_Family_TownServants_TownServantA_DisplayName,,Nominate for Town Servant
 ApplyForOffice_Family_TownServants_TownServantB_DisplayName,,Nominate for Town Servant — Seat B
 ApplyForOffice_Informants_CouncilInformer_DisplayName,,Run for Council Informer
 ApplyForOffice_Informants_Informer_DisplayName,,Run for Informer
-ApplyForOffice_Informants_SpyA_DisplayName,,Run for Spy — Seat A
+ApplyForOffice_Informants_SpyA_DisplayName,,Run for Spy
 ApplyForOffice_Informants_SpyB_DisplayName,,Run for Spy — Seat B
 ApplyForOffice_RevokeApplication_Description,,Are you sure you want to withdraw your application for office?
 ApplyForOffice_RevokeApplication_DisplayName,,Withdraw Application
@@ -103,7 +103,7 @@ ApplyForOffice_StateAuthority_PrivyCouncilor_DisplayName,,Run for Privy Councilo
 ApplyForOffice_StateAuthority_Steward_DisplayName,,Run for Steward
 ApplyForOffice_TownBailiffs_FencingMaster_DisplayName,,Run for Fencing Master
 ApplyForOffice_TownBailiffs_Guardsman_DisplayName,,Run for Guardsman
-ApplyForOffice_TownBailiffs_NightWatchmanA_DisplayName,,Run for Night Watchman — Seat A
+ApplyForOffice_TownBailiffs_NightWatchmanA_DisplayName,,Run for Night Watchman
 ApplyForOffice_TownBailiffs_NightWatchmanB_DisplayName,,Run for Night Watchman — Seat B
 ApplyForOffice_TownCouncil_BuildingMaster_DisplayName,,Run for Building Master
 ApplyForOffice_TownCouncil_CustomsMaster_DisplayName,,Run for Customs Master
@@ -113,7 +113,7 @@ ApplyForOffice_TownCouncil_Mayor_DisplayName,,Run for Mayor
 ApplyForOffice_TownCouncil_Treasurer_DisplayName,,Run for Treasurer
 ApplyForOffice_TownServants_CouncilAssistant_DisplayName,,Run for Council Assistant
 ApplyForOffice_TownServants_TownClerk_DisplayName,,Run for Town Clerk
-ApplyForOffice_TownServants_TownServantA_DisplayName,,Run for Town Servant — Seat A
+ApplyForOffice_TownServants_TownServantA_DisplayName,,Run for Town Servant
 ApplyForOffice_TownServants_TownServantB_DisplayName,,Run for Town Servant — Seat B
 Ascension_A_01_Description,,Test your {S_COM_C}martial{##} skill in the service of a noble. You must complete two quests before you are granted {I_NOBRIG_C}Nobility Rights{##}.
 Ascension_A_01_DisplayName,,Serve as Squire (1/2)
@@ -123,7 +123,7 @@ Ascension_B_01_Description,,Test your {S_RHE_C}rhetoric{##} skill in the service
 Ascension_B_01_DisplayName,,Serve as Cupbearer (1/3)
 Ascension_B_02_Description,,"Court service requires time to build trust, prove discretion, and demonstrate you're worthy of elevation. There are two more tasks to go before the sweet {I_NOBRIG_C}Nobility Rights{##}."
 Ascension_B_02_DisplayName,,Serve as Cupbearer (2/3)
-Ascension_B_03_Description,,"You may finally request {I_NOBRIG_C}Nobility Rights{##}, then you can formally apply for a {T_NOB_C}noble title{##}, provided you have all that {CHAR_WEA_C}wealth{##}."
+Ascension_B_03_Description,,"You may finally request {I_NOBRIG_C}Nobility Rights{##}, then you can formally apply for a {T_NOB_C}noble title{##}, provided you have all that {CHAR_REN_C}renown{##}."
 Ascension_B_03_DisplayName,,Serve as Cupbearer (3/3)
 Ascension_C_01_Description,,"Buy your way in — no service, no sweat. {I_NOBRIG_C}Nobility Rights{##} are granted outright."
 Ascension_C_01_DisplayName,,Purchase Nobility Rights
@@ -168,6 +168,8 @@ BloodFeud_DisplayName,,TBD
 Bribe_Description,,"Slip them silver and hope they forget their principles. Some cost more than others, unless {S_STE_C}roguery{##} is part of your charm."
 Bribe_DisplayName,,Bribe
 Bribe_SelectBribeAmount,,Bribe Amount
+Bribe_Villa_Description,,"Rules and morals are important, of course. Someone has to follow them! But a person of your standing has better ways of getting things done. A generous offer should help others see things your way. After all, everyone has a price."
+Bribe_Villa_DisplayName,,Bribe Properly
 BuildingUpgrade_Description,,"Upgrade this building to unlock new actions, improvements, and additional opportunities."
 BuildingUpgrade_DisplayName,,Upgrade
 Burglary_Description,,{S_STE_C}Roguery{##}
@@ -178,6 +180,11 @@ BuyEvidence_Description,,"Information changes hands easily over ale. Pay up, and
 BuyEvidence_DisplayName,,Buy Evidence
 BuyIndulgence_Description,,Pay the church to lighten the weight of your {CR_CRI_C}sins{##}. Coin cleans the conscience faster than prayer.
 BuyIndulgence_DisplayName,,Buy Indulgence
+CallInGuildFavor_Description,,"You practically grew up in the Guild's halls. Asking for money here is less like visiting a lender and more like asking a well-off uncle for help. The Guild keeps a reserve for families that have stood close for generations, and yours may draw from it when needed. There is no interest, only a small fee. Just make sure you settle the favor before asking again."
+CallInGuildFavor_DisplyName,,Call in a Guild Favor
+CalmBees_Description,,Pacify the {ST_STR_BEEAGI_C}angry{##} worker bees with a tasty treat so they can focus their {ST_STR_BEEACT_C}attention{##} entirely on making honey.
+CalmBees_Description_extra1,,"The beehive must be repaired and in good condition, with honey and ethanol available in your storeroom."
+CalmBees_DisplayName,,Pacify the Bees
 ChangeFaith_Description,,TBD
 ChangeFaith_DisplayName,,TBD
 ChangeLaw_CurrentValue_Level_Label,,Current state
@@ -192,18 +199,21 @@ ChangeLaw_SelectValue_Number_Prompt,,Select state:
 CharacterAtPillory_Description,,Do your part in reinforcing civic order by throwing things at the pilloried.
 CharacterAtPillory_DisplayName,,Shame the Pilloried
 ClarifyHoney_Description,,"Warm the honey and pass it through a cloth, leaving wax, grit, and lesser things behind until only the purest sweetness remains."
+ClarifyHoney_Description_extra1,,You must have honey in your storeroom and enough free space to store the clarified honey.
 ClarifyHoney_DisplayName,,Clarify Honey
 CleanService_Description,,"Choose a quarter in need of attention and get your hands dirty. Clear away filth, patch up what has fallen into ruin, and leave the streets in better shape than you found them."
 CleanService_DisplayName,,Restore the Streets
 CleanUp_Description,,"Brush off the dust, tighten a hinge — a little care now spares costly repairs later."
 CleanUp_DisplayName,,Small Repairs
 CollectBeeswax_Description,,Gather the wax from your combs. Honey is not the only thing worth harvesting.
+CollectBeeswax_Description_extra1,,Your storeroom must have enough free space to store the collected beeswax.
 CollectBeeswax_DisplayName,,Collect Beeswax
 CollectContaminatedHoney_Description,,"The harvest is {A_COLCONHON_C}spoiled{##}, but the {I_CONHON_C}honey{##} may still have its uses. Harvest it anyway!"
 CollectContaminatedHoney_DisplayName,,Harvest Honey
 CollectMaxHoney_Description,,"The hive has had a fine season, and the comb is brimming with honey. Reap the reward!"
 CollectMaxHoney_DisplayName,,Harvest Honey
 CollectMinHoney_Description,,"The colony had a poor season, leaving only a modest amount of honey to gather. Harvest what you can, and mind the {ST_CHR_BEESTU_C}stings{##}!"
+CollectHoney_Description_extra1,,Your storeroom must have enough free space to store the collected honey and beeswax.
 CollectMinHoney_DisplayName,,Harvest Honey
 ContaminateBeehive_Description,,Taint the hive and leave its colony {ST_STR_BEESIC_C}sick{##} and struggling. Bee warned: the colony may {ST_CHR_BEESTU_C}fight back{##}.
 ContaminateBeehive_DisplayName,,Contaminate the Beehive
@@ -329,6 +339,7 @@ ExtractInformation_DisplayName,,TBD
 FalsifyCurrency_Description,,TBD
 FalsifyCurrency_DisplayName,,TBD
 FeedBees_Description,,Wake the {ST_STR_BEEHIB_C}sleepy{##} colony with a good meal and help them buzz back into {ST_STR_BEEACT_C}action{##}.
+FeedBees_Description_extra1,,You must have some honey in your storeroom to feed the bees.
 FeedBees_DisplayName,,Feed the Bees
 FindEvidenceFromWorld_Description,,Instruct your workers to discreetly listen in on patrons' conversations. You never know what they might overhear. Careful attention may uncover useful {CR_EVI_C}evidence{##}.
 FindEvidenceFromWorld_DisplayName,,Eavesdrop on Customers
@@ -473,8 +484,8 @@ LongDistanceTrade_Description,,TBD
 LongDistanceTrade_DisplayName,,TBD
 LowerDevastation_Description,,Authorize reconstruction to address damage and restore basic order.
 LowerDevastation_DisplayName,,Restore Infrastructure
-LowerUnrest_Description,,Intervene to contain unrest and restore public calm.
-LowerUnrest_DisplayName,,Quell Unrest
+LowerUnrest_Description,,The people are growing restless? Give them something to drink! Distribute free beer throughout the quarter. A mug in every hand leaves little room for pitchforks.
+LowerUnrest_DisplayName,,Distribute Free Beer
 MakeAConfession_Description,,TBD
 MakeAConfession_DisplayName,,TBD
 MakePeace_Description,,"Step in and force a little peace between two stubborn souls, raising their {CHAR_STA_C}opinion{##} of each other."
@@ -502,6 +513,8 @@ PastoralVisit_Description,,"A servant visits the home of a troubled soul, offeri
 PastoralVisit_DisplayName,,Give Absolution
 Patrol_Description,,TBD
 Patrol_DisplayName,,TBD
+PawnFamilySilver_Description,,Pawn the Family Silver
+PawnFamilySilver_DisplayName,,"Grandmother would be horrified to see her silver spoons in a pawnbroker's window, but hard times have little respect for sentiment. Leave behind some of the family silver, along with a little of its renown, in exchange for some much-needed coin. With any luck, you can bring the treasures home once the family accounts are back in order."
 PayOneTimeBonus_Description,,Give the workers a little extra. Let them think they've found something worth staying for.
 PayOneTimeBonus_DisplayName,,Pay One Time Bonus
 PestControl_Description,,"Fumes for insects, powders for rats, and something “special” for the stubborn ones.\nBest handled by workers skilled in {S_HAN_C}handicraft{##}."
@@ -556,11 +569,19 @@ ProtectCityCouncil_Description,,Send your {S_COM_C}toughest{##} guards to protec
 ProtectCityCouncil_DisplayName,,Guard the Town Hall
 PublicService_Description,,"A short civic duty — nothing grand. The better your {S_RHE_C}rhetoric{##}, the better the pay. And who knows — you might even make {CHAR_STA_C}friends{##} — or enemies — among the {O_CHA_TOWSER_C}Town Servants{##}."
 PublicService_DisplayName,,Sign Up for Public Service
+RedeemFamilySilver_Description,,"The family silver was pawned when money was tight, and it has been sitting in someone else’s hands ever since. You always meant to bring it back. Now you can. Pay what it takes to bring the family silver home and leave your children something more than stories about what used to be."
+RedeemFamilySilver_DisplayName,,Redeem the Family Silver
 RemoveFromOffice_Description,,Choose someone below you in your {O_CHA_C}chamber{##} and remove them from {O_TYP_CIVOFF_C}office{##}.
 RemoveFromOffice_Description_extra1,,The removal takes effect next {C_TRN_C}turn{##}.
 RemoveFromOffice_DisplayName,,Dismiss from Office
+RemoveOwnHeir_Description,,"An heir is chosen, not owed. If the one you favored no longer deserves the future you built, leave the place open and let the rest of the family prove who is worthy to stand first in line."
+RemoveOwnHeir_DisplayName,,Remove as Heir
 RenameAndBaptizeYourChild_Description,,"Every child deserves a name to carry through life, and perhaps you have a better one in mind. Choose a new name for your little one and have them baptized into the Christian faith. Your spouse may not appreciate the change, but surely Heaven won't mind!"
 RenameAndBaptizeYourChild_DisplayName,,Rename and Baptize Your Child
+RenameBuilding_Description,,Every establishment deserves a name worth remembering. Give this building a name of your choosing.
+RenameBuilding_DisplayName,,Rename Building
+RenameCart_Description,,Every hardworking creature deserves a name.
+RenameCart_DisplayName,,Rename Beast of Burden
 RentGrave_Description,,TBD
 RentGrave_DisplayName,,TBD
 Repair_Confirmation_Prompt,,Confirm repair for {value}?
@@ -622,8 +643,12 @@ SetInterest_Description,,TBD
 SetInterest_DisplayName,,TBD
 SetKidnapTreatment_Description,,TBD
 SetKidnapTreatment_DisplayName,,TBD
+SetMainResidence_Description,,Every family needs a home to call its own. Declare this house your main residence so your whole family can move in.
+SetMainResidence_DisplayName,,Set as Main Residence
 SetMoneyExchangeFees_Description,,TBD
 SetMoneyExchangeFees_DisplayName,,TBD
+SettleGuildFavor_Description,,"Favors are built on trust, and trust is worth preserving. Return the money, pay the small fee, and leave the matter settled before you need the Guild's help again."
+SettleGuildFavor_DisplayName,,Settle Your Debt to the Guild
 SewClothes_Description,,"Send your workers to someone's home to take their measurements and craft a personalized style. \n\nWith skilled {S_HAN_C}handicraft{##}, that touch of refinement can lift their {CHAR_STA_C}reputation{##} in the eyes of the town."
 SewClothes_DisplayName,,Refine Their Attire
 ShareInheritance_Description,,"A death in the family brings grief, an inheritance brings fortune, and fortune brings envious relatives. Share a portion of your inheritance with a family member to earn their gratitude and affection."
@@ -644,6 +669,12 @@ ShowSkills_Handicraft_Option,,Play an instrument
 ShowSkills_Handicraft_Option_extra1,,Tests {S_HAN_C}handicraft{##}
 ShowSkills_Rhetoric_Option,,Recite a poem
 ShowSkills_Rhetoric_Option_extra1,,Tests {S_RHE_C}rhetoric{##}
+ShowSkills_V2_Combat_DisplayName,,Perform Swordplay
+ShowSkills_V2_Handicraft_DisplayName,,Showcase Your Craftsmanship
+ShowSkills_V2_Rhetoric_DisplayName,,Entertain with Tales
+ShowSkills_V2_Combat_Description,,"Who says a sword is only good for fighting? Entertain the crowd with a display of {S_COM_C}martial prowess{##} through swift strikes, graceful movements and daring flourishes."
+ShowSkills_V2_Handicraft_Description,,"Show the crowd what a {S_HAN_C}skilled pair of hands{##} can accomplish. From intricate carvings to clever contraptions, a display of fine craftsmanship may earn you {CHAR_STA_C}admiration{##} and a few coins."
+ShowSkills_V2_Rhetoric_Description,,"Spin tales of heroic deeds, recite verses or share a scandalous story. With a little {S_RHE_C}eloquence{##}, you may leave the crowd laughing, cheering and reaching for their purses."
 SignUpForGuardService_Description,,"A dangerous guard duty, brief but {CHAR_ENE_C}demanding{##}.\nPay scales with {S_COM_C}martial{##} skill, and reducing {QUA_CRI_C}crime{##} may earn you {CHAR_STA_C}favor{##} among the {O_CHA_TOWBAI_C}Town Bailiffs{##}."
 SignUpForGuardService_DisplayName,,Sign Up for Guard Service
 SitAtRegularsTable_Description,,A seat among the regulars buys more than company — it buys the kind of information only ale can loosen. Stay long enough and someone will spill more than their drink.
@@ -654,7 +685,7 @@ SmearReputation_Description,,Love is a fragile thing. It would be a shame if som
 SmearReputation_DisplayName,,Sabotage Courtship
 Snitch_Description,,"Dirty clothes, strange noises, secret lovers — people-watch and share your “valuable findings” with the {O_CHA_INF_C}informants{##}. No proof is required.\n\nStrong {S_STE_C}roguery{##} increases the pay and may even uncover real {CR_EVI_C}evidence{##} of a crime.\n\nNot everyone appreciates being talked about, but {CHAR_STA_C}allies{##} in this chamber are useful."
 Snitch_DisplayName,,Report Rumors
-SnitchV2_Description,,"Dirty clothes, strange noises, secret lovers — people-watch and share your “valuable findings” with the {O_CHA_INF_C}informants{##}. No proof is required.\n\nStrong {S_NEG_C}negotiation{##} helps you get a better price for your gossip and may even turn up real {CR_EVI_C}evidence{##} of a crime.\n\nNot everyone appreciates being talked about, but {CHAR_STA_C}allies{##} in this chamber are useful."
+SnitchV2_Description,,"Dirty clothes, strange noises, secret lovers — people-watch and share your “valuable findings” with the {O_CHA_INF_C}informants{##}. No proof is required.\n\nStrong {S_NEG_C}negotiation{##} helps you get a better price for your gossip and may even turn up real {CR_EVI_C}evidence{##} of a crime, provided there is any to be found.\n\nNot everyone appreciates being talked about, but {CHAR_STA_C}allies{##} in this chamber are useful."
 Socialize_Description,,"Buy a drink, share a laugh, make a friend — or a future favor."
 Socialize_DisplayName,,Socialize at the Inn
 SpouseHelp_Description,,"Ask your spouse to lend a hand in the business. Prosperity grows in the ledgers, if not always in the {ST_CHR_FERDEC_C}bedroom{##}."
@@ -751,6 +782,8 @@ TryCatchingBeeQueen_Description_extra1,,"Queen bees are scarce. As {B_PER_BEEHIV
 TryCatchingBeeQueen_Description_extra2,,Securing one is a matter of {S_C}skill{##} — bees do not give in without a {S_COM_C}fight{##}.
 TryCatchingBeeQueen_Description_v2,,"Try to catch a {I_BEEQUE_C}Queen Bee{##}. Once you have built a {B_PER_BEEHIV_C}hive{##}, you will need the queen to {A_ADDBEE_C}lure{##} her swarm of tiny but dedicated workers who will make {I_HON_C}honey{##} and {I_BEEWAX_C}beeswax{##} for you if you treat them well."
 TryCatchingBeeQueen_DisplayName,,Hunt for the Queen Bee
+TurnFamilyAgainstTarget_Description,,Turn Your Family Against Them
+TurnFamilyAgainstTarget_DisplayName,,"Why keep a grudge to yourself? Make sure the whole family hears exactly what this person did, said, or probably meant. Soon enough, every relative with a vote, title, or long memory will have a perfectly good reason to dislike them and know exactly who the problem is."
 UnassignCartFromBuilding_Description,,"Unassign this cart from its building. The cart will continue working as usual, but the building's {B_OCC_MGR_C}master{##}, if there is one, will no longer be able to control it."
 UnassignCartFromBuilding_DisplayName,,Unassign Cart
 UnlockProfession_Alchemist_Description,,Obtain an {P_ALC_C}Alchemist{##}'s License and pursue experiments where curiosity is rewarded and explosions are occasionally educational.
@@ -787,6 +820,8 @@ UseItem_DisplayName,,Use {ItemName}
 UseItem_DisplayName_alt,,Use
 UseItem_DisplayName_alt_02,,Use Item
 UseItem_FromCharacterContextMenu_Description,,Choose an item to use.
+VouchForFamily_Description,,"Is one of your relatives seeking office? In this city, your family name already means something. It has echoed through these halls for generations, tied to old favors, old friendships, and half the stories the city tells about itself. Put in a good word and give the office holders a reason to look more kindly on one of your own."
+VouchForFamily_DisplayName,,Vouch for the Family
 WaylayTransports_Description,,TBD
 WaylayTransports_DisplayName,,TBD
 WeddingQuickie_Description,,"The guests are busy celebrating, and surely no one will notice if the newlyweds disappear for a little while. There are, after all, certain marital duties that simply cannot wait."
@@ -797,5 +832,186 @@ WorkAtInn_Description,,Assign a worker with strong {S_NEG_C}negotiation{##} to t
 WorkAtInn_DisplayName,,Work at the Bar
 WreckedCaravan_Description,,Search the wrecked caravan — broken scraps still earn a little coin. Keep salvaging it until there's nothing left to take.
 WreckedCaravan_DisplayName,,Search the Wrecked Caravan
-SetMainResidence_DisplayName,,Set as Main Residence
-SetMainResidence_Description,,Every family needs a home to call its own. Declare this house your main residence so your whole family can move in.
+UpgradeDistrictLevel1_DisplayName,,Establish a New District
+UpgradeDistrictLevel1_DisplayName_alt,,Upgrade To Level 1
+UpgradeDistrictLevel2_DisplayName,,Upgrade District To Level 2
+UpgradeDistrictLevel2_DisplayName_alt,,Upgrade To Level 2
+UpgradeDistrictLevel3_DisplayName,,Upgrade District To Level 3
+UpgradeDistrictLevel3_DisplayName_alt,,Upgrade To Level 3
+UpgradeDistrictLevel4_DisplayName,,Upgrade District To Level 4
+UpgradeDistrictLevel4_DisplayName_alt,,Upgrade To Level 4
+UpgradeDistrictLevel1_Description,,"Exercise your authority as a city official to open a new district for settlement, allowing citizens to construct homes and businesses there."
+UpgradeDistrictLevel2_Description,,"Where does one district end and another begin? Every respectable district deserves proper boundaries! Erect a wooden palisade to mark its limits and keep wild animals out. Except, perhaps, the ones carrying axes."
+UpgradeDistrictLevel3_Description,,"If you want the people of this district to feel proud of where they live and truly part of the city, replace the wooden palisade with sturdy stone walls. Stronger and more durable. The people may forget who laid the stones, but surely they'll remember who ordered them laid."
+UpgradeDistrictLevel4_Description,,"A monument in its own right! The mighty, the magnificent, the utterly unconquerable! Raise walls as high as the heavens, built from the finest stone, and turn the entire city into a fortress! A marvel to stand for generations, perhaps even eternity! Your name shall be immortalized alongside it. The fact that it's the public's money is hardly worth mentioning."
+UpgradeQuarterLevel1_DisplayName,,Upgrade Quarter To Level 1
+UpgradeQuarterLevel1_DisplayName_alt,,Upgrade To Level 1
+UpgradeQuarterLevel2_DisplayName,,Upgrade Quarter To Level 2
+UpgradeQuarterLevel2_DisplayName_alt,,Upgrade To Level 2
+UpgradeQuarterLevel3_DisplayName,,Upgrade Quarter To Level 3
+UpgradeQuarterLevel3_DisplayName_alt,,Upgrade To Level 3
+UpgradeQuarterLevel1_Description,, Establish some order! Even a muddy road is better than a hundred unofficial shortcuts.
+UpgradeQuarterLevel2_Description,,"Behold the marvels of a prosperous city! Pave the quarter's streets with cobblestones, making them cleaner, sturdier, and far more pleasant to walk upon. At last, citizens may reach their destination without bringing half the street home on their boots!"
+UpgradeQuarterLevel3_Description,,"More cobblestones! More! One can never have too many! Surely, the city is now fit to welcome the Emperor himself, or even His Holiness the Pope! One never knows when such distinguished guests might come calling. Best to be prepared!"
+ConstructWell_DisplayName,,Construct  a Well
+ConstructWell_Description,,Build a well to provide fresh water.
+ConstructRostrum_DisplayName,,Construct a Rostrum
+ConstructRostrum_Description,,Build a platform for public speeches.
+ConstructPillory_DisplayName,,Construct a Pillory
+ConstructPillory_Description,,Build a pillory to publicly shame criminals.
+ConstructFountain_DisplayName,,Construct a Fountain
+ConstructFountain_Description,,Build a fountain to beautify the city.
+ConstructMarketplace_DisplayName,,Construct a Marketplace
+ConstructMarketplace_Description,,Build a marketplace for trade.
+ApplyForOffice_TownBailiffs_GateKeeper_DisplayName,,Run for Gate Keeper
+ApplyForOffice_TownServants_HearthInspector_DisplayName,,Run for Hearth Warden
+ApplyForOffice_Informants_BeggarMaster_DisplayName,,Run for Beggar Master
+ApplyForOffice_Family_Informants_BeggarMaster_DisplayName,,Nominate for Beggar Master
+ApplyForOffice_Family_TownBailiffs_GateKeeper_DisplayName,,Nominate for Gate Keeper
+ApplyForOffice_Family_TownServants_HearthInspector_DisplayName,,Nominate for Hearth Warden
+WeaponsPriceUp_DisplayName,,Make Arms a Privilege
+WeaponsPriceDown_DisplayName,,Make Arms Affordable
+WeaponsStockUp_DisplayName,,Release Seized Arms
+WeaponsStockDown_DisplayName,,Requisition Arms
+FineriesPriceDown_DisplayName,,Broaden the Luxury Market
+FineriesPriceUp_DisplayName,,Make Luxury Luxurious Again
+FineriesStockDown_DisplayName,,Procure Diplomatic Gifts
+FineriesStockUp_DisplayName,,Curb Excess in Public Office
+BooksPriceUp_DisplayName,,Put a Price on Knowledge
+BooksPriceDown_DisplayName,,Bring Knowledge Within Reach
+BooksStockUp_DisplayName,,Import Manuscripts
+BooksStockDown_DisplayName,,Confiscate Forbidden Books
+PotionsPriceUp_DisplayName,,Honor the Alchemists' Craft
+PotionsPriceDown_DisplayName,,Curb Potion Profiteering
+PotionsStockUp_DisplayName,,Release Seized Potions
+PotionsStockDown_DisplayName,,Seize Potions for Examination
+PerfumesPriceUp_DisplayName,,Raise Perfume Prices
+PerfumesPriceDown_DisplayName,,Make Perfumes Affordable
+PerfumesStockUp_DisplayName,,Secure Perfume Supplies
+PerfumesStockDown_DisplayName,,Purge Offensive Perfumes
+ArmorPriceUp_DisplayName,,Armor at a Premium
+ArmorPriceDown_DisplayName,,Armor at a Bargain
+ArmorStockUp_DisplayName,,Armor in Abundance
+ArmorStockDown_DisplayName,,Armor Shortage
+WitchcraftPriceUp_DisplayName,,Make Superstition Costly
+WitchcraftPriceDown_DisplayName,,Put Charlatans in Their Place
+WitchcraftStockUp_DisplayName,,Release Seized Charms
+WitchcraftStockDown_DisplayName,,Seize Suspicious Charms
+WeaponsPriceUp_Description,,Not every man who can wield a sword should be able to afford one. Raise the price of weapons to keep them out of the hands of common troublemakers.
+WeaponsPriceDown_Description,,"No honest citizen should be denied the means to defend themselves simply because they are poor. Lower the price of weapons and give the common folk the power they deserve. Surely, when the time comes, they will remember who put steel in their hands and gladly rise to your defense. After all, who would turn a blade against the very person who made it possible for them to afford one?"
+WeaponsStockUp_Description,,"Weapons seized from criminals and troublemakers need not go to waste. Authorize their sale in the marketplace. A blade, after all, cannot be held accountable for the deeds of its former owner."
+WeaponsStockDown_Description,,A city should not wait until its gates are threatened to count the weapons in its armory. Requisition arms while there is still time to prepare.
+FineriesPriceDown_Description,,"For generations, merchants of luxury goods have catered primarily to the nobility. Yet more and more prosperous burghers now aspire to the same comforts and extravagances. Lower the price of luxury goods to attract this increasingly promising clientele."
+FineriesPriceUp_Description,,There is no greater insult to a social climber than an affordable luxury. Raise the price of fineries and give those aspiring to nobility something truly worth boasting about.
+FineriesStockDown_Description,,It is customary for cities to present distinguished visitors with valuable gifts as a gesture of hospitality. Requisition luxury goods to keep in reserve for such occasions. A prosperous city should never find itself embarrassed by the modesty of its offerings.
+FineriesStockUp_Description,,"The city's officials are here to serve its people, not to live like kings. Put the city's excess luxury goods up for public sale."
+BooksPriceUp_Description,,"Perhaps you believe scribes deserve better pay for their noble service of spreading knowledge. Or perhaps you'd rather keep books out of the common folk's hands. After all, once they learn to read, they might start asking questions. Best leave the thinking to those who can afford it! Raise book prices accordingly."
+BooksPriceDown_Description,,Knowledge should not be a privilege reserved for the wealthy. Lower book prices so that more citizens can learn and contribute to the city's prosperity. And imagine the look on those snobbish scholars' faces when they're corrected by a stable boy!
+BooksStockUp_Description,,"What good is a city full of scholars if they have nothing new to read? Bring manuscripts from distant lands and fill the markets with knowledge from across the world! Who knows? Perhaps one day, scholars will travel here in search of wisdom instead of leaving to find it elsewhere."
+BooksStockDown_Description,,"Not all knowledge is good for the soul. Some writings can confuse innocent minds, spread dangerous ideas, and lead good citizens astray. Confiscate such books before they do any harm. After all, what greater kindness is there than protecting people from truths they need never know?"
+PotionsPriceUp_Description,,"To study the wonders of nature is not to question God, but to better understand His creation. Raise the price of potions so that alchemists may receive fair compensation for their valuable work."
+PotionsPriceDown_Description,,God did not reveal the secrets of nature to mankind so that a fortunate few might profit from them. Lower the price of potions so that even those of modest means may benefit from the wonders of alchemy.
+PotionsStockUp_Description,,Not every potion seized by the Church was necessarily harmful or ungodly. Review past confiscations and authorize the sale of potions deemed harmless.
+PotionsStockDown_Description,,The claims of alchemists should not be accepted without question. Seize potions for examination by the Church to ensure that their effects pose no danger to either body or soul.
+PerfumesPriceUp_Description,,No respectable citizen wishes to offend polite company with an unpleasant smell. Raise the price of perfumes and take advantage of this social necessity.
+PerfumesPriceDown_Description,,Pleasant scents should not be a luxury reserved for the wealthy. Lower the price of perfumes for the benefit of both those who wear them and those who stand beside them.
+PerfumesStockUp_Description,,A pleasant-smelling city is a more welcoming one. Arrange for additional supplies of perfume to be brought into the city for public sale.
+PerfumesStockDown_Description,,"Having a particularly refined sense of smell, you consider yourself well qualified to judge the quality of perfumes. Order those that offend your delicate nose to be removed from sale."
+ArmorPriceUp_Description,,Have you seen the price of a breastplate lately? Getting stabbed might be the cheaper option.
+ArmorPriceDown_Description,,Who needs divine protection when a perfectly good suit of armor is going for a few coins?
+ArmorStockUp_Description,,"There's enough armor in town to outfit an army, or one exceptionally nervous nobleman."
+ArmorStockDown_Description,,"The knights are growing desperate, and some are considering wearing cooking pots as helmets."
+WitchcraftPriceUp_Description,,Those who put their faith in charms and curses rather than God should pay dearly for their foolishness. Raise the price of witchcraft goods.
+WitchcraftPriceDown_Description,,Charlatans have made quite a business out of people's fears. Lower the prices of their wares and make peddling those worthless trinkets a little less profitable!
+WitchcraftStockUp_Description,,Not every strange trinket is an instrument of the devil. Authorize the sale of confiscated witchcraft goods deemed harmless.
+WitchcraftStockDown_Description,,"Witchcraft has no place in a respectable city! Order the seizure of suspicious charms and cursed objects, preferably those your men are brave enough to touch. Keep them safely locked away. Or burn them, just to be certain."
+IncreaseZeal_DisplayName,,Preach of the Coming Judgment
+IncreaseZeal_Description,,"Vanity is a sin, and our markets are practically overflowing with it! Confiscate all luxury goods in the interest of public virtue."
+SendBeggars_Description,,Persuade the quarter's beggars to gather around this building. Customers are sure to stay away.
+SendBeggars_DisplayName,,Send the Beggars
+DriveOutBeggars_Description,,"Persuade the beggars of this area to move on and seek their fortune elsewhere. This will cost you a few coins, and depending on your Rhetoric, they might still refuse."
+DriveOutBeggars_DisplayName,,Drive Out the Beggars
+ReportCorruption_Description,,"Keep your eyes and ears open, and you may be able to put an end to corruption in the allocation of market stalls. Your {S_STE_C}Roguery{##} might come in handy..."
+ReportCorruption_DisplayName,,Report Corruption
+PettyFines_Description,,Out after dark without a torch? That'll be a hefty fine!
+PettyFines_DisplayName,,Petty Fines
+KeepTheNightlyPeace_Description,,Patrol the streets quietly at night and make sure everyone respects the curfew.
+KeepTheNightlyPeace_DisplayName,,Keep the Peace at Night
+NightlyInspections_Description,,Some inspections simply can't wait until sunrise. Surely you can come up with a good reason why this one has to happen in the middle of the night.
+NightlyInspections_DisplayName,,Night Inspection
+DistributeFirewood_Description,,"One of the privileges of your office is distributing firewood in winter. Supply a quarter generously, and its inhabitants will stay warm and healthy."
+DistributeFirewood_DisplayName,,Distribute Firewood
+WithholdFirewood_Description,,"One of the privileges of your office is distributing firewood in winter. You may hold back part of a quarter's share, though its inhabitants' health will suffer for it."
+WithholdFirewood_DisplayName,,Withhold Firewood
+KeepGatesOpen_Description,,Open the gates and keep the traffic flowing.
+KeepGatesOpen_DisplayName,,Keep the Gates Open
+EstablishCheckpoints_Description,,"Checkpoints slow down traffic, but they slow down criminals too..."
+EstablishCheckpoints_DisplayName,,Set Up Checkpoints
+CartInspection_Description,,"Stop a cart at the gate and give it a very thorough inspection. Look hard enough, and you're bound to find something worth a fine. Either way, the owner will have to wait for the delivery..."
+CartInspection_DisplayName,,Inspect this Cart
+ExpeditePaperwork_Description,,Lend the town clerks a hand with their paperwork. The citizens will surely be grateful.
+ExpeditePaperwork_DisplayName,,Expedite Paperwork
+MisplacePaperwork_Description,,"Why does everything have to be done right away? Slow down some paperwork, misplace a petition, or let an inkwell dry out. There's always tomorrow..."
+MisplacePaperwork_DisplayName,,Misplace Paperwork
+Actions_Common_OnSuccess,,On Success
+Actions_Common_OnFailure,,On Failure
+WeaponsRemoved_DisplayName,,Confiscate Weapons
+WeaponsRemoved_Description,,"The city has guards for a reason. Why should its citizens need weapons of their own? Confiscate all weapons on the market. Surely, only those with ill intentions will object."
+FineriesRemoved_DisplayName,,Confiscate Fineries
+FineriesRemoved_Description,,"Vanity is a sin, and our markets are practically overflowing with it! Confiscate all luxury goods in the interest of public virtue."
+BooksRemoved_DisplayName,,Confiscate Books
+BooksRemoved_Description,,A censor cannot be expected to read every book in the city. Confiscate them all and spare the poor man the trouble.
+PotionsRemoved_DisplayName,,Confiscate Potions
+PotionsRemoved_Description,,Has mankind grown so distrustful of divine providence that it now seeks salvation in little glass bottles? Confiscate all potions and leave the healing to God.
+PerfumesRemoved_DisplayName,,Confiscate Perfumes
+PerfumesRemoved_Description,,How many adulterers have returned home smelling of roses instead of their sins? Confiscate all perfumes in the interest of marital fidelity.
+WitchcraftRemoved_DisplayName,,Confiscate Witchcraft Goods
+WitchcraftRemoved_Description,,"Order the confiscation of all occult wares. If those protective charms are as powerful as their merchants claim, surely they can protect themselves from confiscation."
+ConfiscateItemsInBuilding_DisplayName,,Confiscate Items
+ConfiscateItemsInBuilding_Description,,"Exercise your prerogatives as Grand Inquisitor and order a thorough inspection of the building's contents. Naturally, every item must be confiscated for proper examination. Any owner who objects to such a thorough inspection only gives you further cause for suspicion."
+RelatedActionsList_Label,,Related Actions
+CommissionBard_Description_0,,Toss a coin to the bard to recite the tale of your greatest exploits to a lively tune. Better make that a hefty bag of coin to make sure they get all the details right.
+CommissionBard_Description_1,,"People who gather to enjoy a tale sung to a good tune will forget their worldly worries for a bit, and they will have you to thank for it. Beware though that the more famous you are, the more everyone will expect."
+CommissionBard_DisplayName,,Commission the Bard
+DrinkFromTheWell_DisplayName,,Drink from the Well
+DrinkFromTheWell_Description,,"Take a moment to quench your thirst with water from the well. It looks clean enough, doesn't it?"
+TakeWaterForYourAnimal_DisplayName,,Water Your Animal
+TakeWaterForYourAnimal_Description,,"Draw fresh water from the well and let your animal drink. Pulling a cart is thirsty work, after all."
+ThrowCabbage_DisplayName,,Throw a Cabbage
+ThrowCabbage_Description,,"Some express their disapproval with words, others with vegetables. Make your opinion known."
+PrayForTheirSouls_DisplayName,,Pray for Their Souls
+PrayForTheirSouls_Description,,"While others throw insults and vegetables, offer a little mercy. Pray that the pilloried may find forgiveness and mend their ways."
+StealCabbage_DisplayName,,Steal a Cabbage
+StealCabbage_Description,,"Some scoundrel in the pillory deserves a cabbage to the face, but not a penny from your purse. Sneak one from a market stall. Surely, your crime is far more justified."
+JumpIntoFountain_DisplayName,,Jump into the Fountain
+JumpIntoFountain_Description,,Why leave perfectly good coins at the bottom of a fountain? Jump in and help yourself to other people's wishes.
+ThrowCoin_DisplayName,,Throw a Coin
+ThrowCoin_Description,,Toss a coin into the fountain and make a wish.
+WashShoes_DisplayName,,Wash Your Shoes in the Fountain
+WashShoes_Description,,How much dirt can you wash off your shoes before someone notices?
+BuyCabbageAtPIllory_DisplayName,,Buy Cabbage
+BuyCabbageAtPIllory_Description,,"Big, heavy, and particularly unpleasant when rotten. What better thing to throw at a criminal? Naturally, cabbages cost a fortune at the pillory! Can't afford one? How dreadful to be too poor even to humiliate a scoundrel! The merchants have plenty at the marketplace, but they're saving them for the pillory. Surely they wouldn't miss just one..."
+InsultMayor_DisplayName,,Insult the Mayor
+InsultMayor_Description,,"The Mayor has made plenty of decisions worth criticizing. Take the rostrum and publicly denounce their incompetence, corruption, or neglect. With the right words, you might turn public opinion against them."
+InsultGuards_DisplayName,,Insult the Guards
+InsultGuards_Description,,The city guards have a remarkable talent for arriving after the trouble is over. Take the rostrum and tell the people exactly what you think of their service. Just hope the guards are as slow to respond to insults as they are to crime.
+GiveSpeech_EternalDamnation_DisplayName,,Preach of Eternal Damnation
+GiveSpeech_ComingPlague_DisplayName,,Warn of the Coming Plague
+GiveSpeech_RisingPrices_DisplayName,,Denounce Rising Prices
+GiveSpeech_FightCrime_DisplayName,,Urge Citizens to Fight Crime
+GiveSpeech_BlameImmigrants_DisplayName,,Blame the Immigrants
+GiveSpeech_CallForUnity_DisplayName,,Call for Unity
+GiveSpeech_EternalDamnation_Description,,"Hell has room for everyone, and by the look of this city, it's preparing for guests! Take the rostrum and remind the people to repent."
+GiveSpeech_ComingPlague_Description,,"One suspicious cough is all the warning you need! Take the rostrum and warn the people of a terrible plague on its way. If nothing happens, they can thank you for saving them."
+GiveSpeech_RisingPrices_Description,,"Bread costs a fortune, merchants plead poverty, and someone must be getting rich! Take the rostrum and denounce the outrageous prices. The people deserve someone willing to speak up for their purses!"
+GiveSpeech_FightCrime_Description,,The guards have had their chance! Take the rostrum and urge the people to deal with criminals themselves.
+GiveSpeech_BlameImmigrants_Description,,"Crime, poverty, filthy streets! The city has plenty of problems, and solving them would take considerable effort. Why bother when you can blame the newcomers? Give the people someone to point their fingers at!"
+GiveSpeech_CallForUnity_Description,,"Enough fighting, blaming, and pointing fingers! Take the rostrum and remind the people that they all belong to the same city."
+OfficeActions_DisplayName,,Office Actions
+OfficeActions_Description,,Available to certain office holders.
+CitizenActions_DisplayName,,Citizen Actions
+CitizenActions_Description,,Available to all citizens.
+ProfessionActions_DisplayName,,Profession Actions
+ProfessionActions_Description,,Available to members of certain professions.
+TitleActions_DisplayName,,Title Actions
+TitleActions_Description,,Available to holders of certain titles.
